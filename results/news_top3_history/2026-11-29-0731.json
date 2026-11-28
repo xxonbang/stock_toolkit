@@ -1,0 +1,790 @@
+{
+  "generated_at": "2026-11-29 07:31 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 관련 기술 발전 및 수요 증가에 대한 지속적인 언급이 주목받고 있습니다 (총 14건).",
+        "us_news_refs": [
+          22,
+          23,
+          24,
+          25,
+          31,
+          32,
+          35,
+          36,
+          39,
+          40,
+          44,
+          46,
+          48,
+          50
+        ],
+        "related_news": [
+          {
+            "title": "Black Friday's hottest new shopper? Artificial intelligence. - Yahoo Finance",
+            "title_ko": "블랙 프라이데이 최고 신규 쇼핑객? 인공지능. - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSF9xTlpsVEZOZTRjbFRIblZDcS00WFloaENybG1kT3FsRkNSY3FlczM3aTRMTnB0T2NtX0cxZWlwU2tub3ZyYmNSOFFiODZZZ0FmSzZtWmt3RnNRSGlGcGViWmlSb0dPUkI5VEFkaDc2N1l2eGFmWmdYS0drUGg0dUZqcmszQ2NoamhpaDhDUkN6RFRrWXM1U2dDWV8xYkF0eV9reTBFUklTUG5ScFJaMERCajZzYVpSTlpXS29B?oc=5",
+            "published_at": "2026-11-29 00:36:55 KST"
+          },
+          {
+            "title": "An AI tightrope looms for Hochul - Politico",
+            "title_ko": "AI 균형점, Hochul 앞에 놓여 - Politico",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHEzWXlUX0o2UldIOXJxdGZRREdvSmIyVl9ieWFMUnpKZFFHSzI5MDA2RnM5bXlUc01tQnlpUC1zVllPaHpCWFZ6WXZTaktzU2VaUzVTWFB1THFiQnpWdC1UUlYycnlPWjZCUXA1NUI4Qjd4WjA0Tjk0dEFKMnh4Ym9DWUh0ak8ySGc?oc=5",
+            "published_at": "2026-11-29 00:00:00 KST"
+          },
+          {
+            "title": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously - The Motley Fool",
+            "title_ko": "월스트리트의 가장 큰 두 거품이 동시에 터지는 것을 목격하고 있을지도 모른다 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWFseWExcmp6YlAxV1lnWk5NVEpGQnNzcXc4cTMxOVJKYkNzaUNYUkJRQ2hNLUFoSUdaZnQ2c0kzbVlHTWRmM3RoSDNqYlhGck1fbFdaQnNyZ1ZOMDdiYktjM3RZOFUzUWowUWxXQ1o0LVpsbmVNS0FWcmpHTXN2WHc3X3Q0RU5TRzFZcWFZOHVWZWZuZHJuc2pjT3JERTFqbzBVeHVNSzViOFFMUlh4MndtT1c5Tl81?oc=5",
+            "published_at": "2026-11-28 23:06:02 KST"
+          },
+          {
+            "title": "AI data center boom strains construction labor across the U.S. - CNBC",
+            "title_ko": "AI 데이터 센터 붐, 미국 전역 건설 노동력 압박 - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
+            "published_at": "2026-11-28 23:00:01 KST"
+          },
+          {
+            "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
+            "title_ko": "새로운 인플레이션 데이터, 도널드 트럼프 대통령의 경제와 AI 주도 주식 시장에 우려스러운 소식 가져오다 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUk5MUlGV0lzbjRxYUVPYkZzTzRHTFh0enUtSHRjRlRXM0EzdV9mWGE2MS1sTjZtWDdBNWR2TWZkUVo0OEhKay1PRFN2dTZHT0xYTXJvMy1pTEdac3lFZlZiOW5SVXgyMWZoc1I1WGhaUFZ1RUNla2JjSmJ4Z2xQTUd6cl9DNkZZMVhObFl3YmFiZXJ5LVJ3Zzc3cTZWbjRlQmJUVmw2VmpuazVUd0VWRG53UUVYdXZqcVNPMmNIQ2pCdw?oc=5",
+            "published_at": "2026-11-28 18:06:02 KST"
+          }
+        ]
+      },
+      {
+        "name": "Black Friday",
+        "reason": "연말 쇼핑 시즌을 맞아 블랙프라이데이 관련 소비 심리 및 기업 동향이 다수 보도되었습니다 (총 6건).",
+        "us_news_refs": [
+          4,
+          5,
+          22,
+          28,
+          42,
+          49
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "You need to replace your sneakers every 6 months — 37+ Black Friday sneaker deals to shop now - NBC News",
+            "title_ko": "스니커즈 6개월마다 교체 필요 — 지금 쇼핑할 블랙 프라이데이 딜 37+ - NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGRfdURxZnBwa1QtU0FaM183SFhyS2IxTHFBZjJ6OWVpUjNUU25KWWJYVDhDSm1DcGF3ckZEQlk2bm5tNi11NHBkeHVXYmxjWDdyb3k3TFdOMGh3Y2ViNm5HNVJzZUZ1XzNFaW53Z1pyVDI2eE00ZHA3YUVxa2hqRV9rRXJ2cEM2TXc?oc=5",
+            "published_at": "2026-11-29 02:55:08 KST"
+          },
+          {
+            "title": "Looking for affordable finds this Black Friday? These deals are all under $50 - NBC News",
+            "title_ko": "블랙 프라이데이 저렴한 상품 찾으세요? 이 딜은 모두 50달러 미만 - NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJseGdhY09CbHQ3bW5LZG5OYlo1bDktdUk3X1gxVms3b0J3bGVJSy1lQnJLd3RwV1d4NXNyOW5uOURfYV9WcHhEYVFiQTJFM2EyTUhzUlNXRm9pelhrV211eDZqLUlfaTRGaE1ycndONTZiT2VyRGlILUJNQXo2Uzk4M0NGM2JSMDN3?oc=5",
+            "published_at": "2026-11-29 02:50:06 KST"
+          },
+          {
+            "title": "Black Friday's hottest new shopper? Artificial intelligence. - Yahoo Finance",
+            "title_ko": "블랙 프라이데이 최고 신규 쇼핑객? 인공지능. - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSF9xTlpsVEZOZTRjbFRIblZDcS00WFloaENybG1kT3FsRkNSY3FlczM3aTRMTnB0T2NtX0cxZWlwU2tub3ZyYmNSOFFiODZZZ0FmSzZtWmt3RnNRSGlGcGViWmlSb0dPUkI5VEFkaDc2N1l2eGFmWmdYS0drUGg0dUZqcmszQ2NoamhpaDhDUkN6RFRrWXM1U2dDWV8xYkF0eV9reTBFUklTUG5ScFJaMERCajZzYVpSTlpXS29B?oc=5",
+            "published_at": "2026-11-29 00:36:55 KST"
+          },
+          {
+            "title": "Small Business Saturday puts local American businesses front and center - Fox Business",
+            "title_ko": "Small Business Saturday, 지역 미국 기업을 전면에 내세우다 - Fox Business",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnRuWkZEclRqc2FFX1pDNzcyNGRHV0pxeDluWHhBZU9JUE0zSEZEeS1nU1F3SWY1Q3VwQTl1bXlHLVE2ekZOSWxHWXlLT2tEOHlnRUVqcWRQRVZfeGI5WVlyRmp5a1JBQUZpNVNvTTdjblRNU3dFbWdLdVZJV1dvdzREV1JGNEt6Tmw4YTZkMHNSaG5JdXNENG9xOE0zbUozYnRCSNIBqgFBVV95cUxQbDZ4V1lzZ1hwVktLSkFGY2ExVHZoa0NWTDBlUmgxU0ZveTFQb3pCWkhWYnNUWkdjQmZEaXE5YVhHQy0xekhNVUVTTE9rdHhycDJycXgzV0pIeUhMdVVrTGxvS2ZkU3U4NkdzUk9EaW5aMExfNVc0X21MR2pyR3J0X3hSSGhleTBGMlgwUktVZ2ZxYU0xQk9qamFuNnRiTl83SnJpdVVoSXVMZw?oc=5",
+            "published_at": "2026-11-28 19:00:00 KST"
+          },
+          {
+            "title": "US Black Friday online sales to cross $13 billion, Adobe says - Reuters",
+            "title_ko": "미국 블랙 프라이데이 온라인 매출 130억 달러 돌파 예상 - Adobe",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2loNkhNMG01Y25zc2J6ZzlvOHNwS1VpVko3MDBMeF9CMFpTVGhFR2VDSmlaY1UyS25Tam81eGdHSlFid1lVajIxTFVPWWt6ZzQ4dW9UaEw3TFRZR3NzMi16SEJSdDdqLW9IMVdsYkgtQTZYTl9mQnlYLUh6T0dSV1Z4ektOMjlKUC1MUU0xbGlmVU15VUNndVgwNGlWc2YtNWs3NzhhTTJnUmhOS050ZnBla2RiT2Nn?oc=5",
+            "published_at": "2026-11-28 09:06:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "reason": "AI 칩 수요와 연계된 반도체 산업의 중요성이 부각되고 있습니다 (총 3건).",
+        "us_news_refs": [
+          25,
+          39,
+          46
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "AI data center boom strains construction labor across the U.S. - CNBC",
+            "title_ko": "AI 데이터 센터 붐, 미국 전역 건설 노동력 압박 - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
+            "published_at": "2026-11-28 23:00:01 KST"
+          },
+          {
+            "title": "Nvidia's Blackwell chips found at China data center linked to Alice Huang - Korea JoongAng Daily",
+            "title_ko": "Nvidia의 Blackwell 칩, Alice Huang와 연계된 중국 데이터 센터에서 발견 - Korea JoongAng Daily",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1BadkNUbVhaMnJsLUJvaEJvVGtobHVkYzByYWpZYm8wdEc1V085eHZDbEJidTJLT0FIendsU28yX0kzTzctam1OS2JUWjZ2Yl94ZHZGWjhUWDdyX1g5aTVFZTN1ZF9pUkkyUEM5WTc5ZVV6d1hvd21EdmpabDU4cVVfR1dnNG83OGpnb29ORXZldUtHMHh2TUhhLVVwbmN0RVF4alJISHk1NTBtUlR4Q1kyYnU4c1VZaXBTUFgwT3lwNUk?oc=5",
+            "published_at": "2026-11-28 11:40:52 KST"
+          },
+          {
+            "title": "Exclusive | Nvidia chips on sale for $3M in China — as Jensen Huang scandal and US crackdown chokes supply - New York Post",
+            "title_ko": "단독 | Nvidia 칩 중국서 300만 달러에 판매 — Jensen Huang 스캔들과 미국 단속으로 공급 차질 - New York Post",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS0puVFFobWNIaE5UVjBQR2ctd0VEWVBYRXFXU2VzLXVBWnZ4MnlTSmN2VC1JMnM2X0Z6SDFYZXF2SW5kOFN5UGlZSGFVaFo2ZGNJS29BQmhzbVFGeDBuaEZHSDVnZjBEaW51N1BGWUVKR0JCTjRKZGhONVpIXzI2RkdIUFlOTFhIdjRVdGo3c2dtZnZQTmdmdXE0dEFEejhtV3o0cmtnU21lWjgzS3AwN3VReVdZb1o5eDloMXpRbUI2eTdIVjM0bFJZbHlfQ2FQWWZKQw?oc=5",
+            "published_at": "2026-11-28 06:18:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세 및 관련 기술 발전이 지속적으로 주가에 영향을 미치고 있습니다 (총 7건).",
+        "us_news_refs": [
+          2,
+          24,
+          33,
+          39,
+          40,
+          44,
+          50
+        ],
+        "related_news": [
+          {
+            "title": "‘Triggered’ tech leaders wanted Jensen Huang back. They called JD Vance. - The Washington Post",
+            "title_ko": "JD Vance에 전화한 기술 리더들, Jensen Huang 복귀 원해 - The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX21tbk1BNy04NWItMUEzNFc5Ym1KcWdVbUtFN1FMMEt6Zy1md1RUTDhWX0ZvN0tvaHkwU0JxWGl6SThIY0dXVzVYRlFYcnpQaTB2WUlJZkNMamhhTTlRUWlQdEFMU3RSZDZJTmIwdHRYMWNidVo2a2VLNUs1MGRGWGNWVUNLVUZMWG1qS3d4amlIOU40ekljcjhVWEtyN2V1ZnpwVG5UZDE?oc=5",
+            "published_at": "2026-11-29 03:00:00 KST"
+          },
+          {
+            "title": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously - The Motley Fool",
+            "title_ko": "월스트리트의 가장 큰 두 거품이 동시에 터지는 것을 목격하고 있을지도 모른다 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWFseWExcmp6YlAxV1lnWk5NVEpGQnNzcXc4cTMxOVJKYkNzaUNYUkJRQ2hNLUFoSUdaZnQ2c0kzbVlHTWRmM3RoSDNqYlhGck1fbFdaQnNyZ1ZOMDdiYktjM3RZOFUzUWowUWxXQ1o0LVpsbmVNS0FWcmpHTXN2WHc3X3Q0RU5TRzFZcWFZOHVWZWZuZHJuc2pjT3JERTFqbzBVeHVNSzViOFFMUlh4MndtT1c5Tl81?oc=5",
+            "published_at": "2026-11-28 23:06:02 KST"
+          },
+          {
+            "title": "November 27, 2026 - Letters from an American | Heather Cox Richardson",
+            "title_ko": "2026년 11월 27일 - 미국인에게 보내는 편지 | Heather Cox Richardson",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XVjFBM2liNy0xcEltNEl1bktoMkVIUUxXN08yRGx6VUphTmxUTm9LOEtpVl9HQ3VZMDBSQlRCc1hNNFA2bDgybW9lZnp3bmNJci12XzhvMWRQMzloS3ViUWNyaXcxVnQxV093Sg?oc=5",
+            "published_at": "2026-11-28 16:34:52 KST"
+          },
+          {
+            "title": "Nvidia's Blackwell chips found at China data center linked to Alice Huang - Korea JoongAng Daily",
+            "title_ko": "Nvidia의 Blackwell 칩, Alice Huang와 연계된 중국 데이터 센터에서 발견 - Korea JoongAng Daily",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1BadkNUbVhaMnJsLUJvaEJvVGtobHVkYzByYWpZYm8wdEc1V085eHZDbEJidTJLT0FIendsU28yX0kzTzctam1OS2JUWjZ2Yl94ZHZGWjhUWDdyX1g5aTVFZTN1ZF9pUkkyUEM5WTc5ZVV6d1hvd21EdmpabDU4cVVfR1dnNG83OGpnb29ORXZldUtHMHh2TUhhLVVwbmN0RVF4alJISHk1NTBtUlR4Q1kyYnU4c1VZaXBTUFgwT3lwNUk?oc=5",
+            "published_at": "2026-11-28 11:40:52 KST"
+          },
+          {
+            "title": "Americans Are More Exposed to the Stock Market Than Ever Before - WSJ",
+            "title_ko": "미국인, 그 어느 때보다 주식 시장에 노출되어 있다 - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
+            "published_at": "2026-11-28 11:00:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Social Security",
+        "reason": "사회 보장 제도 관련 논의가 시장의 관심을 받고 있습니다 (총 3건).",
+        "us_news_refs": [
+          3,
+          27
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Shifting income trends are hastening Social Security's trust fund shortfall - Yahoo Finance",
+            "title_ko": "소득 추세 변화, 사회보장 기금 부족 가속화 - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWl9hTTAwZkF6a2dtendZOVZoWEVuN2t5dkkyU2VvVm9OYTZFWk1xOGdPNFBKNWxqNzVtakdRTkhjdE55ak1kcHhpSDB1Uk83X3pDNGhyY0c5czFqVzFTNk9wcVJCZDEzWVRkcjBkeDllWWR0bVZMX3ZhbDdiRW1yR1l5SUdXb3BoOS1meUdTTXNmWEJ2VFZjbjNYeDhlWkMwUjQ4VkNyeFpSMGh5NXQ2SEN3ekVJYTBHdVVpcFljVS12MENUcjk2TXR6aw?oc=5",
+            "published_at": "2026-11-29 02:59:42 KST"
+          },
+          {
+            "title": "For the First Time in 4 Years, Up to 35 Million Social Security Retirees Will Receive a Rare \"Bonus,\" Courtesy of President Donald Trump - The Motley Fool",
+            "title_ko": "4년 만에 처음으로 최대 3,500만 명의 사회보장 퇴직자가 도널드 트럼프 대통령의 희귀 '보너스'를 받는다 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRXY0WG1zei00amlNMlBsOFJJUTVwNXJ3aGUwLUNaczBiVnRhMXJIbVpqUUlhX2xpckV2VW10enhveXZtRHk4bEtubnZLcnQ4TzVqVzhIZWkybTZKZjVvMFFaVVFoOC0tRHpMSV9SYXBud1lZWmIteGpmMTFyVDNKcURFSG1faXBfUWlBZU1UaHVsdV8xMEtRUEdjYVppMmJxakRpWTMtSWZFQl9lNFlvX2RLNVBUbFcxdGlSTlBwbl90NWlMVzYwN0VrNTh6V1lmUElhM2VlUjJjdHBNZVE?oc=5",
+            "published_at": "2026-11-28 20:36:02 KST"
+          }
+        ]
+      },
+      {
+        "name": "Donegal Group",
+        "reason": "금융 및 보험 업계의 특정 기업에 대한 보도가 있었습니다 (총 2건).",
+        "us_news_refs": [
+          10,
+          12
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Donegal Group CFO sells $403,746 in class A shares",
+            "title_ko": "Donegal Group CFO, 클래스 A 주식 403,746달러 매도",
+            "url": "https://www.investing.com/news/insider-trading-news/donegal-group-cfo-sells-403746-in-class-a-shares-93CH-5054405",
+            "published_at": "2026-11-29 06:15:52 KST"
+          },
+          {
+            "title": "Donegal Group CEO Kevin Burke sells $461,424 in common stock",
+            "title_ko": "Donegal Group CEO Kevin Burke, 보통주 461,424달러 매도",
+            "url": "https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
+            "published_at": "2026-11-29 06:00:52 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "국내 AI 산업의 성장 가능성과 관련 기술 개발에 대한 관심이 높습니다 (총 8건).",
+        "kr_news_refs": [
+          10,
+          14,
+          19,
+          43,
+          44,
+          48,
+          50,
+          65,
+          78,
+          81
+        ],
+        "related_news": [
+          {
+            "title": "'제로 AI' 인증 시대…결백 입증하려 기록·알리바이 남긴다",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261128048500004",
+            "published_at": "2026-11-29 07:15:00 KST"
+          },
+          {
+            "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261127140200003",
+            "published_at": "2026-11-29 07:07:01 KST"
+          },
+          {
+            "title": "“중처법 걱정말고, 저한테 맡기세요”…건설현장 누비는 ‘피지컬 AI’ 살펴보니",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/realestate/12220807",
+            "published_at": "2026-11-29 07:01:00 KST"
+          },
+          {
+            "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261127101700003",
+            "published_at": "2026-11-29 06:37:00 KST"
+          },
+          {
+            "title": "이번주 의회 불려가는 젠슨황…'적극 두둔' 트럼프 불똥 맞나",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261129006600071",
+            "published_at": "2026-11-29 06:35:27 KST"
+          }
+        ]
+      },
+      {
+        "name": "Energy",
+        "reason": "에너지 시장의 동향 및 관련 기업들의 움직임이 주목받고 있습니다 (총 3건).",
+        "kr_news_refs": [
+          15,
+          47,
+          85
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[특파원시선] '날씨세'와 이상기후 사이",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261128039800075",
+            "published_at": "2026-11-29 07:07:01 KST"
+          },
+          {
+            "title": "\"최고가격제 없었으면 11월 휘발유 1천700원대…출구전략 필요\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261127132400003",
+            "published_at": "2026-11-29 06:31:00 KST"
+          },
+          {
+            "title": "“21세기에 전기 부족할 줄은”…전기부국, 발전소만으론 안된다는데 [Book]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/culture/12220802",
+            "published_at": "2026-11-29 06:04:54 KST"
+          }
+        ]
+      },
+      {
+        "name": "Finance",
+        "reason": "금융 시장 전반의 변화와 투자 관련 소식이 보도되었습니다 (총 3건).",
+        "kr_news_refs": [
+          56,
+          57,
+          58
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261128031000008",
+            "published_at": "2026-11-29 06:25:00 KST"
+          },
+          {
+            "title": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261128052500002",
+            "published_at": "2026-11-29 06:23:02 KST"
+          },
+          {
+            "title": "5대 은행 가계대출 두달째 증가…주담대도 8개월째 늘어",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261128051200002",
+            "published_at": "2026-11-29 06:23:01 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "SK하이닉스",
+        "reason": "AI 반도체 시장에서의 경쟁력 강화 및 기술 개발 관련 소식이 주목받고 있습니다 (총 2건).",
+        "kr_news_refs": [
+          14,
+          43
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261127140200003",
+            "published_at": "2026-11-29 07:07:01 KST"
+          },
+          {
+            "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261127101700003",
+            "published_at": "2026-11-29 06:37:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Kakao",
+        "reason": "플랫폼 사업의 확장 및 신규 서비스 출시와 관련된 소식이 보도되었습니다 (총 2건).",
+        "kr_news_refs": [
+          50,
+          51
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "국산 AI 기반으로 '나만의 AI' 개발↑…생태계 넓어진다",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261127154600017",
+            "published_at": "2026-11-29 06:30:03 KST"
+          },
+          {
+            "title": "김범수 무죄 확정에 새출발 다짐한 카카오…AI 사업 가속화할까",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261128003000017",
+            "published_at": "2026-11-29 06:30:02 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 3,
+        "summary": "AI 기술 발전이 새로운 투자 기회를 창출하며, AI 관련 주식에 대한 투자 전략을 제시합니다. 특히 한국판 MANGOS와 미국 AI TOP6 Plus ETF를 소개하며 AI 산업의 성장 가능성을 언급합니다.",
+        "refs": [
+          2,
+          8,
+          10
+        ],
+        "reason": "AI 기술 발전이 새로운 투자 기회를 창출하며, AI 관련 주식에 대한 투자 전략을 제시합니다. 특히 한국판 MANGOS와 미국 AI TOP6 Plus ETF를 소개하며 AI 산업의 성장 가능성을 언급합니다.",
+        "related_videos": [
+          {
+            "title": "다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법",
+            "url": "https://www.youtube.com/watch?v=j8EaDcK7Hc4",
+            "channel_name": "소수몽키",
+            "published_at": "2026-11-28 18:41:53 KST"
+          },
+          {
+            "title": "첨단 무기에 참교육 당한 아이티 갱단",
+            "url": "https://www.youtube.com/watch?v=2oQ4qNnfng8",
+            "channel_name": "슈카월드",
+            "published_at": "2026-11-27 19:55:42 KST"
+          },
+          {
+            "title": "AI 데이터센터는 버블인가",
+            "url": "https://www.youtube.com/watch?v=glG__Zh1woE",
+            "channel_name": "슈카월드",
+            "published_at": "2026-11-26 19:06:54 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 2,
+        "summary": "삼성전자와 SK하이닉스 등 주요 반도체 기업에 대한 투자 전략을 다룹니다. 다음 주 코스피 시장에서 반도체 섹터의 중요성을 강조하며 투자자들에게 구체적인 대응 방안을 제시합니다.",
+        "refs": [
+          1,
+          1
+        ],
+        "reason": "삼성전자와 SK하이닉스 등 주요 반도체 기업에 대한 투자 전략을 다룹니다. 다음 주 코스피 시장에서 반도체 섹터의 중요성을 강조하며 투자자들에게 구체적인 대응 방안을 제시합니다.",
+        "related_videos": [
+          {
+            "title": "다음주 코스피 심상치 않습니다, 삼성전자, SK하이닉스 싹다 '이렇게' 하세요 (김장열 센터장)",
+            "url": "https://www.youtube.com/watch?v=7_RtJh8NbNo",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-28 20:00:28 KST"
+          },
+          {
+            "title": "다음주 코스피 심상치 않습니다, 삼성전자, SK하이닉스 싹다 '이렇게' 하세요 (김장열 센터장)",
+            "url": "https://www.youtube.com/watch?v=7_RtJh8NbNo",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-28 20:00:28 KST"
+          }
+        ]
+      },
+      {
+        "name": "데이터센터",
+        "freq": 1,
+        "summary": "AI 데이터센터 시장의 현황과 버블 가능성에 대해 논의합니다. 5000개가 넘는 데이터센터의 존재가 시장에 미치는 영향과 향후 전망을 분석합니다.",
+        "refs": [
+          10
+        ],
+        "reason": "AI 데이터센터 시장의 현황과 버블 가능성에 대해 논의합니다. 5000개가 넘는 데이터센터의 존재가 시장에 미치는 영향과 향후 전망을 분석합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "AI 데이터센터는 버블인가",
+            "url": "https://www.youtube.com/watch?v=glG__Zh1woE",
+            "channel_name": "슈카월드",
+            "published_at": "2026-11-26 19:06:54 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 1,
+        "summary": "삼성전자에 대한 투자 전략을 다룹니다. 다음 주 코스피 시장에서 삼성전자의 중요성을 강조하며 투자자들에게 구체적인 대응 방안을 제시합니다.",
+        "refs": [
+          1
+        ],
+        "reason": "삼성전자에 대한 투자 전략을 다룹니다. 다음 주 코스피 시장에서 삼성전자의 중요성을 강조하며 투자자들에게 구체적인 대응 방안을 제시합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "다음주 코스피 심상치 않습니다, 삼성전자, SK하이닉스 싹다 '이렇게' 하세요 (김장열 센터장)",
+            "url": "https://www.youtube.com/watch?v=7_RtJh8NbNo",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-28 20:00:28 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 1,
+        "summary": "SK하이닉스에 대한 투자 전략을 다룹니다. 다음 주 코스피 시장에서 SK하이닉스의 중요성을 강조하며 투자자들에게 구체적인 대응 방안을 제시합니다.",
+        "refs": [
+          1
+        ],
+        "reason": "SK하이닉스에 대한 투자 전략을 다룹니다. 다음 주 코스피 시장에서 SK하이닉스의 중요성을 강조하며 투자자들에게 구체적인 대응 방안을 제시합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "다음주 코스피 심상치 않습니다, 삼성전자, SK하이닉스 싹다 '이렇게' 하세요 (김장열 센터장)",
+            "url": "https://www.youtube.com/watch?v=7_RtJh8NbNo",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-28 20:00:28 KST"
+          }
+        ]
+      },
+      {
+        "name": "ACE 미국AI TOP6 Plus",
+        "freq": 1,
+        "summary": "ACE 미국AI TOP6 Plus ETF를 소개하며 AI 관련 주식에 대한 투자 방법을 설명합니다. 이 ETF를 통해 AI 산업에 한 번에 투자하는 방법을 제시합니다.",
+        "refs": [
+          2
+        ],
+        "reason": "ACE 미국AI TOP6 Plus ETF를 소개하며 AI 관련 주식에 대한 투자 방법을 설명합니다. 이 ETF를 통해 AI 산업에 한 번에 투자하는 방법을 제시합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법",
+            "url": "https://www.youtube.com/watch?v=j8EaDcK7Hc4",
+            "channel_name": "소수몽키",
+            "published_at": "2026-11-28 18:41:53 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 2
+        },
+        {
+          "name": "Social Security",
+          "freq": 3
+        },
+        {
+          "name": "Hoka",
+          "freq": 2
+        },
+        {
+          "name": "United Fidelity Bank",
+          "freq": 2
+        },
+        {
+          "name": "Donegal Group",
+          "freq": 2
+        },
+        {
+          "name": "Waymo",
+          "freq": 2
+        },
+        {
+          "name": "Samsung",
+          "freq": 1
+        },
+        {
+          "name": "American Airlines",
+          "freq": 1
+        },
+        {
+          "name": "TSMC",
+          "freq": 1
+        },
+        {
+          "name": "Amazon",
+          "freq": 1
+        },
+        {
+          "name": "SpaceX",
+          "freq": 1
+        },
+        {
+          "name": "Volkswagen",
+          "freq": 1
+        },
+        {
+          "name": "Saab",
+          "freq": 1
+        },
+        {
+          "name": "T Stamp",
+          "freq": 1
+        },
+        {
+          "name": "First-Citizens Bank & Trust Company",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 4
+        },
+        {
+          "name": "Black Friday",
+          "freq": 4
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 3
+        },
+        {
+          "name": "Retirement",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "Banking",
+          "freq": 2
+        },
+        {
+          "name": "Aviation",
+          "freq": 2
+        },
+        {
+          "name": "Data Centers",
+          "freq": 2
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "Cryptocurrency",
+          "freq": 1
+        },
+        {
+          "name": "Self-driving Cars",
+          "freq": 1
+        },
+        {
+          "name": "Small Business",
+          "freq": 1
+        },
+        {
+          "name": "Retail",
+          "freq": 1
+        },
+        {
+          "name": "Construction",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "SK하이닉스",
+          "freq": 2
+        },
+        {
+          "name": "삼성전자",
+          "freq": 2
+        },
+        {
+          "name": "Kakao",
+          "freq": 2
+        },
+        {
+          "name": "이노스페이스",
+          "freq": 1
+        },
+        {
+          "name": "CJ ENM",
+          "freq": 1
+        },
+        {
+          "name": "LG헬로비전",
+          "freq": 1
+        },
+        {
+          "name": "현대인프라코어",
+          "freq": 1
+        },
+        {
+          "name": "아이티원",
+          "freq": 1
+        },
+        {
+          "name": "카카오뱅크",
+          "freq": 1
+        },
+        {
+          "name": "신세계백화점",
+          "freq": 1
+        },
+        {
+          "name": "CJ올리브영",
+          "freq": 1
+        },
+        {
+          "name": "홈플러스",
+          "freq": 1
+        },
+        {
+          "name": "삼성",
+          "freq": 1
+        },
+        {
+          "name": "이재",
+          "freq": 1
+        },
+        {
+          "name": "최민희",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 6
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "Investment",
+          "freq": 3
+        },
+        {
+          "name": "Energy",
+          "freq": 3
+        },
+        {
+          "name": "Finance",
+          "freq": 3
+        },
+        {
+          "name": "Real Estate",
+          "freq": 2
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 2
+        },
+        {
+          "name": "Healthcare",
+          "freq": 2
+        },
+        {
+          "name": "E-commerce",
+          "freq": 2
+        },
+        {
+          "name": "Construction",
+          "freq": 2
+        },
+        {
+          "name": "Fisheries",
+          "freq": 2
+        },
+        {
+          "name": "Aviation",
+          "freq": 1
+        },
+        {
+          "name": "Content",
+          "freq": 1
+        },
+        {
+          "name": "Digital Assets",
+          "freq": 1
+        },
+        {
+          "name": "Automotive",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
