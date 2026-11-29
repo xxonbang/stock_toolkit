@@ -1,0 +1,694 @@
+{
+  "generated_at": "2026-11-29 20:01 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "Data Center",
+        "reason": "AI 기술 발전과 데이터 수요 증가로 데이터 센터 관련 투자가 주목받고 있습니다 (총 4건).",
+        "us_news_refs": [
+          16,
+          39,
+          50,
+          80
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Google halts 'illegal construction' of Belgian AI data centre - BBC",
+            "title_ko": "Google, 벨기에 AI 데이터센터 '불법 건설' 중단",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+            "published_at": "2026-11-29 11:28:05 KST"
+          },
+          {
+            "title": "AI data center boom strains construction labor across the U.S. - CNBC",
+            "title_ko": "AI 데이터센터 붐, 미국 전역 건설 노동력 압박",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
+            "published_at": "2026-11-28 23:00:01 KST"
+          },
+          {
+            "title": "I'm an astronomer. Here's why Elon Musk's planned one million satellites could be a very bad idea - BBC Sky at Night Magazine",
+            "title_ko": "천문학자로서, Elon Musk의 계획된 100만 개 위성이 매우 나쁜 아이디어인 이유",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVVhUTRHaXpfMXp5Zi1DZTdCTVRCczVLZ3hzWjdfT0hCaEZOZjM4MEVEMlc0RHEzanF2NUlfa0NKZjFQQnhBWkhFbHRIYzZIdFBPTjVuTXdFazFGNUdZd291TnN5V0xZWm5YVU5sYjRzbFJYMnRxVFgyUXdqNjQ4M1g2enFRVlI4bHg3VjcyQjU1QUNYS1JxejJOMk1xZ1Y5OFpPa0x6cDY?oc=5",
+            "published_at": "2026-11-28 17:03:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 칩 수요와 빅테크 기업들의 AI 관련 투자가 시장의 관심을 받고 있습니다 (총 12건).",
+        "us_news_refs": [
+          3,
+          15,
+          22,
+          25,
+          28,
+          32,
+          36,
+          38,
+          39,
+          48,
+          49,
+          80
+        ],
+        "related_news": [
+          {
+            "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
+            "title_ko": "Google DeepMind 대표, AI 능력 비약적 발전은 자체 개선 덕분",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5",
+            "published_at": "2026-11-29 14:02:38 KST"
+          },
+          {
+            "title": "How many Americans are finding inventive ways to save on grocery costs - CBS News",
+            "title_ko": "미국인, 식료품 비용 절감 위한 창의적 방법 찾기",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRzR6NFppQ2YyUmEtNkJFbk84RWladWVWLV8tTnlLRjAwaWFwdm5sNkhOYThubTBHUzBRNUQ2U0pVRWZPa3FLYnVXWktlLW5kMFlkVlAxRU42aVl3Sm5mQkN3SUxuanFkMUpaYXRSLXZGZk44RnF0bjFjT3RBV0wtZHBB?oc=5",
+            "published_at": "2026-11-29 11:34:26 KST"
+          },
+          {
+            "title": "What smart people are saying about Leopold Aschenbrenner's leaked investor letter - Business Insider",
+            "title_ko": "똑똑한 사람들이 Leopold Aschenbrenner의 유출된 투자 서한에 대해 말하는 것",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU01MMUFQOVhWbzZsZDFQXzQ0RWwwblNfNXRZT3dqLXlXU2VCOTQxZ0xlYVhCcUdwcnk0eWFVYldSYm9nVVd3YVloRE9ORk9fMDNJMHJBUUo0eHBHdDV1QzJlUHktMmRxUGZHSEFWOUxjN2s5UHVxTUtqUFFUWWlCSEJWQXkzdmRKRW01M3Zob0pia3l6MHhtc1JiXzhONHhTV01CVHdNYkZKQ0k4MFpBVg?oc=5",
+            "published_at": "2026-11-29 07:42:00 KST"
+          },
+          {
+            "title": "Nvidia Chip Buyers in California Are Under Chinese Control - Newser",
+            "title_ko": "Nvidia 칩 구매자, 캘리포니아서 중국 통제 하에",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQy1VTGZuZUFYUHZDZFRjbXpxWlA5RWsydnJqSlVYYnNudTR4aHo4ZzdLY1BWdkhya0VlNXR5THNKMk4wdVpuTWtxR28wRmhweU16N2FlTXhHWnpGOHQ3MFpJUG5mZldrVExMOWROU3VKT1l4VXlpVUN1NFBETjlaNFZlYWNzdng1b3Znc2RGWVNsQmJ1Ym90Z0s5Uy1fUQ?oc=5",
+            "published_at": "2026-11-29 05:50:00 KST"
+          },
+          {
+            "title": "Musk says Google has ‘expressed interest’ in renting more AI computing power from SpaceX - The Hill",
+            "title_ko": "Musk, Google이 SpaceX AI 컴퓨팅 파워 추가 임대 '관심 표명'",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dzlVdEZ3VmlKY3BoX1g0ckViZTlxZ1BKS05jcnBxVVc0T2FVdm1sZ3pkcFhBbGNINXV5OWVVdkJXbU96Q21fc0VvQ3ROcThuTmlqT2JRa3JVWXEyUW5rbHVBMGRRbEprYkp4QjFWU0lROGx5TEHSAXtBVV95cUxPbTlxdmY2Q1lkV1lEVk1KNkFlWlRrenBWZlZxMWJuSGZsY1ppU3dLa2MwMWZkZzExYWV5MmZDNThKTWZKSElUNFBtWElaRE16X0VtTy1qaFQtRVdEVjJkX3UzREdUWl82UVhnbDh4dDFiaEVRNG53TEVfU0U?oc=5",
+            "published_at": "2026-11-29 04:30:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Alphabet",
+        "reason": "AI 기술 개발 및 클라우드 사업 성장에 대한 기대감이 투자자들의 관심을 끌고 있습니다 (총 3건).",
+        "us_news_refs": [
+          3,
+          16,
+          28,
+          32
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
+            "title_ko": "Google DeepMind 대표, AI 능력 비약적 발전은 자체 개선 덕분",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb19GLUViamFBNkd0MDliWUJqWmpsUUVWQzdVVTc0T2gyYS0zck53dGQycE1lZEFoVXF4TEdTZzNBOHJoNnZma2owWTFUeXhCQjR4N1ZxZnJiZXNrZmRnck1sUmpZNUdHRWFpNDhWNUV5U24xWDcyWVdQZ1dHeVg0dVIwMDI?oc=5",
+            "published_at": "2026-11-29 14:02:38 KST"
+          },
+          {
+            "title": "Google halts 'illegal construction' of Belgian AI data centre - BBC",
+            "title_ko": "Google, 벨기에 AI 데이터센터 '불법 건설' 중단",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5",
+            "published_at": "2026-11-29 11:28:05 KST"
+          },
+          {
+            "title": "Musk says Google has ‘expressed interest’ in renting more AI computing power from SpaceX - The Hill",
+            "title_ko": "Musk, Google이 SpaceX AI 컴퓨팅 파워 추가 임대 '관심 표명'",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dzlVdEZ3VmlKY3BoX1g0ckViZTlxZ1BKS05jcnBxVVc0T2FVdm1sZ3pkcFhBbGNINXV5OWVVdkJXbU96Q21fc0VvQ3ROcThuTmlqT2JRa3JVWXEyUW5rbHVBMGRRbEprYkp4QjFWU0lROGx5TEHSAXtBVV95cUxPbTlxdmY2Q1lkV1lEVk1KNkFlWlRrenBWZlZxMWJuSGZsY1ppU3dLa2MwMWZkZzExYWV5MmZDNThKTWZKSElUNFBtWElaRE16X0VtTy1qaFQtRVdEVjJkX3UzREdUWl82UVhnbDh4dDFiaEVRNG53TEVfU0U?oc=5",
+            "published_at": "2026-11-29 04:30:00 KST"
+          },
+          {
+            "title": "Microsoft warns of AI-powered ‘attack factories’ as vulnerability reports surge ninefold - Ynetnews",
+            "title_ko": "Microsoft, 취약점 보고 9배 급증 속 AI 기반 '공격 공장' 경고",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaUV5ZEFsamJIM3BDeXVCQXJ4OXp1cXhmWXRnLXMtN3NMYUFlSEdXaTMya1l4THdfZDNpNk9scGRBQXJFVk91dW1IcUZSOFhhekNPWEZfSk4wa3lXU1VmWW13UWpCWi15ZnlGS0Rn?oc=5",
+            "published_at": "2026-11-29 02:52:01 KST"
+          }
+        ]
+      },
+      {
+        "name": "Trump",
+        "reason": "정치적 이슈와 관련된 언급이 빈번하게 발생하며 시장의 주목을 받고 있습니다 (총 4건).",
+        "us_news_refs": [
+          2,
+          33,
+          35,
+          48
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Trump-backed crypto token plunges by more than 50 percent overnight - The Washington Post",
+            "title_ko": "트럼프 지지 암호화폐 토큰, 하룻밤 새 50% 이상 폭락",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
+            "published_at": "2026-11-29 15:29:15 KST"
+          },
+          {
+            "title": "Trump Fan Goes to Trump’s Meme Coin Dinner, Ends Up Sorrowful in the Pouring Rain - Futurism",
+            "title_ko": "트럼프 팬, 트럼프 밈 코인 저녁 식사 갔다가 비 속에서 슬픔에 잠겨",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWpEOTVtWHpNVmdiSWdnUVRBMjVHcUZfLVJMVDBNZWlMTktTNjNZRlVYekQ5enh1MEpfRlNndTVVMy1DLTN0QmswYm9CQ3VyY2h3WFRjUzdSbDNyLVVvQVh3bGY3UGNxUzVwVUNtVzh6anlmWlRwdjVBZFJ4Rm1tUEp6aFNWZDJUcUE?oc=5",
+            "published_at": "2026-11-29 02:48:00 KST"
+          },
+          {
+            "title": "Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs - Fox Business",
+            "title_ko": "트럼프, 21,000명 일자리 지원 예상되는 애리조나 대규모 칩 공장 확장 착공",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObkhDMWNla21sdDk4cHB4QnR4MUY3NHhPRUJzaFBxLWswOUdHbnFOX2lSWGZjaFdGeWxoWkw1LUtGeHIyV0pzT2FJeEVWTmpYOC1TeldLOVB6Q3pzeDVKcmxteF9FdGI3d3EyX1Y3VUFWQy1UcU43WGtLb1MyN0JRRnRpU3J4aGp3N3Fwb0tmNC16VEhkNGhBRXQ3eTc5SmtCRkppUGJvMzdRMFItR0VnWWVNcjZncE51VHlWZtIBwgFBVV95cUxOWE5MVGYtUS02Qmg5U0lvaExPV3E2Z1lpOWh0cDlPUDRxQ0c2MGlqSDlGY0p0N0c0eXNScXlLVXNHd05JOFgzenY1ZHZ1bm81bnhWdDA2ZUcyT250RzAwd045S3lUaHhQTGZYR2NGZURMbjNQMkc5THNIVkZHSDVSenBHbFV0UHBPaWp1N09pcnVBVmV4cnlpNHR2NnRMcmFaSlFHTmVGbmpzbFYyTEZnWGg4UGN5NUdpSFF1cHp3M3Rldw?oc=5",
+            "published_at": "2026-11-29 00:51:00 KST"
+          },
+          {
+            "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
+            "title_ko": "새 인플레이션 데이터, 도널드 트럼프 대통령 경제와 AI 주도 주식 시장에 우려스러운 소식 가져와",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUk5MUlGV0lzbjRxYUVPYkZzTzRHTFh0enUtSHRjRlRXM0EzdV9mWGE2MS1sTjZtWDdBNWR2TWZkUVo0OEhKay1PRFN2dTZHT0xYTXJvMy1pTEdac3lFZlZiOW5SVXgyMWZoc1I1WGhaUFZ1RUNla2JjSmJ4Z2xQTUd6cl9DNkZZMVhObFl3YmFiZXJ5LVJ3Zzc3cTZWbjRlQmJUVmw2VmpuazVUd0VWRG53UUVYdXZqcVNPMmNIQ2pCdw?oc=5",
+            "published_at": "2026-11-28 18:06:02 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "부동산",
+        "reason": "부동산 시장의 현안과 관련된 다양한 논의가 지속적으로 이루어지고 있습니다 (총 5건).",
+        "kr_news_refs": [
+          8,
+          16,
+          17,
+          51,
+          91
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "李대통령, 기자들과 북악산 산행·오찬…'백돌이' 농담부터 부동산 현안까지 - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xUE45eVA3enJPbWs5bEN5eFRYRTRuV245bXZ6OVBMc01keGVTbVlIbmtJaThSUjRUOElrTHlFNVlvRHNSdGZockZPcHVvMnV0Y3FoUWZhcHNVY1I1bEZsQ3hNUVR1Rnc5VjhzVXRSdnU?oc=5",
+            "published_at": "2026-11-29 17:24:04 KST"
+          },
+          {
+            "title": "서울 집값 1년 4개월 만에 '하락' 전망 - MBC 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NZEdrUXBxUzNHNklYb1p3Qk10UXB6eml6OElqZnViMFRMbm43YnJ1alFTV1FnREhpTkJuSVFyd00wQ2J2M0x4czdnVEE5MWtSc3I0Y3FKVjBPeHRnWDQ1ZDNBWURURHA5TmluLVI3S3VIdzRP0gF0QVVfeXFMT2tXUVdrMEZXb0xLeW9nWkhPVFMybkY4YXM2bElrR3BpQmhVYkhxS2RtS1ZTbFZ0anBUTWtiSHhVTjhTMVdNNm9UOU9KNXZkbEFBaWxvYzlPNTlIRERqc1BrX3A3TVZpM0xFQTh3Smd5MWZxZXk?oc=5",
+            "published_at": "2026-11-29 14:57:01 KST"
+          },
+          {
+            "title": "\"집값 내가 올렸냐?\"…3700만원 찍힌 고지서에 '부글부글' [김익환의 부처 핸즈업] - 한국경제",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NenBZQ2RqTE1fSm1mT1N0NjA5c3BJYUlyR0syZ2hYV3J4bDBJX1dXdWRTV2o2azU0RF9DMjlsMHk4Y29xWGFnWlJUVE93SmI2Q2Q5TDFiZlMwQQ?oc=5",
+            "published_at": "2026-11-29 14:24:02 KST"
+          },
+          {
+            "title": "\"매물 쌓이고 거래량 확 줄어\" 고평가된 집값 수십억씩 하락",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/politics/12221191",
+            "published_at": "2026-11-29 18:01:11 KST"
+          },
+          {
+            "title": "강남 고가단지 '줄하락' … 3년10개월 만에 최대폭",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/realestate/12221148",
+            "published_at": "2026-11-29 17:26:12 KST"
+          }
+        ]
+      },
+      {
+        "name": "증권시장안정펀드",
+        "reason": "증권 시장 안정화 방안에 대한 논의가 활발하게 진행되고 있습니다 (총 3건).",
+        "kr_news_refs": [
+          7,
+          9,
+          24
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "거래소 이사장 고사한 김용범…李대통령 \"증안펀드도 하자는 대로\" - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qaERrNFJ2VTJZT3JyV1oxY0lXdGtOVlB2OXV6WVVValpNak9XaDY4RFRCZGloVmk5c3duOHM0cU5PWjdCbDJBeldud3l5VF91RVlJbjdBYWF4dnhDeTFMUDgwOE5qQWNPQ29TcV93eHI?oc=5",
+            "published_at": "2026-11-29 17:34:08 KST"
+          },
+          {
+            "title": "10조 증안펀드 실탄 장전 완료…이 대통령 '단기 심리엔 도움' - 머니투데이 - 머니투데이",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wdU1sRktVcWs4NlkxNThfSG4tdUJOdDJMUUJ6RUZxckpDajB5WWRrWUdnYTNIZHpJbXhseC00NkFmSjhaNmtqV0RKUlg0OUZTOGhPQjRSOTV5ZVVvakZYc1pyNWk0dlNO0gFuQVVfeXFMUF81aXNHNV93OUo2U2prdVY2NkgwR051ZmJTWkhObDRJUlh5NnN2VXlkOVpSc2E2U2QwTEhWVG1jMk90M2JYVHlIWGhCelJRQlloZzg5YkFuNTI5OVBqdXRZMkpMbmNxWFBKTlRzblE?oc=5",
+            "published_at": "2026-11-29 17:05:49 KST"
+          },
+          {
+            "title": "10조원대 증안펀드 자금 납입키로…발동요건도 재논의",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261129053400002",
+            "published_at": "2026-11-29 19:34:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "reason": "국내 반도체 산업의 경쟁력 강화 및 관련 기술 개발에 대한 소식이 주목받고 있습니다 (총 4건).",
+        "kr_news_refs": [
+          1,
+          5,
+          14,
+          52
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\" - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByOHE0TlZxVnZuQm5EejQwa2gtYVpINXJiMEJvR3J5dG9IckVvQ084UUJIWmlPN1ByZXQyMU5qUWYtZ3NvbTJwc0twcVRtT09EUms3bnZJRDFlVmNBbHBnSFFZa3RPR0UwWFNUREk5YVk?oc=5",
+            "published_at": "2026-11-29 18:33:50 KST"
+          },
+          {
+            "title": "576조 반도체 호황 ‘열매’ 7%만 가계 몫…그마저 IT업종 성과급으로 - 한겨레",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44aWJBVzRZdzA5eXA0dTQtZFFOLU9EakdvYmpRSnNBRmlKb243R0ZoemVCdWZ0bmlza2IxUXNTc3dPeFc5emxKaFVHZDdNMEZVMUJJcWRVVnJzdWJCM1JHZU81WWhIZnM?oc=5",
+            "published_at": "2026-11-29 17:40:00 KST"
+          },
+          {
+            "title": "금융당국, '10년 고정' 주담대 출시 유도…은행권 규제 완화 검토 - KBC광주방송",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZSEhxdklwd2tjYlpCeU5QTXd4WnJ2TGNlYm13Q0pJYUJSWVk3UE9UWDg4cXFLdDZMdzIzZ0tla3dRS3JfZWtYYW0tclRhYXUxVFRIT2NtSjJEc25sN0tKMw?oc=5",
+            "published_at": "2026-11-29 15:43:13 KST"
+          },
+          {
+            "title": "李 \"기업간 경쟁시대 아냐 … 기업을 선수로 내세운 국가경쟁시대\"",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/politics/12221192",
+            "published_at": "2026-11-29 18:01:11 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "reason": "반도체 산업의 주요 플레이어로서 시장 상황과 기술 개발에 대한 관심이 높습니다 (총 2건).",
+        "kr_news_refs": [
+          1,
+          5
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\" - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByOHE0TlZxVnZuQm5EejQwa2gtYVpINXJiMEJvR3J5dG9IckVvQ084UUJIWmlPN1ByZXQyMU5qUWYtZ3NvbTJwc0twcVRtT09EUms3bnZJRDFlVmNBbHBnSFFZa3RPR0UwWFNUREk5YVk?oc=5",
+            "published_at": "2026-11-29 18:33:50 KST"
+          },
+          {
+            "title": "576조 반도체 호황 ‘열매’ 7%만 가계 몫…그마저 IT업종 성과급으로 - 한겨레",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44aWJBVzRZdzA5eXA0dTQtZFFOLU9EakdvYmpRSnNBRmlKb243R0ZoemVCdWZ0bmlza2IxUXNTc3dPeFc5emxKaFVHZDdNMEZVMUJJcWRVVnJzdWJCM1JHZU81WWhIZnM?oc=5",
+            "published_at": "2026-11-29 17:40:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "AI가 돈 버는 시대가 도래했으며, AI 관련 주식에 투자하는 방법이 논의되었습니다. 또한, AI 시대에 이더리움의 중요성이 강조되었습니다.",
+        "refs": [
+          5,
+          8
+        ],
+        "reason": "AI가 돈 버는 시대가 도래했으며, AI 관련 주식에 투자하는 방법이 논의되었습니다. 또한, AI 시대에 이더리움의 중요성이 강조되었습니다.",
+        "related_videos": [
+          {
+            "title": "블랙록 비트코인 ETF 창시자가 말하는 AI 시대 이더리움이 더 중요해지는 이유 | 조셉 샬롬, 샤프링크 CEO [Global Money Talk]",
+            "url": "https://www.youtube.com/watch?v=idDnPOHVMME",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-11-29 15:00:39 KST"
+          },
+          {
+            "title": "다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법",
+            "url": "https://www.youtube.com/watch?v=j8EaDcK7Hc4",
+            "channel_name": "소수몽키",
+            "published_at": "2026-11-28 18:41:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 1,
+        "summary": "삼성전자와 SK하이닉스에 대한 언급이 있었으며, 향후 급등 시 매도 전략이 제시되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "삼성전자와 SK하이닉스에 대한 언급이 있었으며, 향후 급등 시 매도 전략이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 정말 무서울 겁니다, 앞으로 급등할 때마다 파세요 (남석관 회장 풀버전)",
+            "url": "https://www.youtube.com/watch?v=Gj1TOKAvL4s",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-29 17:45:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "바이오",
+        "freq": 1,
+        "summary": "환자 맞춤형 항암 백신 개발에 도전하는 모더나와 테라젠바이오, 브리즈바이오의 새로운 시장 개척에 대한 내용이 다루어졌습니다.",
+        "refs": [
+          7
+        ],
+        "reason": "환자 맞춤형 항암 백신 개발에 도전하는 모더나와 테라젠바이오, 브리즈바이오의 새로운 시장 개척에 대한 내용이 다루어졌습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "환자마다 다른 항암 백신을 만든다? 모더나가 도전하는 새로운 시장 | 백순명 테라젠바이오 대표, 이근우 브리즈바이오 대표 [더 바이오]",
+            "url": "https://www.youtube.com/watch?v=DCH6sOqAlK0",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-11-29 08:00:07 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 1,
+        "summary": "향후 급등 시 매도 전략이 제시되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "향후 급등 시 매도 전략이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 정말 무서울 겁니다, 앞으로 급등할 때마다 파세요 (남석관 회장 풀버전)",
+            "url": "https://www.youtube.com/watch?v=Gj1TOKAvL4s",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-29 17:45:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 1,
+        "summary": "향후 급등 시 매도 전략이 제시되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "향후 급등 시 매도 전략이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 정말 무서울 겁니다, 앞으로 급등할 때마다 파세요 (남석관 회장 풀버전)",
+            "url": "https://www.youtube.com/watch?v=Gj1TOKAvL4s",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-29 17:45:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "이더리움",
+        "freq": 1,
+        "summary": "AI 시대에 이더리움의 중요성이 더 커질 것이라는 분석이 있었습니다.",
+        "refs": [
+          5
+        ],
+        "reason": "AI 시대에 이더리움의 중요성이 더 커질 것이라는 분석이 있었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "블랙록 비트코인 ETF 창시자가 말하는 AI 시대 이더리움이 더 중요해지는 이유 | 조셉 샬롬, 샤프링크 CEO [Global Money Talk]",
+            "url": "https://www.youtube.com/watch?v=idDnPOHVMME",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-11-29 15:00:39 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 2
+        },
+        {
+          "name": "Eli Lilly",
+          "freq": 4
+        },
+        {
+          "name": "Alphabet",
+          "freq": 3
+        },
+        {
+          "name": "Trump",
+          "freq": 4
+        },
+        {
+          "name": "SpaceX",
+          "freq": 3
+        },
+        {
+          "name": "Amazon",
+          "freq": 2
+        },
+        {
+          "name": "Target",
+          "freq": 3
+        },
+        {
+          "name": "Bitcoin",
+          "freq": 2
+        },
+        {
+          "name": "Netflix",
+          "freq": 1
+        },
+        {
+          "name": "Binance",
+          "freq": 1
+        },
+        {
+          "name": "Apple",
+          "freq": 1
+        },
+        {
+          "name": "Microsoft",
+          "freq": 1
+        },
+        {
+          "name": "TSMC",
+          "freq": 1
+        },
+        {
+          "name": "Hoka",
+          "freq": 1
+        },
+        {
+          "name": "Patagonia",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 4
+        },
+        {
+          "name": "Data Center",
+          "freq": 5
+        },
+        {
+          "name": "Cryptocurrency",
+          "freq": 4
+        },
+        {
+          "name": "Retail",
+          "freq": 2
+        },
+        {
+          "name": "Obesity Drugs",
+          "freq": 2
+        },
+        {
+          "name": "Cancer Drugs",
+          "freq": 2
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 2
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "Travel",
+          "freq": 2
+        },
+        {
+          "name": "Oil",
+          "freq": 1
+        },
+        {
+          "name": "Streaming Services",
+          "freq": 1
+        },
+        {
+          "name": "Banking",
+          "freq": 1
+        },
+        {
+          "name": "Groceries",
+          "freq": 1
+        },
+        {
+          "name": "Fashion",
+          "freq": 1
+        },
+        {
+          "name": "Electronics",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "freq": 2
+        },
+        {
+          "name": "현대자동차",
+          "freq": 2
+        },
+        {
+          "name": "SK",
+          "freq": 1
+        },
+        {
+          "name": "한미약품",
+          "freq": 1
+        },
+        {
+          "name": "BNK",
+          "freq": 1
+        },
+        {
+          "name": "삼성생명",
+          "freq": 1
+        },
+        {
+          "name": "LG유플러스",
+          "freq": 1
+        },
+        {
+          "name": "SOOP",
+          "freq": 1
+        },
+        {
+          "name": "전북 현대",
+          "freq": 1
+        },
+        {
+          "name": "울산 HD",
+          "freq": 1
+        },
+        {
+          "name": "강원",
+          "freq": 1
+        },
+        {
+          "name": "인천",
+          "freq": 1
+        },
+        {
+          "name": "다이소",
+          "freq": 1
+        },
+        {
+          "name": "한국전력",
+          "freq": 1
+        },
+        {
+          "name": "쌍용자동차",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "부동산",
+          "freq": 5
+        },
+        {
+          "name": "가상자산",
+          "freq": 2
+        },
+        {
+          "name": "증권시장안정펀드",
+          "freq": 3
+        },
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "의약품",
+          "freq": 2
+        },
+        {
+          "name": "주택담보대출",
+          "freq": 2
+        },
+        {
+          "name": "간병인보험",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        },
+        {
+          "name": "토큰증권",
+          "freq": 1
+        },
+        {
+          "name": "퇴출 기준 완화",
+          "freq": 1
+        },
+        {
+          "name": "부동산 현안",
+          "freq": 1
+        },
+        {
+          "name": "GLP-1 비만약",
+          "freq": 1
+        },
+        {
+          "name": "암호체계",
+          "freq": 1
+        },
+        {
+          "name": "임금체불",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
