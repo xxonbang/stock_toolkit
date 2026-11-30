@@ -1,241 +1,29 @@
 {
-  "generated_at": "2026-11-30 07:31 KST",
+  "generated_at": "2026-11-30 20:01 KST",
   "phase": 2,
   "us": {
-    "top3_sectors": [
-      {
-        "name": "AI",
-        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 14건)",
-        "us_news_refs": [
-          4,
-          8,
-          9,
-          12,
-          13,
-          26,
-          28,
-          31,
-          34,
-          37,
-          41,
-          44,
-          46,
-          47
-        ],
-        "related_news": [
-          {
-            "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings - NBC News",
-            "title_ko": "Khanna 의원, Nvidia CEO에게 AI 칩 중국 유입 경위 질의 예정",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
-            "published_at": "2026-11-30 05:56:15 KST"
-          },
-          {
-            "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions - The Guardian",
-            "title_ko": "AI 솔루션 홍수 속 수학자들, 의미 찾기 고심",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
-            "published_at": "2026-11-30 03:36:00 KST"
-          },
-          {
-            "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week - Yahoo Finance",
-            "title_ko": "Nvidia, OpenAI의 수정구슬, 강한 미국 소비자: 이번 주 주목할 것",
-            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVjlPWm1xUzZ2R0E0X0VHNE9wX29WT2tQdGszeERpZ2NPUERoeEN4TEcxak1yZEpPQnllVFp1QlJ5SU5PVlNqTkFMRGlxVE9EYVFyYU5lRnJQVExFd09lZUtjUzdudkhrQTUwZGUwTEFWREFqeG1SNDVkYmxKZktKNVBVTHVzMkMtMi1RZXNvdzZRemVyU19uVTJ6czIyR0pnNXNjaG5meFpHZml5TzlBMFhSVjllWm8zY2ZwSHJrQ2RBeGJ5eUkyU19INGlMdUdyanlOT0REQjFheUZvUy14LV9Fbw?oc=5",
-            "published_at": "2026-11-30 02:58:46 KST"
-          },
-          {
-            "title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang - CNN",
-            "title_ko": "하원 정보위원장, Nvidia 스캔들 조사 Alice Huang에 집중",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2cwVjZzMFJyMXNHMUNmQU5QbjlnVF91Sm5FWGhtYmFfUm9jT1RxZnBocHhMVVZlcjZ2OGZxbFJHaGdZS0NtNFFNUmtEcGR5bHMyckFaS0NxU0puQ3lXcVpuR0d5YURCdTdzNE9BX2RwUHN4S2tRSjc1enRsNEJoY2hzaGxxZ2s2bFNnVHRmOA?oc=5",
-            "published_at": "2026-11-30 01:52:20 KST"
-          },
-          {
-            "title": "Kevin Hassett defends Huang reinstatement - Politico",
-            "title_ko": "Kevin Hassett, Huang 복직 옹호",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFpZbnFsdEFYcmtHdmticW9mZGQtTE9PVXhWcmlEcDRtVG5xSWF0b2Q4alp3bFMyM1VBLTFoUXMzN3ZDc0NqdkwtaGNaeURFSmVXWGZxQTBDYkJXZFlCMkZfTGFKdlhQOGR4NDBsY2J0WGx6YTlxaUVMWThFWHpWdnpUU0VpOW1tb012Z2V3?oc=5",
-            "published_at": "2026-11-30 01:48:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "Cyber Monday",
-        "reason": "연말 쇼핑 시즌을 맞아 관련 기업들의 실적 기대감이 반영됨 (총 4건)",
-        "us_news_refs": [
-          2,
-          3,
-          5,
-          29
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "Walmart Cyber Monday Deals are here: Save big on Dyson, Shark, Ninja and more - Yahoo",
-            "title_ko": "Walmart 사이버 먼데이 딜 시작: Dyson, Shark 등 대폭 할인",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVndwUVJOdlZZb3JxeGg2QzhzTzJOUDdSVEtCSHlWZE1jdDdGRnZWSHlZV2VRMEx1MXBjLTJtNjVDdzgycmFYWkxuTFU4eE1rMWpGVl9GQ09OYVpJRlA1d1lZc2lRQUU0ODh4czJQWDV4WGtDY081elk5RHlxRFl5Zm9QQVFyMG5wR1pjanhIWXpRd3dhc2doblFrNDJBMEVwYlZmNy1LWmp4SEJtaG5HUE00dlB4NnVLbG1ySS1NcElxdXAtdkFHM0RMZzk3WmhuNUZ1VllRTlhBQUZj?oc=5",
-            "published_at": "2026-11-30 07:11:44 KST"
-          },
-          {
-            "title": "Black Friday online spending climbs to $13.1 billion, data shows - The Washington Post",
-            "title_ko": "블랙프라이데이 온라인 지출 131억 달러 기록",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNem13d3dkRnItWDU0ZXhGb3ZNX1ozUUZkbXdHMWVBb2lhZHNWa2Q1WUlvcHVmNUpneURuRk9FUTVHT1VEZWZlRmhuTmpoalQ2anR5ZTVjVzlzX2V3OU1CX2d0V05NY1A3VGQtdmZnbEJpN2tPU1RqZ3pBMEtTMHVnT3I3RXc4Zkk0RmlvRUNXTENsYVBSaFBFRUVvVnNoUEllUjFfMnNlRktCdHUweXkw?oc=5",
-            "published_at": "2026-11-30 06:39:41 KST"
-          },
-          {
-            "title": "These are some of our favorite Cyber Monday deals under $100 - The Verge",
-            "title_ko": "100달러 미만 추천 사이버 먼데이 딜",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS25od3MxLXFsNUVMcWNWNkFPUExyeVlhNzZoMVhwMndiNVJuZTdoYmFKQ01RYUV4ZU1UYV80OHVjZUFBQ1RuMHBiX2VpMUl6UFFLTi1uZ3doOVNQX0ZIdzRyeXcxdDl0SlVMNkgtYWw1WTNoWGp1Y3QtRHhHLXVJZHIyckpxRnFLOHB6eTVyUHNoM1BW?oc=5",
-            "published_at": "2026-11-30 04:48:46 KST"
-          },
-          {
-            "title": "The best Cyber Monday deals you can already shop - The Verge",
-            "title_ko": "지금 쇼핑 가능한 최고의 사이버 먼데이 딜",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2VxdE9XcWRpT2hkZlpJdXlxODgwd2FGYkFHSW9waTk2WWE1TXNfa2Z6SXhPS1dMb00xZ0xVM3JJQjNoa3RJbW5Hbk5ZNFo2VEZvZEJIMlRXNG1kdWJQUDl5ZHBuY0hycjhidUJkSjc4SVBNUXMxcmhKRVZzcW5pWkZBT2E3bnBpU0xiUVA1anNYNW9KZ2F5enBqT1FkSE9v?oc=5",
-            "published_at": "2026-11-30 00:14:23 KST"
-          }
-        ]
-      },
-      {
-        "name": "Chips",
-        "reason": "AI 칩 수요 강세와 관련 기업들의 실적 호조가 주목받고 있음 (총 4건)",
-        "us_news_refs": [
-          4,
-          8,
-          12,
-          13
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings - NBC News",
-            "title_ko": "Khanna 의원, Nvidia CEO에게 AI 칩 중국 유입 경위 질의 예정",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
-            "published_at": "2026-11-30 05:56:15 KST"
-          },
-          {
-            "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions - The Guardian",
-            "title_ko": "AI 솔루션 홍수 속 수학자들, 의미 찾기 고심",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUU5cGE3MUZiN29oWXNmVlVxVzJqOVpMNGxHNzVIZGdfSUdZTHNsTmluMDR0WmJ4bnlyaTcya19nRDJqQjgzcTJlb29VV1JpU3VqNGVELUNQWG9kSHZRVk1SMnR4S2Z2cTBwTEdFYk56d2lOeGNIQ0Vjd0dBRXRnakNVV0IxUWpIZTZRSlNXR2JzdTRMTlNNMmtFdFk?oc=5",
-            "published_at": "2026-11-30 03:36:00 KST"
-          },
-          {
-            "title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang - CNN",
-            "title_ko": "하원 정보위원장, Nvidia 스캔들 조사 Alice Huang에 집중",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2cwVjZzMFJyMXNHMUNmQU5QbjlnVF91Sm5FWGhtYmFfUm9jT1RxZnBocHhMVVZlcjZ2OGZxbFJHaGdZS0NtNFFNUmtEcGR5bHMyckFaS0NxU0puQ3lXcVpuR0d5YURCdTdzNE9BX2RwUHN4S2tRSjc1enRsNEJoY2hzaGxxZ2s2bFNnVHRmOA?oc=5",
-            "published_at": "2026-11-30 01:52:20 KST"
-          },
-          {
-            "title": "Kevin Hassett defends Huang reinstatement - Politico",
-            "title_ko": "Kevin Hassett, Huang 복직 옹호",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFpZbnFsdEFYcmtHdmticW9mZGQtTE9PVXhWcmlEcDRtVG5xSWF0b2Q4alp3bFMyM1VBLTFoUXMzN3ZDc0NqdkwtaGNaeURFSmVXWGZxQTBDYkJXZFlCMkZfTGFKdlhQOGR4NDBsY2J0WGx6YTlxaUVMWThFWHpWdnpUU0VpOW1tb012Z2V3?oc=5",
-            "published_at": "2026-11-30 01:48:00 KST"
-          }
-        ]
-      }
-    ],
+    "top3_sectors": [],
     "top3_stocks": [
       {
-        "name": "Nvidia",
-        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 10건)",
+        "name": "Coinbase",
+        "reason": "암호화폐 거래소 Coinbase의 언급 빈도가 높아 관련 섹터가 주목받고 있습니다 (총 2건).",
         "us_news_refs": [
           4,
-          9,
-          12,
-          13,
-          26,
-          28,
-          34,
-          37,
-          42,
-          50
-        ],
-        "related_news": [
-          {
-            "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings - NBC News",
-            "title_ko": "Khanna 의원, Nvidia CEO에게 AI 칩 중국 유입 경위 질의 예정",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
-            "published_at": "2026-11-30 05:56:15 KST"
-          },
-          {
-            "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week - Yahoo Finance",
-            "title_ko": "Nvidia, OpenAI의 수정구슬, 강한 미국 소비자: 이번 주 주목할 것",
-            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVjlPWm1xUzZ2R0E0X0VHNE9wX29WT2tQdGszeERpZ2NPUERoeEN4TEcxak1yZEpPQnllVFp1QlJ5SU5PVlNqTkFMRGlxVE9EYVFyYU5lRnJQVExFd09lZUtjUzdudkhrQTUwZGUwTEFWREFqeG1SNDVkYmxKZktKNVBVTHVzMkMtMi1RZXNvdzZRemVyU19uVTJ6czIyR0pnNXNjaG5meFpHZml5TzlBMFhSVjllWm8zY2ZwSHJrQ2RBeGJ5eUkyU19INGlMdUdyanlOT0REQjFheUZvUy14LV9Fbw?oc=5",
-            "published_at": "2026-11-30 02:58:46 KST"
-          },
-          {
-            "title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang - CNN",
-            "title_ko": "하원 정보위원장, Nvidia 스캔들 조사 Alice Huang에 집중",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2cwVjZzMFJyMXNHMUNmQU5QbjlnVF91Sm5FWGhtYmFfUm9jT1RxZnBocHhMVVZlcjZ2OGZxbFJHaGdZS0NtNFFNUmtEcGR5bHMyckFaS0NxU0puQ3lXcVpuR0d5YURCdTdzNE9BX2RwUHN4S2tRSjc1enRsNEJoY2hzaGxxZ2s2bFNnVHRmOA?oc=5",
-            "published_at": "2026-11-30 01:52:20 KST"
-          },
-          {
-            "title": "Kevin Hassett defends Huang reinstatement - Politico",
-            "title_ko": "Kevin Hassett, Huang 복직 옹호",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFpZbnFsdEFYcmtHdmticW9mZGQtTE9PVXhWcmlEcDRtVG5xSWF0b2Q4alp3bFMyM1VBLTFoUXMzN3ZDc0NqdkwtaGNaeURFSmVXWGZxQTBDYkJXZFlCMkZfTGFKdlhQOGR4NDBsY2J0WGx6YTlxaUVMWThFWHpWdnpUU0VpOW1tb012Z2V3?oc=5",
-            "published_at": "2026-11-30 01:48:00 KST"
-          },
-          {
-            "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-            "title_ko": "Jensen Huang의 Nvidia 복귀 싫지만 401(k)엔 좋아. 위선자인가?",
-            "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-            "published_at": "2026-11-30 04:00:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "Apple",
-        "reason": "연말 쇼핑 시즌을 맞아 관련 기업들의 실적 기대감이 반영됨 (총 3건)",
-        "us_news_refs": [
-          1,
-          5,
-          29
+          6
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Amazon Black Friday deals: These 50+ sales are still live from Apple, Yeti, Ninja, Ring, KitchenAid and more - Yahoo",
-            "title_ko": "Amazon 블랙프라이데이 딜: Apple, Yeti 등 50개 이상 세일 진행 중",
-            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdGVXNnhMdHNMVHJ0b3hRdzYwWVh4YWFERVdPU2J4djVDSUFJSUVsekI5YVF6a3dEalUzeWJFbTRnSTZyakkxSUJSclliU0EyNkdxLW1oRUlyd1lDWDFXbF9JYnZIYzhXUHBjLWZnQ2FKN0VBeHhWTUg4YkI5ZmtQZTVfMFFyYUs3VEQxWWdnZWdHTm5jSUl3eDRIbXJ6dVBjUWV2VWdrZUtENlpwNDBkekVCWjBjeU40dXdVSFJFUmpDWlBUMm03dFd3MHFXSkdZWFhyaldPYndxMEJUblVQV1UzXzdRQ3ZUd3QzaWRsRDMxSkZLT1ZfR05iLS1tQQ?oc=5",
-            "published_at": "2026-11-30 07:19:31 KST"
+            "title": "Why is Coinbase stock gaining today?",
+            "title_ko": "Coinbase 주가 오늘 왜 오르나?",
+            "url": "https://www.investing.com/news/stock-market-news/why-is-coinbase-stock-gaining-today-93CH-5055322",
+            "published_at": "2026-11-30 19:50:54 KST"
           },
           {
-            "title": "These are some of our favorite Cyber Monday deals under $100 - The Verge",
-            "title_ko": "100달러 미만 추천 사이버 먼데이 딜",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS25od3MxLXFsNUVMcWNWNkFPUExyeVlhNzZoMVhwMndiNVJuZTdoYmFKQ01RYUV4ZU1UYV80OHVjZUFBQ1RuMHBiX2VpMUl6UFFLTi1uZ3doOVNQX0ZIdzRyeXcxdDl0SlVMNkgtYWw1WTNoWGp1Y3QtRHhHLXVJZHIyckpxRnFLOHB6eTVyUHNoM1BW?oc=5",
-            "published_at": "2026-11-30 04:48:46 KST"
-          },
-          {
-            "title": "The best Cyber Monday deals you can already shop - The Verge",
-            "title_ko": "지금 쇼핑 가능한 최고의 사이버 먼데이 딜",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2VxdE9XcWRpT2hkZlpJdXlxODgwd2FGYkFHSW9waTk2WWE1TXNfa2Z6SXhPS1dMb00xZ0xVM3JJQjNoa3RJbW5Hbk5ZNFo2VEZvZEJIMlRXNG1kdWJQUDl5ZHBuY0hycjhidUJkSjc4SVBNUXMxcmhKRVZzcW5pWkZBT2E3bnBpU0xiUVA1anNYNW9KZ2F5enBqT1FkSE9v?oc=5",
-            "published_at": "2026-11-30 00:14:23 KST"
-          }
-        ]
-      },
-      {
-        "name": "Amazon",
-        "reason": "연말 쇼핑 시즌을 맞아 관련 기업들의 실적 기대감이 반영됨 (총 3건)",
-        "us_news_refs": [
-          1,
-          5,
-          32
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "Amazon Black Friday deals: These 50+ sales are still live from Apple, Yeti, Ninja, Ring, KitchenAid and more - Yahoo",
-            "title_ko": "Amazon 블랙프라이데이 딜: Apple, Yeti 등 50개 이상 세일 진행 중",
-            "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdGVXNnhMdHNMVHJ0b3hRdzYwWVh4YWFERVdPU2J4djVDSUFJSUVsekI5YVF6a3dEalUzeWJFbTRnSTZyakkxSUJSclliU0EyNkdxLW1oRUlyd1lDWDFXbF9JYnZIYzhXUHBjLWZnQ2FKN0VBeHhWTUg4YkI5ZmtQZTVfMFFyYUs3VEQxWWdnZWdHTm5jSUl3eDRIbXJ6dVBjUWV2VWdrZUtENlpwNDBkekVCWjBjeU40dXdVSFJFUmpDWlBUMm03dFd3MHFXSkdZWFhyaldPYndxMEJUblVQV1UzXzdRQ3ZUd3QzaWRsRDMxSkZLT1ZfR05iLS1tQQ?oc=5",
-            "published_at": "2026-11-30 07:19:31 KST"
-          },
-          {
-            "title": "These are some of our favorite Cyber Monday deals under $100 - The Verge",
-            "title_ko": "100달러 미만 추천 사이버 먼데이 딜",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS25od3MxLXFsNUVMcWNWNkFPUExyeVlhNzZoMVhwMndiNVJuZTdoYmFKQ01RYUV4ZU1UYV80OHVjZUFBQ1RuMHBiX2VpMUl6UFFLTi1uZ3doOVNQX0ZIdzRyeXcxdDl0SlVMNkgtYWw1WTNoWGp1Y3QtRHhHLXVJZHIyckpxRnFLOHB6eTVyUHNoM1BW?oc=5",
-            "published_at": "2026-11-30 04:48:46 KST"
-          },
-          {
-            "title": "Amazon has a SpaceX problem that just became much bigger - TheStreet",
-            "title_ko": "Amazon, SpaceX 문제 심화",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck1ONWt5WGItTGt4Q1N4X2ZhTno2Y3BuSEh1RXNES2FNYy01c25kdE1TSjhxNFVmUklsanhMU3c3VVJ3UzhLY0I1d0NiMzd4bGxVMzVrS2RYUkJMWkJUQktWQVVPUVh4Tm9ja3Bnd3BBdk5RQk1mTkVWYXZmSVpxbjQ5YVJEQy11OUFUY1lsQXJYM2tNTzFPb1Z3?oc=5",
-            "published_at": "2026-11-29 23:47:00 KST"
+            "title": "Jefferies assumes Coinbase stock coverage with Buy rating, $151 target",
+            "title_ko": "Jefferies, Coinbase 주식 매수 등급·151달러 목표 제시",
+            "url": "https://www.investing.com/news/analyst-ratings/jefferies-assumes-coinbase-stock-coverage-with-buy-rating-151-target-93CH-5055317",
+            "published_at": "2026-11-30 19:49:01 KST"
           }
         ]
       }
@@ -245,193 +33,138 @@
       "stocks": []
     },
     "collected": {
-      "news": 50
+      "news": 21
     }
   },
   "kr": {
     "top3_sectors": [
       {
-        "name": "AI",
-        "reason": "AI 칩 수요와 관련 기업들의 실적 호조가 주목받고 있음 (총 15건)",
+        "name": "Real Estate",
+        "reason": "부동산 관련 언급이 다수 발생하며, 이는 해당 섹터에 대한 시장의 관심을 반영합니다 (총 5건).",
         "kr_news_refs": [
-          1,
-          6,
-          8,
           10,
+          49,
+          52,
+          79,
+          81
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "재경위, 종부세 거주 차등·전기차 세액 공제 등 與 주도 의결(종합2보)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261130090352001",
+            "published_at": "2026-11-30 19:46:44 KST"
+          },
+          {
+            "title": "재경위, 종부세 거주 차등·전기차 세액 공제 등 與 주도 의결(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261130090351001",
+            "published_at": "2026-11-30 18:43:54 KST"
+          },
+          {
+            "title": "1주택 종부세, 공시가 14억까진 안 낸다…넘으면 거주 따라 차등(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261130153251002",
+            "published_at": "2026-11-30 18:41:35 KST"
+          },
+          {
+            "title": "“같은 ‘집 한 채’인데 세금 다르다?”…종부세 14억 공제, 실거주 여부로 희비",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/realestate/12221999",
+            "published_at": "2026-11-30 18:07:02 KST"
+          },
+          {
+            "title": "[속보] 재경위, 1주택 종부세 공제 '실거주 차등' 정부안 의결",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261130160700001",
+            "published_at": "2026-11-30 18:02:51 KST"
+          }
+        ]
+      },
+      {
+        "name": "Cybersecurity",
+        "reason": "사이버 보안 관련 언급이 꾸준히 발생하며, 이는 관련 기술 및 서비스에 대한 중요성을 강조합니다 (총 5건).",
+        "kr_news_refs": [
+          3,
+          21,
+          24,
+          29,
+          50
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "인터넷우체국 해킹에 73만여명 이름·주소·전화번호 털려(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261130168401017",
+            "published_at": "2026-11-30 19:55:58 KST"
+          },
+          {
+            "title": "인터넷우체국 해킹에 73만여명 이름·주소·전화번호 털려",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261130168400017",
+            "published_at": "2026-11-30 19:31:50 KST"
+          },
+          {
+            "title": "[속보] 우체국 개인정보 유출 총 73만건…이름·주소·전화번호 등",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/politics/12222011",
+            "published_at": "2026-11-30 19:26:18 KST"
+          },
+          {
+            "title": "[속보] 우체국 개인정보 유출 총 73만건…이름·주소·전화번호 등",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261130167900017",
+            "published_at": "2026-11-30 19:23:21 KST"
+          },
+          {
+            "title": "모회사 뚫린 지 얼마나 됐다고…이번엔 스카이라이프 7만명 털렸다",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/it/12222008",
+            "published_at": "2026-11-30 18:43:42 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 관련 기술 발전 및 적용에 대한 언급이 있어 해당 섹터의 성장 가능성을 시사합니다 (총 4건).",
+        "kr_news_refs": [
           27,
-          31,
-          39,
-          41,
-          44,
-          58,
-          64,
-          68,
-          84,
-          87,
-          94
-        ],
-        "related_news": [
-          {
-            "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5",
-            "published_at": "2026-11-30 06:53:00 KST"
-          },
-          {
-            "title": "미 SAT 시행기관, 해킹에 일부 개인정보 노출‥AI 이용 공격 정황 - MBC 뉴스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBOHNRNDlkampUejRPNFk2cXJBWHRnTTVmRVUzRkF6TFdzZnBzMFJ5ZjhPZFhNYzlaR3FrYXhBeF9YRHd0YU0xbEQyMTQtYXVsd1IzS1dmZnliOGJXSGk1MmxfSnl4dlloTHZ1bVZDZUZ6X1VO0gF0QVVfeXFMTzdsSk5SbnlKSFFHcTM4R3pRSG1MMUJTTG5TaE1mS19QTl81ODBnNEdUTVV2Y2VERXdEZEE3S0Y3LVBoNzVvVXNHWXlVZXVPNG9iZDdjWmk0ZUtRdzZlRHdUZ0VoN0JleWpoS21kQ200LWhFcG8?oc=5",
-            "published_at": "2026-11-30 05:58:23 KST"
-          },
-          {
-            "title": "美 백악관 \"첨단 AI 칩 중국 유입 확인되면 수출 규제 강화\" - 뉴스1",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91NUlWamRrUm13T2RVOVU5MlE2cGdHQV9yWEFDcWZjZTNZYmVCODZoeHVMZExRVnk1LWl5bmZTUUwtR0JTM205RzBEY3l3UXRiZlZwTVhxRkU?oc=5",
-            "published_at": "2026-11-30 04:15:15 KST"
-          },
-          {
-            "title": "한국 ‘커닝논란’ 촉발 스마트안경, 미국 기업·공공기관서도 골머리 - KBS 뉴스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KTHZ4bHl4RnFLMldhTjFIUm42WTlLTU5sUjFtUWUtRDMzbEp2a0p2YVlocUxvQTlsODFldVBham5femNVR3d3VEp6RWlMSTc0b1pIMGt0VklRb3M5ejE1c1VESUFmdw?oc=5",
-            "published_at": "2026-11-30 03:31:00 KST"
-          },
-          {
-            "title": "윤고은 \"AI로 5분 만에 '뚝딱'?…소설가에겐 쓰는 행위가 중요\"",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261130001200087",
-            "published_at": "2026-11-30 07:00:01 KST"
-          }
-        ]
-      },
-      {
-        "name": "비만약",
-        "reason": "비만 치료제 시장의 성장 가능성과 관련 기업들의 연구 개발 성과가 주목받고 있음 (총 3건)",
-        "kr_news_refs": [
-          2,
-          37,
-          52
+          80,
+          94,
+          97
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "“스시자로 열풍, 환자 안전·치료 형평성 함께 봐야” - 데일리메디",
+            "title": "전북대 총학생회 \"AI 부정행위 근절\" 결의문 채택",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4VUNIdGNXZy1hcWxSLXljNkRRQlNCbW1PNkxTeHlFVkx4OEVzQWZSWjdpU0RoMmlFbE54TlRuRU81SjNyOHBNalZfRTNFRUhwSnVFTnMyNC1rc3JPNENlVVFsRQ?oc=5",
-            "published_at": "2026-11-30 06:42:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261130167000055",
+            "published_at": "2026-11-30 19:24:00 KST"
           },
           {
-            "title": "“비행기값 내고도 남는 장사?”…‘스시자로’ 원정 구매에 건보 적용 논의도",
+            "title": "공소청, 'AI 커닝' 세무사 수석에 구속영장 청구…\"사안 중대\"",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/world/12221253",
-            "published_at": "2026-11-30 06:32:15 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261130160800004",
+            "published_at": "2026-11-30 18:05:23 KST"
           },
           {
-            "title": "일본 원정 '스시자로' 열풍…비만약 건보 급여화 논의 주목",
+            "title": "[속보] 공소청, ‘AI 커닝’ 세무사 수석 구속영장 청구",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261129034700530",
-            "published_at": "2026-11-30 06:11:01 KST"
+            "url": "https://www.mk.co.kr/news/society/12221995",
+            "published_at": "2026-11-30 17:58:53 KST"
+          },
+          {
+            "title": "[속보] 공소청, 'AI 커닝' 세무사 수석 구속영장 청구",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261130159900004",
+            "published_at": "2026-11-30 17:56:02 KST"
           }
         ]
       }
     ],
-    "top3_stocks": [
-      {
-        "name": "Nvidia",
-        "reason": "AI 칩 수요와 관련 기업들의 실적 호조가 주목받고 있음 (총 4건)",
-        "kr_news_refs": [
-          1,
-          8,
-          42,
-          100
-        ],
-        "related_news": [
-          {
-            "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5",
-            "published_at": "2026-11-30 06:53:00 KST"
-          },
-          {
-            "title": "美 백악관 \"첨단 AI 칩 중국 유입 확인되면 수출 규제 강화\" - 뉴스1",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91NUlWamRrUm13T2RVOVU5MlE2cGdHQV9yWEFDcWZjZTNZYmVCODZoeHVMZExRVnk1LWl5bmZTUUwtR0JTM205RzBEY3l3UXRiZlZwTVhxRkU?oc=5",
-            "published_at": "2026-11-30 04:15:15 KST"
-          },
-          {
-            "title": "젠슨황 증언 벼르는 美의회 대중 매파…與의원 \"황, 신뢰 없어\"",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261130004100071",
-            "published_at": "2026-11-30 06:21:34 KST"
-          },
-          {
-            "title": "돌아온 젠슨 황, 미 상원 의회로 … AI 운명 가를 청문회 열린다",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/world/12220985",
-            "published_at": "2026-11-30 05:00:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "반도체",
-        "reason": "AI 칩 수요 강세와 관련 기업들의 실적 호조가 주목받고 있음 (총 2건)",
-        "kr_news_refs": [
-          1,
-          8,
-          99
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니] - KBS 뉴스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUzNCVGJCcUpIYkw3cHU0eGg3bmd0M2FSNTBNbEltYk9GMDctd29mVW5LYVZDcE9UaVVyMHhKd005dEJrcmdta0JHTENKRF9Wd3VpbjlZNkRLaURCczQ5akVxNjJadw?oc=5",
-            "published_at": "2026-11-30 06:53:00 KST"
-          },
-          {
-            "title": "美 백악관 \"첨단 AI 칩 중국 유입 확인되면 수출 규제 강화\" - 뉴스1",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91NUlWamRrUm13T2RVOVU5MlE2cGdHQV9yWEFDcWZjZTNZYmVCODZoeHVMZExRVnk1LWl5bmZTUUwtR0JTM205RzBEY3l3UXRiZlZwTVhxRkU?oc=5",
-            "published_at": "2026-11-30 04:15:15 KST"
-          },
-          {
-            "title": "김민석, 천안서 반도체 소부장 기업 간담회 개최",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261129040500001",
-            "published_at": "2026-11-30 05:00:03 KST"
-          }
-        ]
-      },
-      {
-        "name": "비만약",
-        "reason": "비만 치료제 시장의 성장 가능성과 관련 기업들의 연구 개발 성과가 주목받고 있음 (총 4건)",
-        "kr_news_refs": [
-          2,
-          37,
-          52
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "“스시자로 열풍, 환자 안전·치료 형평성 함께 봐야” - 데일리메디",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4VUNIdGNXZy1hcWxSLXljNkRRQlNCbW1PNkxTeHlFVkx4OEVzQWZSWjdpU0RoMmlFbE54TlRuRU81SjNyOHBNalZfRTNFRUhwSnVFTnMyNC1rc3JPNENlVVFsRQ?oc=5",
-            "published_at": "2026-11-30 06:42:00 KST"
-          },
-          {
-            "title": "“비행기값 내고도 남는 장사?”…‘스시자로’ 원정 구매에 건보 적용 논의도",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/world/12221253",
-            "published_at": "2026-11-30 06:32:15 KST"
-          },
-          {
-            "title": "일본 원정 '스시자로' 열풍…비만약 건보 급여화 논의 주목",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261129034700530",
-            "published_at": "2026-11-30 06:11:01 KST"
-          }
-        ]
-      }
-    ],
+    "top3_stocks": [],
     "outlook": {
       "sectors": [],
       "stocks": []
@@ -444,63 +177,49 @@
     "top3_sectors": [
       {
         "name": "AI",
-        "freq": 4,
-        "summary": "AI 시대에 돈을 버는 주식들에 대한 투자 방법이 논의되었습니다. AI 관련 ETF 상품이 소개되었으며, AI 데이터센터의 버블 가능성에 대한 분석도 포함되었습니다. 로봇이 전투하는 시대에 대한 언급도 있었습니다.",
+        "freq": 2,
+        "summary": "AI는 돈 버는 시대이며, AI 관련 주식에 투자하는 방법을 다루고 있습니다. 또한 AI의 미래가 특정 인물에게 달려있는 현실에 대한 언급이 있습니다.",
         "refs": [
-          5,
-          6,
-          7,
-          10
+          4,
+          8
         ],
-        "reason": "AI 시대에 돈을 버는 주식들에 대한 투자 방법이 논의되었습니다. AI 관련 ETF 상품이 소개되었으며, AI 데이터센터의 버블 가능성에 대한 분석도 포함되었습니다. 로봇이 전투하는 시대에 대한 언급도 있었습니다.",
+        "reason": "AI는 돈 버는 시대이며, AI 관련 주식에 투자하는 방법을 다루고 있습니다. 또한 AI의 미래가 특정 인물에게 달려있는 현실에 대한 언급이 있습니다.",
         "related_videos": [
           {
-            "title": "반도체 초호황 끝이 너무 무섭다, 2000년, 2008년 소름돋게 똑같다 (이현훈 교수)",
-            "url": "https://www.youtube.com/watch?v=HvwuEIN2Duo",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-11-29 20:15:37 KST"
-          },
-          {
-            "title": "블랙록 비트코인 ETF 창시자가 말하는 AI 시대 이더리움이 더 중요해지는 이유 | 조셉 샬롬, 샤프링크 CEO [Global Money Talk]",
-            "url": "https://www.youtube.com/watch?v=idDnPOHVMME",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-11-29 15:00:39 KST"
+            "title": "AI의 미래가 존슨 황에 달려있는 기막힌 현실",
+            "url": "https://www.youtube.com/watch?v=k4qntP95bvw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-11-30 18:48:13 KST"
           },
           {
             "title": "다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법",
             "url": "https://www.youtube.com/watch?v=j8EaDcK7Hc4",
             "channel_name": "소수몽키",
             "published_at": "2026-11-28 18:41:53 KST"
-          },
-          {
-            "title": "AI 데이터센터는 버블인가",
-            "url": "https://www.youtube.com/watch?v=glG__Zh1woE",
-            "channel_name": "슈카월드",
-            "published_at": "2026-11-26 19:06:54 KST"
           }
         ]
       },
       {
         "name": "반도체",
         "freq": 2,
-        "summary": "반도체 산업의 초호황이 2000년, 2008년과 유사한 상황으로 이어질 수 있다는 분석이 제기되었습니다. 반도체 산업의 전망에 대한 우려가 언급되었습니다.",
+        "summary": "삼성전자와 SK하이닉스에 대한 목표가 전망에 대한 비판적인 시각이 제시되었습니다. 또한 코스피 6,000선 전망에도 불구하고 해당 종목들의 비중을 줄인 이유에 대한 분석이 있었습니다.",
         "refs": [
-          5,
-          7
+          1,
+          5
         ],
-        "reason": "반도체 산업의 초호황이 2000년, 2008년과 유사한 상황으로 이어질 수 있다는 분석이 제기되었습니다. 반도체 산업의 전망에 대한 우려가 언급되었습니다.",
+        "reason": "삼성전자와 SK하이닉스에 대한 목표가 전망에 대한 비판적인 시각이 제시되었습니다. 또한 코스피 6,000선 전망에도 불구하고 해당 종목들의 비중을 줄인 이유에 대한 분석이 있었습니다.",
         "related_videos": [
           {
-            "title": "반도체 초호황 끝이 너무 무섭다, 2000년, 2008년 소름돋게 똑같다 (이현훈 교수)",
-            "url": "https://www.youtube.com/watch?v=HvwuEIN2Duo",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-11-29 20:15:37 KST"
+            "title": "코스피 6,000선까지 열려 있다! 그럼에도 삼성전자·SK하이닉스 비중을 줄인 이유ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=9R523Kp0V8I",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-11-30 20:00:11 KST"
           },
           {
-            "title": "다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법",
-            "url": "https://www.youtube.com/watch?v=j8EaDcK7Hc4",
-            "channel_name": "소수몽키",
-            "published_at": "2026-11-28 18:41:53 KST"
+            "title": "삼성전자 7만원, SK하이닉스 20만원 전망? 정말 말도 안 되는 소리입니다 (김장열 센터장)",
+            "url": "https://www.youtube.com/watch?v=JaFd9O5Iqkk",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-30 18:30:06 KST"
           }
         ]
       },
@@ -509,7 +228,7 @@
         "freq": 1,
         "summary": "현금으로 제약·바이오 관련 주식을 사 모으면 결국 황제주가 될 것이라는 전망이 제시되었습니다.",
         "refs": [
-          3
+          7
         ],
         "reason": "현금으로 제약·바이오 관련 주식을 사 모으면 결국 황제주가 될 것이라는 전망이 제시되었습니다.",
         "_weak_signal": true,
@@ -525,56 +244,50 @@
     ],
     "top3_stocks": [
       {
-        "name": "앤트로픽",
-        "freq": 1,
-        "summary": "상장 5거래일 만에 11% 상승하며 주간 최고 상승률을 기록한 것으로 언급되었습니다.",
+        "name": "삼성전자",
+        "freq": 2,
+        "summary": "삼성전자에 대한 7만원 목표가 전망이 '말도 안 되는 소리'라는 비판적인 의견이 제시되었습니다. 또한 코스피 6,000선 전망에도 불구하고 비중을 줄인 이유에 대한 분석이 있었습니다.",
         "refs": [
-          1
+          1,
+          5
         ],
-        "reason": "상장 5거래일 만에 11% 상승하며 주간 최고 상승률을 기록한 것으로 언급되었습니다.",
-        "_weak_signal": true,
+        "reason": "삼성전자에 대한 7만원 목표가 전망이 '말도 안 되는 소리'라는 비판적인 의견이 제시되었습니다. 또한 코스피 6,000선 전망에도 불구하고 비중을 줄인 이유에 대한 분석이 있었습니다.",
         "related_videos": [
           {
-            "title": "뉴욕증시 3대지수, 올해 최고 주간 상승률 기록...앤트로픽, 상장 5거래일 차 11%↑ | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=OPP7KL6F9Rw",
+            "title": "코스피 6,000선까지 열려 있다! 그럼에도 삼성전자·SK하이닉스 비중을 줄인 이유ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=9R523Kp0V8I",
             "channel_name": "삼프로TV",
-            "published_at": "2026-11-30 07:00:29 KST"
+            "published_at": "2026-11-30 20:00:11 KST"
+          },
+          {
+            "title": "삼성전자 7만원, SK하이닉스 20만원 전망? 정말 말도 안 되는 소리입니다 (김장열 센터장)",
+            "url": "https://www.youtube.com/watch?v=JaFd9O5Iqkk",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-30 18:30:06 KST"
           }
         ]
       },
       {
-        "name": "이더리움",
-        "freq": 1,
-        "summary": "AI 시대에 더욱 중요해질 수 있다는 점이 블랙록 비트코인 ETF 창시자의 발언을 통해 언급되었습니다.",
+        "name": "SK하이닉스",
+        "freq": 2,
+        "summary": "SK하이닉스에 대한 20만원 목표가 전망이 '말도 안 되는 소리'라는 비판적인 의견이 제시되었습니다. 또한 코스피 6,000선 전망에도 불구하고 비중을 줄인 이유에 대한 분석이 있었습니다.",
         "refs": [
-          6
+          1,
+          5
         ],
-        "reason": "AI 시대에 더욱 중요해질 수 있다는 점이 블랙록 비트코인 ETF 창시자의 발언을 통해 언급되었습니다.",
-        "_weak_signal": true,
+        "reason": "SK하이닉스에 대한 20만원 목표가 전망이 '말도 안 되는 소리'라는 비판적인 의견이 제시되었습니다. 또한 코스피 6,000선 전망에도 불구하고 비중을 줄인 이유에 대한 분석이 있었습니다.",
         "related_videos": [
           {
-            "title": "블랙록 비트코인 ETF 창시자가 말하는 AI 시대 이더리움이 더 중요해지는 이유 | 조셉 샬롬, 샤프링크 CEO [Global Money Talk]",
-            "url": "https://www.youtube.com/watch?v=idDnPOHVMME",
+            "title": "코스피 6,000선까지 열려 있다! 그럼에도 삼성전자·SK하이닉스 비중을 줄인 이유ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=9R523Kp0V8I",
             "channel_name": "삼프로TV",
-            "published_at": "2026-11-29 15:00:39 KST"
-          }
-        ]
-      },
-      {
-        "name": "비트코인",
-        "freq": 1,
-        "summary": "블랙록 비트코인 ETF 창시자의 발언이 언급되었습니다.",
-        "refs": [
-          6
-        ],
-        "reason": "블랙록 비트코인 ETF 창시자의 발언이 언급되었습니다.",
-        "_weak_signal": true,
-        "related_videos": [
+            "published_at": "2026-11-30 20:00:11 KST"
+          },
           {
-            "title": "블랙록 비트코인 ETF 창시자가 말하는 AI 시대 이더리움이 더 중요해지는 이유 | 조셉 샬롬, 샤프링크 CEO [Global Money Talk]",
-            "url": "https://www.youtube.com/watch?v=idDnPOHVMME",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-11-29 15:00:39 KST"
+            "title": "삼성전자 7만원, SK하이닉스 20만원 전망? 정말 말도 안 되는 소리입니다 (김장열 센터장)",
+            "url": "https://www.youtube.com/watch?v=JaFd9O5Iqkk",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-11-30 18:30:06 KST"
           }
         ]
       }
@@ -585,232 +298,144 @@
     "us": {
       "stocks": [
         {
+          "name": "Coinbase",
+          "freq": 2
+        },
+        {
+          "name": "Kroger",
+          "freq": 1
+        },
+        {
+          "name": "Circle Internet",
+          "freq": 1
+        },
+        {
+          "name": "Intuit",
+          "freq": 1
+        },
+        {
+          "name": "FedEx Freight",
+          "freq": 1
+        },
+        {
+          "name": "Procter & Gamble",
+          "freq": 1
+        },
+        {
+          "name": "Globus Medical",
+          "freq": 1
+        },
+        {
           "name": "Nvidia",
-          "freq": 3
-        },
-        {
-          "name": "Apple",
-          "freq": 3
-        },
-        {
-          "name": "Amazon",
-          "freq": 3
-        },
-        {
-          "name": "Dyson",
-          "freq": 3
-        },
-        {
-          "name": "Ninja",
-          "freq": 3
-        },
-        {
-          "name": "Walmart",
-          "freq": 2
-        },
-        {
-          "name": "Shark",
-          "freq": 2
-        },
-        {
-          "name": "RGC Resources",
-          "freq": 2
-        },
-        {
-          "name": "Meta",
-          "freq": 2
-        },
-        {
-          "name": "OpenAI",
-          "freq": 2
-        },
-        {
-          "name": "Alphabet",
           "freq": 1
         },
         {
-          "name": "Altria Group",
+          "name": "BMW",
           "freq": 1
         },
         {
-          "name": "United States Lime & Minerals",
-          "freq": 1
-        },
-        {
-          "name": "Veeva Systems",
-          "freq": 1
-        },
-        {
-          "name": "Magnite",
+          "name": "Netflix",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "AI",
-          "freq": 3
-        },
-        {
-          "name": "Cyber Monday",
-          "freq": 7
-        },
-        {
-          "name": "Black Friday",
+          "name": "Cryptocurrency",
           "freq": 2
-        },
-        {
-          "name": "Chips",
-          "freq": 4
-        },
-        {
-          "name": "Trading Hours",
-          "freq": 3
         },
         {
           "name": "Oil",
-          "freq": 3
+          "freq": 1
         },
         {
-          "name": "Crypto",
-          "freq": 3
+          "name": "Tax Software",
+          "freq": 1
         },
         {
-          "name": "Healthcare",
-          "freq": 2
+          "name": "Logistics",
+          "freq": 1
         },
         {
-          "name": "Data Centers",
-          "freq": 2
+          "name": "Consumer Goods",
+          "freq": 1
         },
         {
-          "name": "Smart Glasses",
-          "freq": 2
+          "name": "Medical Devices",
+          "freq": 1
         },
         {
-          "name": "Tools",
-          "freq": 2
+          "name": "반도체",
+          "freq": 1
         },
         {
-          "name": "Solar",
-          "freq": 2
+          "name": "Automotive",
+          "freq": 1
         },
         {
-          "name": "Tax Loophole",
-          "freq": 2
-        },
-        {
-          "name": "Groceries",
-          "freq": 2
-        },
-        {
-          "name": "Bank Failure",
-          "freq": 2
+          "name": "Streaming Services",
+          "freq": 1
         }
       ]
     },
     "kr": {
       "stocks": [
         {
-          "name": "Nvidia",
-          "freq": 4
-        },
-        {
-          "name": "대동",
+          "name": "KB국민은행",
           "freq": 1
         },
         {
-          "name": "더핑크퐁컴퍼니",
+          "name": "GS",
           "freq": 1
         },
         {
-          "name": "이노스페이스",
+          "name": "KT스카이라이프",
           "freq": 1
         },
         {
-          "name": "BYD",
+          "name": "링크플로우",
           "freq": 1
         },
         {
-          "name": "Tesla",
-          "freq": 1
-        },
-        {
-          "name": "지커",
-          "freq": 1
-        },
-        {
-          "name": "GS칼텍스",
-          "freq": 1
-        },
-        {
-          "name": "롯데멤버스",
-          "freq": 1
-        },
-        {
-          "name": "홈플러스",
+          "name": "트위니",
           "freq": 1
         }
       ],
       "sectors": [
         {
+          "name": "Real Estate",
+          "freq": 3
+        },
+        {
           "name": "AI",
-          "freq": 4
+          "freq": 1
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 2
         },
         {
           "name": "반도체",
-          "freq": 2
+          "freq": 1
         },
         {
-          "name": "비만약",
-          "freq": 4
+          "name": "Banking",
+          "freq": 1
         },
         {
-          "name": "부동산",
-          "freq": 2
+          "name": "Entertainment",
+          "freq": 1
         },
         {
-          "name": "공항 개발",
-          "freq": 3
+          "name": "Securities",
+          "freq": 1
         },
         {
-          "name": "은행",
-          "freq": 3
+          "name": "Energy",
+          "freq": 1
         },
         {
-          "name": "OPEC+",
-          "freq": 3
-        },
-        {
-          "name": "스마트안경",
-          "freq": 3
-        },
-        {
-          "name": "총선",
-          "freq": 3
-        },
-        {
-          "name": "국방",
-          "freq": 3
-        },
-        {
-          "name": "주택담보대출",
-          "freq": 2
-        },
-        {
-          "name": "돌봄 AI",
-          "freq": 2
-        },
-        {
-          "name": "법관",
-          "freq": 2
-        },
-        {
-          "name": "통상",
-          "freq": 2
-        },
-        {
-          "name": "ETF",
-          "freq": 2
+          "name": "Telecommunications",
+          "freq": 1
         }
       ]
     }
