@@ -1,302 +1,60 @@
 {
-  "generated_at": "2026-12-01 07:31 KST",
+  "generated_at": "2026-12-01 20:01 KST",
   "phase": 2,
   "us": {
-    "top3_sectors": [
-      {
-        "name": "AI",
-        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 15건)",
-        "us_news_refs": [
-          2,
-          3,
-          5,
-          6,
-          7,
-          10,
-          14,
-          17,
-          25,
-          28,
-          30,
-          34,
-          46,
-          50,
-          99
-        ],
-        "related_news": [
-          {
-            "title": "Stock Market Today: Nasdaq Moves Higher as Chip and AI Stock Claw Back — Live Updates - WSJ",
-            "title_ko": "오늘의 주식 시장: 칩 및 AI 주식 회복에 나스닥 상승 - 라이브 업데이트",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjFfY0xkWWh2X1kyRDFNVGh6QmRrWVUwb1d0a0JYcFR1c1gzV0JUVDB4NTJsYU5LbzNMamx1aWZXeG9QQVJQYmRvZGtVRkdjdEdQaUlkTmhvdFEtUURab1l6ZldMWmZFaHZBaGNIYlhiZUU2aEFvYVktZUNCZ2xMeVFJcWh6bFE?oc=5",
-            "published_at": "2026-12-01 06:56:00 KST"
-          },
-          {
-            "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns - Reuters",
-            "title_ko": "Nvidia, CEO Huang 산하 신규 컴플라이언스 책임자 임명, 지배구조 우려 제기",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
-            "published_at": "2026-12-01 06:21:56 KST"
-          },
-          {
-            "title": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge - Reuters",
-            "title_ko": "독점: 과부하된 사이버 기업, AI 공격 급증에 해킹 피해자 거부",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5",
-            "published_at": "2026-12-01 05:28:01 KST"
-          },
-          {
-            "title": "EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters",
-            "title_ko": "독점: Anthropic, 양자 후 암호화 보안 발표 계획 - 소식통",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
-            "published_at": "2026-12-01 05:26:23 KST"
-          },
-          {
-            "title": "Anthropic CEO delays model training, urges AI guardrails - Axios",
-            "title_ko": "Anthropic CEO, 모델 훈련 연기, AI 가드레일 촉구",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5",
-            "published_at": "2026-12-01 05:13:23 KST"
-          }
-        ]
-      },
-      {
-        "name": "Chip",
-        "reason": "AI 칩 수요 증가와 반도체 산업의 기술 혁신이 관련 기업들의 성장을 견인하고 있음 (총 3건)",
-        "us_news_refs": [
-          2,
-          4,
-          21
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "Stock Market Today: Nasdaq Moves Higher as Chip and AI Stock Claw Back — Live Updates - WSJ",
-            "title_ko": "오늘의 주식 시장: 칩 및 AI 주식 회복에 나스닥 상승 - 라이브 업데이트",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjFfY0xkWWh2X1kyRDFNVGh6QmRrWVUwb1d0a0JYcFR1c1gzV0JUVDB4NTJsYU5LbzNMamx1aWZXeG9QQVJQYmRvZGtVRkdjdEdQaUlkTmhvdFEtUURab1l6ZldMWmZFaHZBaGNIYlhiZUU2aEFvYVktZUNCZ2xMeVFJcWh6bFE?oc=5",
-            "published_at": "2026-12-01 06:56:00 KST"
-          },
-          {
-            "title": "CoreWeave seeks $4.3 billion loan tied to Meta contract - Yahoo Finance",
-            "title_ko": "CoreWeave, Meta 계약 연계 43억 달러 대출 모색",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFhmOFZvVmNiWmJnQzZBaW1wV1BhUUNhZTdyd2R0d2xwajlNNXFlMXRFRnA4ZHhNNC04U1d6SEJiSW1sWnZySG5LMUdyS2JLb3FGWGZDRS1vb1ZxdHBTTllxLUtyNHk5MFllOHdYUmlDSjQ2TS05cndGdV9zSVYtQURUTUI1aS00WlUxTG55dkJmZVVueTItLTBUb2dCQVlURy1tQklRSEgwcV9SQkFN?oc=5",
-            "published_at": "2026-12-01 06:10:04 KST"
-          },
-          {
-            "title": "EU rallies behind Dutch in opposing US chip export bill - POLITICO.eu",
-            "title_ko": "EU, 미국 칩 수출 법안 반대에 네덜란드 지지",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONThWeWVidnhQblpiakdQZmZCOV9YTU12Q3lFWFN4Q0xkMS0xOTIzSnhSUDNDd3ZReWM5cUQ5aUc3QU51b21iTVV0cVBpdUVna0JQekVWXzdUTzM5eFNmcGtKQm1zWFE3dkNiTGdGaVRnSGJac210cDVIU3RqdGJhaXY1SlFKQXBOem9qU2NSU1VUeGR5MjRIWDkyNjA?oc=5",
-            "published_at": "2026-12-01 01:37:00 KST"
-          }
-        ]
-      }
-    ],
-    "top3_stocks": [
-      {
-        "name": "Anthropic",
-        "reason": "AI 분야의 경쟁 심화 속에서 혁신적인 기술 개발 및 투자 유치 소식이 주목받고 있음 (총 6건)",
-        "us_news_refs": [
-          2,
-          6,
-          7,
-          10,
-          30,
-          99
-        ],
-        "related_news": [
-          {
-            "title": "Stock Market Today: Nasdaq Moves Higher as Chip and AI Stock Claw Back — Live Updates - WSJ",
-            "title_ko": "오늘의 주식 시장: 칩 및 AI 주식 회복에 나스닥 상승 - 라이브 업데이트",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjFfY0xkWWh2X1kyRDFNVGh6QmRrWVUwb1d0a0JYcFR1c1gzV0JUVDB4NTJsYU5LbzNMamx1aWZXeG9QQVJQYmRvZGtVRkdjdEdQaUlkTmhvdFEtUURab1l6ZldMWmZFaHZBaGNIYlhiZUU2aEFvYVktZUNCZ2xMeVFJcWh6bFE?oc=5",
-            "published_at": "2026-12-01 06:56:00 KST"
-          },
-          {
-            "title": "EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters",
-            "title_ko": "독점: Anthropic, 양자 후 암호화 보안 발표 계획 - 소식통",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
-            "published_at": "2026-12-01 05:26:23 KST"
-          },
-          {
-            "title": "Anthropic CEO delays model training, urges AI guardrails - Axios",
-            "title_ko": "Anthropic CEO, 모델 훈련 연기, AI 가드레일 촉구",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoNlJPWkRRTGI4RHEwZ2VNNEtnNjQ3TzlaTU5LODUzVC04NzJhbVR1RXJRQ0otaHRuUWNZc2NsbTkydzgzNExWRjI2YXp3aUtMcmFVLTJOT1BrUkt1Mmt0MWVaX2ZVSHp4NVE?oc=5",
-            "published_at": "2026-12-01 05:13:23 KST"
-          },
-          {
-            "title": "Anthropic's stunning stock rebound is continuing - Yahoo Finance",
-            "title_ko": "Anthropic의 놀라운 주가 반등 지속",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVm0tTUYyLUhEelZGUV9SQS1qUm9uanJQeDU3MFE2ZEFxYVN2ZndKb19PTkoyaXgzRm1DRm1aenZ3LUhxM3RmbE5PVWQyQlFnWFFNUU1RU3F4S1Z6aElMMVItNnF3Z0tveFFEOFZfbjFGaFd5VVJJS2JJZ29pLVpscFNySkhmLWM0WUJCN2JKQWJyRXlHWG9heklhUklGQ3FJdERiT05WM3IxTkFiSUZCdA?oc=5",
-            "published_at": "2026-12-01 03:42:44 KST"
-          },
-          {
-            "title": "FTC Solar shareholders approve director elections and stock issuance proposal",
-            "title_ko": "FTC Solar 주주, 이사 선출 및 주식 발행 제안 승인",
-            "url": "https://www.investing.com/news/sec-filings/ftc-solar-shareholders-approve-director-elections-and-stock-issuance-proposal-93CH-5056983",
-            "published_at": "2026-12-01 07:10:25 KST"
-          }
-        ]
-      },
-      {
-        "name": "Nvidia",
-        "reason": "AI 칩 시장에서의 압도적인 점유율과 지속적인 기술 혁신이 주가 상승을 견인하고 있음 (총 7건)",
-        "us_news_refs": [
-          3,
-          12,
-          13,
-          18,
-          25,
-          28,
-          40
-        ],
-        "related_news": [
-          {
-            "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns - Reuters",
-            "title_ko": "Nvidia, CEO Huang 산하 신규 컴플라이언스 책임자 임명, 지배구조 우려 제기",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
-            "published_at": "2026-12-01 06:21:56 KST"
-          },
-          {
-            "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang - Ars Technica",
-            "title_ko": "Nvidia, Jensen Huang 의회 심문 전 트럼프 녹취록 공개 압박",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUE1zTHU1VHowQnZ4bWg4YU1qeEVzUnFoNEVPRE5GZnVvQ182bXJGVzFKeDFpQ0F2U3VtWjlYYnZjc2JFTzRGRHBlNG9mMTdIc1FZZmsyRkg5M01QYmNoTGx1aER1YUVQTmVSRzR1U1RLTW9rMVZZcmw1cHY2Sk1ucUxVSHRtOXlzcjlBTUpMLTZkWVhfLW03NWFXVVFXLWVwM2NISFpRdFV4bVM0dzJOSEZ1d25seWxLRnVsUUZn?oc=5",
-            "published_at": "2026-12-01 03:28:09 KST"
-          },
-          {
-            "title": "Exclusive / Nvidia mulls board changes to strengthen governance - Semafor",
-            "title_ko": "독점/Nvidia, 지배구조 강화 위해 이사회 변경 검토",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFNDUWVtcWVRUXkyUmF6LXBvRlI2a3I2MlliTVQ2djN2cXhhQzJIOUdCeDdmc0lUcDUyczA4aXowVm8wUW1iOGgtS1YzTkdhRHMtVXJyTXhBbUdPZXltRlUwSHpxLU00U0pBYUdVMnEybngxM2JlamdYN3VTTTNOOHdTY1pycERtQ2wyS21rZ3I2d0ttUzVPZjhR?oc=5",
-            "published_at": "2026-12-01 03:20:00 KST"
-          },
-          {
-            "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030 - Reuters",
-            "title_ko": "Nvidia, 2030년까지 이스라엘 AI 사이트에 20만 개 이상 GPU 배치 예정",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM?oc=5",
-            "published_at": "2026-12-01 02:01:28 KST"
-          },
-          {
-            "title": "Trading Day: AI trade ends bruising month on a high",
-            "title_ko": "거래일: AI 거래, 힘든 달을 고점으로 마무리",
-            "url": "https://www.investing.com/news/economy-news/trading-day-ai-trade-ends-bruising-month-on-a-high-5056995",
-            "published_at": "2026-12-01 07:12:54 KST"
-          }
-        ]
-      }
-    ],
+    "top3_sectors": [],
+    "top3_stocks": [],
     "outlook": {
       "sectors": [],
       "stocks": []
     },
     "collected": {
-      "news": 50
+      "news": 21
     }
   },
   "kr": {
     "top3_sectors": [
       {
         "name": "AI",
-        "reason": "국내 AI 기술 발전 및 관련 기업들의 사업 확장 소식이 시장의 관심을 받고 있음 (총 7건)",
+        "reason": "AI 관련 기업들이 다수 언급되며 높은 빈도를 보였습니다 (총 5건).",
         "kr_news_refs": [
-          14,
-          30,
-          34,
-          50,
-          63,
-          77,
-          99
-        ],
-        "related_news": [
-          {
-            "title": "뉴욕증시, AI주 반등세 이어져…나스닥 1.45% 상승(종합)",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261201009651072",
-            "published_at": "2026-12-01 07:03:53 KST"
-          },
-          {
-            "title": "앤트로픽, '속도제한' 선언에도 주가 16% 급등",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261201012200009",
-            "published_at": "2026-12-01 06:42:41 KST"
-          },
-          {
-            "title": "AWS 업무용 AI '퀵', 에이전트와 사람의 협업 오피스로 진화",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261201010000017",
-            "published_at": "2026-12-01 06:35:52 KST"
-          },
-          {
-            "title": "'답하는 AI' 넘어 '일하는 AI'…AWS 리인벤트에 빅테크 총출동",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261201005100017",
-            "published_at": "2026-12-01 06:12:11 KST"
-          },
-          {
-            "title": "\"AI안경, 일괄 제한보다는 위험도·공간별 안전관리 체계를\"",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261130133500017",
-            "published_at": "2026-12-01 06:01:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "반도체",
-        "reason": "글로벌 반도체 시장의 회복세와 HBM 등 고성능 메모리 수요 증가가 긍정적인 영향을 미치고 있음 (총 4건)",
-        "kr_news_refs": [
-          14,
-          24,
-          70,
-          80
+          6,
+          12,
+          32,
+          33,
+          34
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "뉴욕증시, AI주 반등세 이어져…나스닥 1.45% 상승(종합)",
+            "title": "AI로 가석방회의록 개인정보 가림 뚫렸다…이재용·안종범 등 노출",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261201009651072",
-            "published_at": "2026-12-01 07:03:53 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261201187200004",
+            "published_at": "2026-12-01 19:54:56 KST"
           },
           {
-            "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 1일)",
+            "title": "영국 정부도 'AI 해킹' 피해…버넘 \"AI 안전장치 필요\"",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12221992",
-            "published_at": "2026-12-01 07:00:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261201186200085",
+            "published_at": "2026-12-01 19:46:11 KST"
           },
           {
-            "title": "기업 82% \"내년 수출 증가할 것\"…반도체·조선 '쌍끌이' 기대",
+            "title": "장병규 크래프톤 의장의 AI 승부수",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261130121400003",
-            "published_at": "2026-12-01 06:00:17 KST"
+            "url": "https://www.mk.co.kr/news/it/12223173",
+            "published_at": "2026-12-01 18:57:37 KST"
           },
           {
-            "title": "대기업 K자형 양극화 심화…고성장 24개사가 영업익 72% 차지",
+            "title": "'인기가요' 측, AI 활용 머무르 1위에 \"특정 음원 제외 못해\"",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261130148600003",
-            "published_at": "2026-12-01 06:00:09 KST"
-          }
-        ]
-      },
-      {
-        "name": "조선",
-        "reason": "친환경 선박 수주 증가 및 조선업계의 실적 개선 전망이 관련 기업들의 주가에 반영되고 있음 (총 3건)",
-        "kr_news_refs": [
-          70,
-          80,
-          91
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "기업 82% \"내년 수출 증가할 것\"…반도체·조선 '쌍끌이' 기대",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261130121400003",
-            "published_at": "2026-12-01 06:00:17 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261201179400005",
+            "published_at": "2026-12-01 18:56:33 KST"
           },
           {
-            "title": "대기업 K자형 양극화 심화…고성장 24개사가 영업익 72% 차지",
+            "title": "“발전설비 안전성 강화 ”…남부발전, ‘풍력타워 자율점검 AI로보틱스’ 기술개발 협약",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261130148600003",
-            "published_at": "2026-12-01 06:00:09 KST"
-          },
-          {
-            "title": "K-조선 기자재도 '마스가' 공략…산업부, 미국서 파트너십 행사",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261130156400003",
-            "published_at": "2026-12-01 06:00:03 KST"
+            "url": "https://www.mk.co.kr/news/business/12223171",
+            "published_at": "2026-12-01 18:56:05 KST"
           }
         ]
       }
@@ -314,13 +72,13 @@
     "top3_sectors": [
       {
         "name": "AI",
-        "freq": 3,
-        "summary": "AI 기술의 발전과 관련 기업들의 성장이 언급되었습니다. 특히 AI가 돈을 버는 시대라는 점과 AI 관련 주식에 투자하는 방법에 대한 내용이 포함되었습니다. 젠슨 황(Jensen Huang)과 AI의 미래가 연결된다는 분석도 제시되었습니다.",
+        "freq": 2,
+        "summary": "AI는 미래의 돈 버는 시대를 이끌 주식으로 언급되었습니다. 특히 'ACE 미국AI TOP6 Plus'와 같은 ETF를 통해 AI 관련 주식에 투자하는 방법이 소개되었습니다. 또한, AI 기술 발전이 특정 인물(존슨 황)에 달려있다는 점도 언급되었습니다.",
         "refs": [
-          7,
-          9
+          9,
+          10
         ],
-        "reason": "AI 기술의 발전과 관련 기업들의 성장이 언급되었습니다. 특히 AI가 돈을 버는 시대라는 점과 AI 관련 주식에 투자하는 방법에 대한 내용이 포함되었습니다. 젠슨 황(Jensen Huang)과 AI의 미래가 연결된다는 분석도 제시되었습니다.",
+        "reason": "AI는 미래의 돈 버는 시대를 이끌 주식으로 언급되었습니다. 특히 'ACE 미국AI TOP6 Plus'와 같은 ETF를 통해 AI 관련 주식에 투자하는 방법이 소개되었습니다. 또한, AI 기술 발전이 특정 인물(존슨 황)에 달려있다는 점도 언급되었습니다.",
         "related_videos": [
           {
             "title": "AI의 미래가 존슨 황에 달려있는 기막힌 현실",
@@ -339,62 +97,42 @@
       {
         "name": "반도체",
         "freq": 2,
-        "summary": "미국 증시의 변수와 관련하여 반도체 종목에 대한 언급이 있었습니다. 특히 삼성전자와 SK하이닉스를 지금 버리는 것은 큰 실수라는 분석이 제기되었습니다. 또한, 젠슨 황(Jensen Huang)과 관련된 내용도 포함되었습니다.",
+        "summary": "삼성전자와 SK하이닉스가 외국인 매도 클라이맥스 이후에도 급하게 팔 필요 없는 주식으로 언급되었습니다. 외국인 수급이 돌아오면서 이들 종목에 대한 긍정적인 시각이 제시되었습니다.",
         "refs": [
-          1,
-          4,
-          7,
-          8
+          5,
+          7
         ],
-        "reason": "미국 증시의 변수와 관련하여 반도체 종목에 대한 언급이 있었습니다. 특히 삼성전자와 SK하이닉스를 지금 버리는 것은 큰 실수라는 분석이 제기되었습니다. 또한, 젠슨 황(Jensen Huang)과 관련된 내용도 포함되었습니다.",
+        "reason": "삼성전자와 SK하이닉스가 외국인 매도 클라이맥스 이후에도 급하게 팔 필요 없는 주식으로 언급되었습니다. 외국인 수급이 돌아오면서 이들 종목에 대한 긍정적인 시각이 제시되었습니다.",
         "related_videos": [
           {
-            "title": "앤트로픽 $100 돌파, 알파벳 6%↑...엔비디아, 젠슨황 청문회 앞두고 지지부진 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=VOYPf13NE4k",
+            "title": "외국인 매도 클라이맥스 끝…2027년에도 주도주는 삼전닉스 그리고 함께 볼 주변주는?ㅣ홍선애, 이한영 보고펀드자산운용 본부장 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=skccCdvJFX4",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-01 07:14:06 KST"
+            "published_at": "2026-12-01 18:23:41 KST"
           },
           {
-            "title": "12월 산타랠리 오기 전 꼭 알아야 할 미국발 변수 2가지…\"지금 삼전닉스 버리는건 가장 큰 실수\"ㅣ명민준, 서수진, 송재경 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=ceYH9MpGpfg",
+            "title": "[12월 1일 마감시황] 외국인 수급은 돌아왔다! 장 막판 흔들림에도 삼성전자·SK하이닉스를 급하게 팔 필요 없는 이유ㅣ홍선애, 이권희, 차영주 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=O43hetP6nPo",
             "channel_name": "삼프로TV",
-            "published_at": "2026-11-30 21:00:14 KST"
-          },
-          {
-            "title": "AI의 미래가 존슨 황에 달려있는 기막힌 현실",
-            "url": "https://www.youtube.com/watch?v=k4qntP95bvw",
-            "channel_name": "슈카월드",
-            "published_at": "2026-11-30 18:48:13 KST"
-          },
-          {
-            "title": "삼성전자 7만원, SK하이닉스 20만원 전망? 정말 말도 안 되는 소리입니다 (김장열 센터장)",
-            "url": "https://www.youtube.com/watch?v=JaFd9O5Iqkk",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-11-30 18:30:06 KST"
+            "published_at": "2026-12-01 17:27:32 KST"
           }
         ]
       },
       {
-        "name": "부동산",
-        "freq": 2,
-        "summary": "부동산 시장의 변동성에 대한 분석이 제시되었습니다. 12월부터 집값이 뒤집힐 수 있다는 전망과 잠실 아파트 가격 하락에 대한 내용이 포함되었습니다.",
+        "name": "자동차",
+        "freq": 1,
+        "summary": "테슬라와의 기술 격차를 따라잡기 위한 현대차의 노력이 언급되었습니다. 특히 테슬라의 FSD(완전 자율 주행) 기술과 관련하여 현대차의 경쟁력에 대한 논의가 있었습니다.",
         "refs": [
-          5,
-          6
+          4
         ],
-        "reason": "부동산 시장의 변동성에 대한 분석이 제시되었습니다. 12월부터 집값이 뒤집힐 수 있다는 전망과 잠실 아파트 가격 하락에 대한 내용이 포함되었습니다.",
+        "reason": "테슬라와의 기술 격차를 따라잡기 위한 현대차의 노력이 언급되었습니다. 특히 테슬라의 FSD(완전 자율 주행) 기술과 관련하여 현대차의 경쟁력에 대한 논의가 있었습니다.",
+        "_weak_signal": true,
         "related_videos": [
           {
-            "title": "집 산 사람 날벼락 맞았다, 12월부터 집값 확 뒤집힌다 (김인만 소장)",
-            "url": "https://www.youtube.com/watch?v=9EyyqSumagE",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-11-30 20:30:23 KST"
-          },
-          {
-            "title": "잠실 아파트 8억 폭락 속지마라, 다들 큰 착각을 하고 있습니다 (김인만 소장)",
-            "url": "https://www.youtube.com/watch?v=BFAUfslfo1I",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-11-30 19:15:35 KST"
+            "title": "테슬라와의 기술 격차 따라잡을 수 있을까?",
+            "url": "https://www.youtube.com/watch?v=zkoopvF5vL0",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-01 18:48:33 KST"
           }
         ]
       }
@@ -402,67 +140,67 @@
     "top3_stocks": [
       {
         "name": "삼성전자",
-        "freq": 3,
-        "summary": "삼성전자는 12월 산타랠리 전에 알아야 할 미국발 변수와 관련하여 언급되었습니다. 또한, 7만원 전망에 대한 분석이 제기되었으나, 해당 전망은 말도 안 되는 소리라는 의견도 있었습니다.",
+        "freq": 2,
+        "summary": "외국인 매도 클라이맥스 이후에도 삼성전자를 급하게 팔 필요가 없다는 분석이 나왔습니다. 외국인 수급이 돌아오면서 주도주로 함께 볼 주변주로 언급되었습니다.",
         "refs": [
-          4,
-          8
+          5,
+          7
         ],
-        "reason": "삼성전자는 12월 산타랠리 전에 알아야 할 미국발 변수와 관련하여 언급되었습니다. 또한, 7만원 전망에 대한 분석이 제기되었으나, 해당 전망은 말도 안 되는 소리라는 의견도 있었습니다.",
+        "reason": "외국인 매도 클라이맥스 이후에도 삼성전자를 급하게 팔 필요가 없다는 분석이 나왔습니다. 외국인 수급이 돌아오면서 주도주로 함께 볼 주변주로 언급되었습니다.",
         "related_videos": [
           {
-            "title": "12월 산타랠리 오기 전 꼭 알아야 할 미국발 변수 2가지…\"지금 삼전닉스 버리는건 가장 큰 실수\"ㅣ명민준, 서수진, 송재경 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=ceYH9MpGpfg",
+            "title": "외국인 매도 클라이맥스 끝…2027년에도 주도주는 삼전닉스 그리고 함께 볼 주변주는?ㅣ홍선애, 이한영 보고펀드자산운용 본부장 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=skccCdvJFX4",
             "channel_name": "삼프로TV",
-            "published_at": "2026-11-30 21:00:14 KST"
+            "published_at": "2026-12-01 18:23:41 KST"
           },
           {
-            "title": "삼성전자 7만원, SK하이닉스 20만원 전망? 정말 말도 안 되는 소리입니다 (김장열 센터장)",
-            "url": "https://www.youtube.com/watch?v=JaFd9O5Iqkk",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-11-30 18:30:06 KST"
+            "title": "[12월 1일 마감시황] 외국인 수급은 돌아왔다! 장 막판 흔들림에도 삼성전자·SK하이닉스를 급하게 팔 필요 없는 이유ㅣ홍선애, 이권희, 차영주 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=O43hetP6nPo",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-01 17:27:32 KST"
           }
         ]
       },
       {
         "name": "SK하이닉스",
         "freq": 2,
-        "summary": "SK하이닉스는 12월 산타랠리 전에 알아야 할 미국발 변수와 관련하여 언급되었습니다. 또한, 20만원 전망에 대한 분석이 제기되었으나, 해당 전망은 말도 안 되는 소리라는 의견도 있었습니다.",
+        "summary": "외국인 매도 클라이맥스 이후에도 SK하이닉스를 급하게 팔 필요가 없다는 분석이 나왔습니다. 외국인 수급이 돌아오면서 주도주로 함께 볼 주변주로 언급되었습니다.",
         "refs": [
-          4,
-          8
+          5,
+          7
         ],
-        "reason": "SK하이닉스는 12월 산타랠리 전에 알아야 할 미국발 변수와 관련하여 언급되었습니다. 또한, 20만원 전망에 대한 분석이 제기되었으나, 해당 전망은 말도 안 되는 소리라는 의견도 있었습니다.",
+        "reason": "외국인 매도 클라이맥스 이후에도 SK하이닉스를 급하게 팔 필요가 없다는 분석이 나왔습니다. 외국인 수급이 돌아오면서 주도주로 함께 볼 주변주로 언급되었습니다.",
         "related_videos": [
           {
-            "title": "12월 산타랠리 오기 전 꼭 알아야 할 미국발 변수 2가지…\"지금 삼전닉스 버리는건 가장 큰 실수\"ㅣ명민준, 서수진, 송재경 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=ceYH9MpGpfg",
+            "title": "외국인 매도 클라이맥스 끝…2027년에도 주도주는 삼전닉스 그리고 함께 볼 주변주는?ㅣ홍선애, 이한영 보고펀드자산운용 본부장 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=skccCdvJFX4",
             "channel_name": "삼프로TV",
-            "published_at": "2026-11-30 21:00:14 KST"
+            "published_at": "2026-12-01 18:23:41 KST"
           },
           {
-            "title": "삼성전자 7만원, SK하이닉스 20만원 전망? 정말 말도 안 되는 소리입니다 (김장열 센터장)",
-            "url": "https://www.youtube.com/watch?v=JaFd9O5Iqkk",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-11-30 18:30:06 KST"
+            "title": "[12월 1일 마감시황] 외국인 수급은 돌아왔다! 장 막판 흔들림에도 삼성전자·SK하이닉스를 급하게 팔 필요 없는 이유ㅣ홍선애, 이권희, 차영주 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=O43hetP6nPo",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-01 17:27:32 KST"
           }
         ]
       },
       {
-        "name": "엔비디아",
-        "freq": 1,
-        "summary": "엔비디아는 젠슨 황(Jensen Huang)의 청문회를 앞두고 지지부진한 모습을 보인다는 내용과 함께 언급되었습니다. 또한, AI의 미래가 젠슨 황에게 달려있다는 분석도 제시되었습니다.",
+        "name": "테슬라",
+        "freq": 2,
+        "summary": "테슬라의 FSD(완전 자율 주행) 기술에 대한 충격적인 내용과 함께, 노인 운전의 신세계를 열어줄 가능성이 언급되었습니다. 또한, 한국에서 테슬라를 너무 사랑하는 현상에 대한 분석도 있었습니다.",
         "refs": [
-          1,
-          7
+          4,
+          9
         ],
-        "reason": "엔비디아는 젠슨 황(Jensen Huang)의 청문회를 앞두고 지지부진한 모습을 보인다는 내용과 함께 언급되었습니다. 또한, AI의 미래가 젠슨 황에게 달려있다는 분석도 제시되었습니다.",
+        "reason": "테슬라의 FSD(완전 자율 주행) 기술에 대한 충격적인 내용과 함께, 노인 운전의 신세계를 열어줄 가능성이 언급되었습니다. 또한, 한국에서 테슬라를 너무 사랑하는 현상에 대한 분석도 있었습니다.",
         "related_videos": [
           {
-            "title": "앤트로픽 $100 돌파, 알파벳 6%↑...엔비디아, 젠슨황 청문회 앞두고 지지부진 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=VOYPf13NE4k",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-01 07:14:06 KST"
+            "title": "테슬라와의 기술 격차 따라잡을 수 있을까?",
+            "url": "https://www.youtube.com/watch?v=zkoopvF5vL0",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-01 18:48:33 KST"
           },
           {
             "title": "AI의 미래가 존슨 황에 달려있는 기막힌 현실",
@@ -479,39 +217,7 @@
     "us": {
       "stocks": [
         {
-          "name": "Nvidia",
-          "freq": 2
-        },
-        {
-          "name": "Anthropic",
-          "freq": 6
-        },
-        {
-          "name": "CoreWeave",
-          "freq": 5
-        },
-        {
-          "name": "Tesla",
-          "freq": 3
-        },
-        {
-          "name": "SpaceX",
-          "freq": 3
-        },
-        {
-          "name": "Meta",
-          "freq": 2
-        },
-        {
-          "name": "Alphabet",
-          "freq": 1
-        },
-        {
-          "name": "ASML",
-          "freq": 2
-        },
-        {
-          "name": "Apple",
+          "name": "AppLovin",
           "freq": 1
         },
         {
@@ -519,61 +225,45 @@
           "freq": 1
         },
         {
-          "name": "Micron",
-          "freq": 1
-        },
-        {
           "name": "Netflix",
           "freq": 1
         },
         {
-          "name": "First Citizens",
+          "name": "Ford",
           "freq": 1
         },
         {
-          "name": "Coinbase Global",
+          "name": "Casey’s General Stores",
           "freq": 1
         },
         {
-          "name": "FTC Solar",
+          "name": "Rubrik",
+          "freq": 1
+        },
+        {
+          "name": "Oklo",
+          "freq": 1
+        },
+        {
+          "name": "Standard Nuclear",
+          "freq": 1
+        },
+        {
+          "name": "Riskified",
+          "freq": 1
+        },
+        {
+          "name": "Hershey Co",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "AI",
-          "freq": 3
+          "name": "Nuclear Energy",
+          "freq": 2
         },
         {
           "name": "Cybersecurity",
-          "freq": 4
-        },
-        {
-          "name": "Chip",
-          "freq": 3
-        },
-        {
-          "name": "클라우드",
-          "freq": 2
-        },
-        {
-          "name": "Encryption",
-          "freq": 2
-        },
-        {
-          "name": "Retail",
-          "freq": 2
-        },
-        {
-          "name": "Travel",
-          "freq": 2
-        },
-        {
-          "name": "Governance",
-          "freq": 2
-        },
-        {
-          "name": "Merger",
           "freq": 1
         },
         {
@@ -581,23 +271,19 @@
           "freq": 1
         },
         {
-          "name": "반도체",
+          "name": "Automotive",
           "freq": 1
         },
         {
-          "name": "Crypto",
+          "name": "Retail",
           "freq": 1
         },
         {
-          "name": "Banking",
+          "name": "AI",
           "freq": 1
         },
         {
-          "name": "Restaurant",
-          "freq": 1
-        },
-        {
-          "name": "Private Equity",
+          "name": "Entertainment",
           "freq": 1
         }
       ]
@@ -605,43 +291,43 @@
     "kr": {
       "stocks": [
         {
-          "name": "SK하이닉스",
+          "name": "크래프톤",
           "freq": 1
         },
         {
-          "name": "한화",
+          "name": "SK쉴더스",
           "freq": 1
         },
         {
-          "name": "에이엠시지",
+          "name": "인카금융서비스",
           "freq": 1
         },
         {
-          "name": "에코프로비엠",
+          "name": "씨메스로보틱스",
           "freq": 1
         },
         {
-          "name": "롯데관광개발",
+          "name": "현대자동차",
           "freq": 1
         },
         {
-          "name": "롯데마트",
+          "name": "기아",
           "freq": 1
         },
         {
-          "name": "롯데백화점",
+          "name": "쿠팡",
           "freq": 1
         },
         {
-          "name": "이마트",
+          "name": "KT",
           "freq": 1
         },
         {
-          "name": "롯데하이마트",
+          "name": "비나텍",
           "freq": 1
         },
         {
-          "name": "신세계백화점",
+          "name": "블룸에너지",
           "freq": 1
         }
       ],
@@ -651,35 +337,19 @@
           "freq": 2
         },
         {
-          "name": "반도체",
+          "name": "보안",
           "freq": 2
         },
         {
-          "name": "조선",
+          "name": "로봇",
           "freq": 2
         },
         {
-          "name": "바이오",
+          "name": "자동차",
           "freq": 2
         },
         {
-          "name": "방산",
-          "freq": 1
-        },
-        {
-          "name": "의료기기",
-          "freq": 1
-        },
-        {
-          "name": "건축",
-          "freq": 1
-        },
-        {
-          "name": "부동산",
-          "freq": 1
-        },
-        {
-          "name": "디스플레이",
+          "name": "금융",
           "freq": 1
         },
         {
@@ -687,23 +357,19 @@
           "freq": 1
         },
         {
-          "name": "가축방역",
+          "name": "전력",
           "freq": 1
         },
         {
-          "name": "창업지원",
+          "name": "블록체인",
           "freq": 1
         },
         {
-          "name": "뷰티",
+          "name": "반도체",
           "freq": 1
         },
         {
-          "name": "유통",
-          "freq": 1
-        },
-        {
-          "name": "조선기자재",
+          "name": "Energy",
           "freq": 1
         }
       ]

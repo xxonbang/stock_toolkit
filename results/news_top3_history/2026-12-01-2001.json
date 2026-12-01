@@ -1,0 +1,378 @@
+{
+  "generated_at": "2026-12-01 20:01 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [],
+    "top3_stocks": [],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 21
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 관련 기업들이 다수 언급되며 높은 빈도를 보였습니다 (총 5건).",
+        "kr_news_refs": [
+          6,
+          12,
+          32,
+          33,
+          34
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "AI로 가석방회의록 개인정보 가림 뚫렸다…이재용·안종범 등 노출",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261201187200004",
+            "published_at": "2026-12-01 19:54:56 KST"
+          },
+          {
+            "title": "영국 정부도 'AI 해킹' 피해…버넘 \"AI 안전장치 필요\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261201186200085",
+            "published_at": "2026-12-01 19:46:11 KST"
+          },
+          {
+            "title": "장병규 크래프톤 의장의 AI 승부수",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/it/12223173",
+            "published_at": "2026-12-01 18:57:37 KST"
+          },
+          {
+            "title": "'인기가요' 측, AI 활용 머무르 1위에 \"특정 음원 제외 못해\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261201179400005",
+            "published_at": "2026-12-01 18:56:33 KST"
+          },
+          {
+            "title": "“발전설비 안전성 강화 ”…남부발전, ‘풍력타워 자율점검 AI로보틱스’ 기술개발 협약",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12223171",
+            "published_at": "2026-12-01 18:56:05 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "AI는 미래의 돈 버는 시대를 이끌 주식으로 언급되었습니다. 특히 'ACE 미국AI TOP6 Plus'와 같은 ETF를 통해 AI 관련 주식에 투자하는 방법이 소개되었습니다. 또한, AI 기술 발전이 특정 인물(존슨 황)에 달려있다는 점도 언급되었습니다.",
+        "refs": [
+          9,
+          10
+        ],
+        "reason": "AI는 미래의 돈 버는 시대를 이끌 주식으로 언급되었습니다. 특히 'ACE 미국AI TOP6 Plus'와 같은 ETF를 통해 AI 관련 주식에 투자하는 방법이 소개되었습니다. 또한, AI 기술 발전이 특정 인물(존슨 황)에 달려있다는 점도 언급되었습니다.",
+        "related_videos": [
+          {
+            "title": "AI의 미래가 존슨 황에 달려있는 기막힌 현실",
+            "url": "https://www.youtube.com/watch?v=k4qntP95bvw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-11-30 18:48:13 KST"
+          },
+          {
+            "title": "다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법",
+            "url": "https://www.youtube.com/watch?v=j8EaDcK7Hc4",
+            "channel_name": "소수몽키",
+            "published_at": "2026-11-28 18:41:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 2,
+        "summary": "삼성전자와 SK하이닉스가 외국인 매도 클라이맥스 이후에도 급하게 팔 필요 없는 주식으로 언급되었습니다. 외국인 수급이 돌아오면서 이들 종목에 대한 긍정적인 시각이 제시되었습니다.",
+        "refs": [
+          5,
+          7
+        ],
+        "reason": "삼성전자와 SK하이닉스가 외국인 매도 클라이맥스 이후에도 급하게 팔 필요 없는 주식으로 언급되었습니다. 외국인 수급이 돌아오면서 이들 종목에 대한 긍정적인 시각이 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "외국인 매도 클라이맥스 끝…2027년에도 주도주는 삼전닉스 그리고 함께 볼 주변주는?ㅣ홍선애, 이한영 보고펀드자산운용 본부장 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=skccCdvJFX4",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-01 18:23:41 KST"
+          },
+          {
+            "title": "[12월 1일 마감시황] 외국인 수급은 돌아왔다! 장 막판 흔들림에도 삼성전자·SK하이닉스를 급하게 팔 필요 없는 이유ㅣ홍선애, 이권희, 차영주 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=O43hetP6nPo",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-01 17:27:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "자동차",
+        "freq": 1,
+        "summary": "테슬라와의 기술 격차를 따라잡기 위한 현대차의 노력이 언급되었습니다. 특히 테슬라의 FSD(완전 자율 주행) 기술과 관련하여 현대차의 경쟁력에 대한 논의가 있었습니다.",
+        "refs": [
+          4
+        ],
+        "reason": "테슬라와의 기술 격차를 따라잡기 위한 현대차의 노력이 언급되었습니다. 특히 테슬라의 FSD(완전 자율 주행) 기술과 관련하여 현대차의 경쟁력에 대한 논의가 있었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "테슬라와의 기술 격차 따라잡을 수 있을까?",
+            "url": "https://www.youtube.com/watch?v=zkoopvF5vL0",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-01 18:48:33 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 2,
+        "summary": "외국인 매도 클라이맥스 이후에도 삼성전자를 급하게 팔 필요가 없다는 분석이 나왔습니다. 외국인 수급이 돌아오면서 주도주로 함께 볼 주변주로 언급되었습니다.",
+        "refs": [
+          5,
+          7
+        ],
+        "reason": "외국인 매도 클라이맥스 이후에도 삼성전자를 급하게 팔 필요가 없다는 분석이 나왔습니다. 외국인 수급이 돌아오면서 주도주로 함께 볼 주변주로 언급되었습니다.",
+        "related_videos": [
+          {
+            "title": "외국인 매도 클라이맥스 끝…2027년에도 주도주는 삼전닉스 그리고 함께 볼 주변주는?ㅣ홍선애, 이한영 보고펀드자산운용 본부장 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=skccCdvJFX4",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-01 18:23:41 KST"
+          },
+          {
+            "title": "[12월 1일 마감시황] 외국인 수급은 돌아왔다! 장 막판 흔들림에도 삼성전자·SK하이닉스를 급하게 팔 필요 없는 이유ㅣ홍선애, 이권희, 차영주 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=O43hetP6nPo",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-01 17:27:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 2,
+        "summary": "외국인 매도 클라이맥스 이후에도 SK하이닉스를 급하게 팔 필요가 없다는 분석이 나왔습니다. 외국인 수급이 돌아오면서 주도주로 함께 볼 주변주로 언급되었습니다.",
+        "refs": [
+          5,
+          7
+        ],
+        "reason": "외국인 매도 클라이맥스 이후에도 SK하이닉스를 급하게 팔 필요가 없다는 분석이 나왔습니다. 외국인 수급이 돌아오면서 주도주로 함께 볼 주변주로 언급되었습니다.",
+        "related_videos": [
+          {
+            "title": "외국인 매도 클라이맥스 끝…2027년에도 주도주는 삼전닉스 그리고 함께 볼 주변주는?ㅣ홍선애, 이한영 보고펀드자산운용 본부장 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=skccCdvJFX4",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-01 18:23:41 KST"
+          },
+          {
+            "title": "[12월 1일 마감시황] 외국인 수급은 돌아왔다! 장 막판 흔들림에도 삼성전자·SK하이닉스를 급하게 팔 필요 없는 이유ㅣ홍선애, 이권희, 차영주 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=O43hetP6nPo",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-01 17:27:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "테슬라",
+        "freq": 2,
+        "summary": "테슬라의 FSD(완전 자율 주행) 기술에 대한 충격적인 내용과 함께, 노인 운전의 신세계를 열어줄 가능성이 언급되었습니다. 또한, 한국에서 테슬라를 너무 사랑하는 현상에 대한 분석도 있었습니다.",
+        "refs": [
+          4,
+          9
+        ],
+        "reason": "테슬라의 FSD(완전 자율 주행) 기술에 대한 충격적인 내용과 함께, 노인 운전의 신세계를 열어줄 가능성이 언급되었습니다. 또한, 한국에서 테슬라를 너무 사랑하는 현상에 대한 분석도 있었습니다.",
+        "related_videos": [
+          {
+            "title": "테슬라와의 기술 격차 따라잡을 수 있을까?",
+            "url": "https://www.youtube.com/watch?v=zkoopvF5vL0",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-01 18:48:33 KST"
+          },
+          {
+            "title": "AI의 미래가 존슨 황에 달려있는 기막힌 현실",
+            "url": "https://www.youtube.com/watch?v=k4qntP95bvw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-11-30 18:48:13 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "AppLovin",
+          "freq": 1
+        },
+        {
+          "name": "Summit Therapeutics",
+          "freq": 1
+        },
+        {
+          "name": "Netflix",
+          "freq": 1
+        },
+        {
+          "name": "Ford",
+          "freq": 1
+        },
+        {
+          "name": "Casey’s General Stores",
+          "freq": 1
+        },
+        {
+          "name": "Rubrik",
+          "freq": 1
+        },
+        {
+          "name": "Oklo",
+          "freq": 1
+        },
+        {
+          "name": "Standard Nuclear",
+          "freq": 1
+        },
+        {
+          "name": "Riskified",
+          "freq": 1
+        },
+        {
+          "name": "Hershey Co",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Nuclear Energy",
+          "freq": 2
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 1
+        },
+        {
+          "name": "바이오",
+          "freq": 1
+        },
+        {
+          "name": "Automotive",
+          "freq": 1
+        },
+        {
+          "name": "Retail",
+          "freq": 1
+        },
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "Entertainment",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "크래프톤",
+          "freq": 1
+        },
+        {
+          "name": "SK쉴더스",
+          "freq": 1
+        },
+        {
+          "name": "인카금융서비스",
+          "freq": 1
+        },
+        {
+          "name": "씨메스로보틱스",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차",
+          "freq": 1
+        },
+        {
+          "name": "기아",
+          "freq": 1
+        },
+        {
+          "name": "쿠팡",
+          "freq": 1
+        },
+        {
+          "name": "KT",
+          "freq": 1
+        },
+        {
+          "name": "비나텍",
+          "freq": 1
+        },
+        {
+          "name": "블룸에너지",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "보안",
+          "freq": 2
+        },
+        {
+          "name": "로봇",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
+          "freq": 2
+        },
+        {
+          "name": "금융",
+          "freq": 1
+        },
+        {
+          "name": "게임",
+          "freq": 1
+        },
+        {
+          "name": "전력",
+          "freq": 1
+        },
+        {
+          "name": "블록체인",
+          "freq": 1
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
