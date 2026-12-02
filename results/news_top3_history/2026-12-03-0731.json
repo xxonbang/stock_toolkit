@@ -1,0 +1,715 @@
+{
+  "generated_at": "2026-12-03 07:31 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 10건)",
+        "us_news_refs": [
+          2,
+          7,
+          8,
+          10,
+          14,
+          15,
+          21,
+          25,
+          29,
+          32
+        ],
+        "related_news": [
+          {
+            "title": "Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch - Barron's",
+            "title_ko": "Salesforce 실적, AI 위협 증명해야",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTXdvRE9OVWR0WkFqaFN0b0JvV2lIWVEtSnBOSTdXLW5xMGN4akxxUGFPVkF1NE45UmFScmFPV2xhdFpIakNPOTItQXRXS1V0MXR3ZkNxSHBJVlJpamFOMmFiZ3RnckVpSWJ1ZFo1b2VyTkppVFFhblhuQkFNZw?oc=5",
+            "published_at": "2026-12-03 06:11:00 KST"
+          },
+          {
+            "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress - The New York Times",
+            "title_ko": "젠슨 황 인터뷰의 가장 큰 모순",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlBJbmhGZm1jWEwtX19Bd1ZLRE1LOW91MzhEQ0F4eUhMYVVJT2xrRE12VkRraE4ybVlGYW4zWTFqUkMyaUpLRTNiWlNIVzR5bzN0SkZHRDE3VldzMHk0Qm01Wjh4OFZNYUg0QkZtaElDdFowRGk4RlFQeGI1Ykk4RFhGeDBrVW93bktONmVlX0pld2JJOHZzQQ?oc=5",
+            "published_at": "2026-12-03 04:14:07 KST"
+          },
+          {
+            "title": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies - Axios",
+            "title_ko": "NSA, AI 기업 경고 후 암호화 업그레이드 촉구",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsNDJROW9PQ3k3dGJiQ1c5cXVNazhSbC1HR1diVUpXZXdMemxKSENDZV81R1FjVi00WjRXaU40RjdJTEpCdV9GcG1vaGNQV2RiblkzekVCMldUcHgtODBfU1kxemZoNFFaVFZHX1U1eW5NbTZK?oc=5",
+            "published_at": "2026-12-03 03:42:27 KST"
+          },
+          {
+            "title": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos",
+            "title_ko": "Nvidia, AI 칩 밀수 의혹으로 법무부 조사",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5",
+            "published_at": "2026-12-03 03:14:53 KST"
+          },
+          {
+            "title": "Who Let A.I. Agents Buy Things Over Black Friday? Hardly Anyone. - The New York Times",
+            "title_ko": "AI 에이전트, 블랙프라이데이 쇼핑 통제했나?",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LQ082S2ZDVkhETV91aHpzcjRJUm5fS25tOGR2UnMwTTJqQkNpWk14RGxZSjhVNkdFSkVVb0RpZXJpVW90Zm92VnFSR3ZiRHhIT1I3a1hjWXJWbkgzSkZ4dzJSVGNkd2h0SHhCUTkxY0IwTmo3REp0cFFRTU9uZw?oc=5",
+            "published_at": "2026-12-03 02:22:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Automotive",
+        "reason": "포드 등 자동차 기업들의 신규 수주 및 실적 관련 뉴스가 주목받음 (총 3건)",
+        "us_news_refs": [
+          1,
+          24,
+          41
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Ford recalls 800,000 Bronco, Escape SUVs over exhaust issue tied to two deaths - Reuters",
+            "title_ko": "Ford, 배기 문제로 80만 대 리콜",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaE1wdUxnamNxQ2o2WWt4bVB6SWQ0a2NuSl9QMzNtUlJpUlRteVdVemhkcmQtR0dlZzdCM0JxWDZod2dfWHFSMTZYRVdSZUtuVEoyRlRxbm1ObkJvMnoyMTZIZUhQTFBCZ1hGRTA2X2VxTDdYZ1AteGdOZk9EeWxId240dk04RUNLQ3cxN05LVGswMURKbTgwQXZyZy1KUF9hbkJXS0VyWWJkMFBBbk9Vd0tfcnRlVGJsZkVxMGV3TnFyZmxZRUxna0tB?oc=5",
+            "published_at": "2026-12-03 07:01:56 KST"
+          },
+          {
+            "title": "Ford recalls 800,000 Bronco, Escape SUVs over exhaust issue tied to two deaths",
+            "title_ko": "Ford, 배기 문제로 80만 대 리콜",
+            "url": "https://www.investing.com/news/stock-market-news/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-inside-cabin-5060608",
+            "published_at": "2026-12-03 07:07:01 KST"
+          },
+          {
+            "title": "Edmunds Top Rated vehicle awards are out for 2027 - AP News",
+            "title_ko": "Edmunds 2027년 최고 차량 시상",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekVZX2tnekhuVWoxWHNoU0dhWGhENDh6WWthcS1pbDk5dl9ibTZzLTA0VkEtdzUzUGVTQ1REbWg2WGhiYkQ4MS1kY3R0bmxfS2ZVb1I1YlRGY05odTJCV0xoT0l2VldYMmZxZjEwRktOaWxKTW1WQVVnbGFZdF8yRTJ6VTlDajZ4dTlGN1RfUQ?oc=5",
+            "published_at": "2026-12-03 02:58:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "reason": "AI 칩 수요와 관련된 반도체 기업들의 동향이 언급됨 (총 4건)",
+        "us_news_refs": [
+          7,
+          10,
+          32,
+          35
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress - The New York Times",
+            "title_ko": "젠슨 황 인터뷰의 가장 큰 모순",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlBJbmhGZm1jWEwtX19Bd1ZLRE1LOW91MzhEQ0F4eUhMYVVJT2xrRE12VkRraE4ybVlGYW4zWTFqUkMyaUpLRTNiWlNIVzR5bzN0SkZHRDE3VldzMHk0Qm01Wjh4OFZNYUg0QkZtaElDdFowRGk4RlFQeGI1Ykk4RFhGeDBrVW93bktONmVlX0pld2JJOHZzQQ?oc=5",
+            "published_at": "2026-12-03 04:14:07 KST"
+          },
+          {
+            "title": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos",
+            "title_ko": "Nvidia, AI 칩 밀수 의혹으로 법무부 조사",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5",
+            "published_at": "2026-12-03 03:14:53 KST"
+          },
+          {
+            "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
+            "title_ko": "워렌 버핏이 좋아할 만한 재정 성장 비법 3가지",
+            "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+            "published_at": "2026-12-03 06:30:00 KST"
+          },
+          {
+            "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+            "title_ko": "Nvidia CEO 젠슨 황, 상원 청문회 주목",
+            "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+            "published_at": "2026-12-03 05:33:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Warren Buffett",
+        "reason": "워렌 버핏의 투자 및 기업 관련 발언이 시장에서 주목받고 있음 (총 7건)",
+        "us_news_refs": [
+          3,
+          16,
+          32,
+          36,
+          37,
+          88,
+          90
+        ],
+        "related_news": [
+          {
+            "title": "Stock market today: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink - Yahoo Finance",
+            "title_ko": "주식 시장: Nvidia 주가 하락, 나스닥 하락",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
+            "published_at": "2026-12-03 06:08:35 KST"
+          },
+          {
+            "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+            "title_ko": "워렌 버핏, 부자 증세 원했지만 세법 못 바꿔",
+            "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+            "published_at": "2026-12-03 07:21:00 KST"
+          },
+          {
+            "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
+            "title_ko": "워렌 버핏이 좋아할 만한 재정 성장 비법 3가지",
+            "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+            "published_at": "2026-12-03 06:30:00 KST"
+          },
+          {
+            "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+            "title_ko": "워렌 버핏 사망 시 Berkshire 주가 상승 예상 이유",
+            "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+            "published_at": "2026-12-03 05:27:00 KST"
+          },
+          {
+            "title": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.",
+            "title_ko": "워렌 버핏 사망 후 Berkshire 현금 더미는?",
+            "url": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories",
+            "published_at": "2026-12-03 05:09:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세와 관련된 긍정적인 소식이 지속적으로 보도됨 (총 7건)",
+        "us_news_refs": [
+          3,
+          7,
+          10,
+          12,
+          33,
+          35,
+          93
+        ],
+        "related_news": [
+          {
+            "title": "Stock market today: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink - Yahoo Finance",
+            "title_ko": "주식 시장: Nvidia 주가 하락, 나스닥 하락",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
+            "published_at": "2026-12-03 06:08:35 KST"
+          },
+          {
+            "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress - The New York Times",
+            "title_ko": "젠슨 황 인터뷰의 가장 큰 모순",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlBJbmhGZm1jWEwtX19Bd1ZLRE1LOW91MzhEQ0F4eUhMYVVJT2xrRE12VkRraE4ybVlGYW4zWTFqUkMyaUpLRTNiWlNIVzR5bzN0SkZHRDE3VldzMHk0Qm01Wjh4OFZNYUg0QkZtaElDdFowRGk4RlFQeGI1Ykk4RFhGeDBrVW93bktONmVlX0pld2JJOHZzQQ?oc=5",
+            "published_at": "2026-12-03 04:14:07 KST"
+          },
+          {
+            "title": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos",
+            "title_ko": "Nvidia, AI 칩 밀수 의혹으로 법무부 조사",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5",
+            "published_at": "2026-12-03 03:14:53 KST"
+          },
+          {
+            "title": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny - MS NOW",
+            "title_ko": "트럼프, 젠슨 황과 공동 출연 고려",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sdmxLNkVPdkNRMFF4dGtvQmc1Vm1YbWJFSDRhb3hLa3JhZ1FncnQzSEdyUXVDbWNjQUV3SmFPVFk4N3RZMGNRRUtWSTJBMmJWd3p1M19jQ3RmbU1CTjFxSkZsOUJpdTdzY2NJNlNwYmhpeDlvcVJPdDdfUUlaQQ?oc=5",
+            "published_at": "2026-12-03 02:49:17 KST"
+          },
+          {
+            "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters",
+            "title_ko": "월가 혼조 마감, Nvidia 나스닥 하락 압박",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
+            "published_at": "2026-12-03 06:18:49 KST"
+          }
+        ]
+      },
+      {
+        "name": "Jensen Huang",
+        "reason": "AI 칩 관련 혁신과 기술 발전으로 젠슨 황의 발언이 주목받고 있음 (총 7건)",
+        "us_news_refs": [
+          7,
+          10,
+          12,
+          35,
+          75,
+          93,
+          99
+        ],
+        "related_news": [
+          {
+            "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress - The New York Times",
+            "title_ko": "젠슨 황 인터뷰의 가장 큰 모순",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlBJbmhGZm1jWEwtX19Bd1ZLRE1LOW91MzhEQ0F4eUhMYVVJT2xrRE12VkRraE4ybVlGYW4zWTFqUkMyaUpLRTNiWlNIVzR5bzN0SkZHRDE3VldzMHk0Qm01Wjh4OFZNYUg0QkZtaElDdFowRGk4RlFQeGI1Ykk4RFhGeDBrVW93bktONmVlX0pld2JJOHZzQQ?oc=5",
+            "published_at": "2026-12-03 04:14:07 KST"
+          },
+          {
+            "title": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - ABC News - Breaking News, Latest News and Videos",
+            "title_ko": "Nvidia, AI 칩 밀수 의혹으로 법무부 조사",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5",
+            "published_at": "2026-12-03 03:14:53 KST"
+          },
+          {
+            "title": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny - MS NOW",
+            "title_ko": "트럼프, 젠슨 황과 공동 출연 고려",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sdmxLNkVPdkNRMFF4dGtvQmc1Vm1YbWJFSDRhb3hLa3JhZ1FncnQzSEdyUXVDbWNjQUV3SmFPVFk4N3RZMGNRRUtWSTJBMmJWd3p1M19jQ3RmbU1CTjFxSkZsOUJpdTdzY2NJNlNwYmhpeDlvcVJPdDdfUUlaQQ?oc=5",
+            "published_at": "2026-12-03 02:49:17 KST"
+          },
+          {
+            "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+            "title_ko": "Nvidia CEO 젠슨 황, 상원 청문회 주목",
+            "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+            "published_at": "2026-12-03 05:33:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전과 관련된 기업들의 움직임이 주목받고 있음 (총 4건)",
+        "kr_news_refs": [
+          20,
+          29,
+          32,
+          73
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "뉴욕증시, AI주 약세 속 혼조…다우 7거래일째 상승(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261203010251072",
+            "published_at": "2026-12-03 06:55:23 KST"
+          },
+          {
+            "title": "AI 에이전트 '피클' 돌풍 확인…제미나이 제치고 신규 설치 3위",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261202169200017",
+            "published_at": "2026-12-03 06:30:01 KST"
+          },
+          {
+            "title": "젠슨황 변수에 엔비디아 3%↓…반도체주도 약세",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261203011800009",
+            "published_at": "2026-12-03 06:29:15 KST"
+          },
+          {
+            "title": "전 국민이 쓸 수 있는 무료 AI, 드디어 나온다…성능 따져봤더니",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/it/12224570",
+            "published_at": "2026-12-03 05:45:51 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "reason": "반도체 업황 개선 및 신규 수주 관련 소식이 주목받고 있음 (총 2건)",
+        "kr_news_refs": [
+          65,
+          66
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "대기업 장애인 고용 2년 연속↑…삼성전자, 2천146명으로 최다",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261202168100003",
+            "published_at": "2026-12-03 06:00:02 KST"
+          },
+          {
+            "title": "“역시 삼성전자”…장애인 고용 50대 그룹 주요 계열사 중 ‘최다’",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12224441",
+            "published_at": "2026-12-03 06:00:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "2차전지",
+        "freq": 2,
+        "summary": "2차전지 대장주가 변경되었다는 내용이 언급되었습니다. 특정 주식이 돈을 쓸어담고 있다는 분석이 제시되었습니다.",
+        "refs": [
+          6,
+          8
+        ],
+        "reason": "2차전지 대장주가 변경되었다는 내용이 언급되었습니다. 특정 주식이 돈을 쓸어담고 있다는 분석이 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "2차전지 대장주 바뀌었다, 맘 편히 '이 주식' 사세요 (이안나 부센터장)",
+            "url": "https://www.youtube.com/watch?v=ShfCsOwCeYo",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-02 19:30:18 KST"
+          },
+          {
+            "title": "2차전지 대장주 완전 바뀌었다, '이 주식' 정말 돈을 쓸어담는다 (이안나 부센터장)",
+            "url": "https://www.youtube.com/watch?v=44oqwlOVOvw",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-02 18:53:43 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "전 세계 모든 AI가 달려들었으나 풀리지 않은 문제에 대한 논의가 있었습니다. 또한 AI 발 사이버 팬데믹의 임박 가능성과 관련된 경고가 언급되었습니다.",
+        "refs": [
+          7,
+          9
+        ],
+        "reason": "전 세계 모든 AI가 달려들었으나 풀리지 않은 문제에 대한 논의가 있었습니다. 또한 AI 발 사이버 팬데믹의 임박 가능성과 관련된 경고가 언급되었습니다.",
+        "related_videos": [
+          {
+            "title": "전 세계 모든 AI가 달려들었지만, 풀리지 않은 문제",
+            "url": "https://www.youtube.com/watch?v=na5UR1_HQ-c",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-02 19:17:14 KST"
+          },
+          {
+            "title": "AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까",
+            "url": "https://www.youtube.com/watch?v=QA44lGfgc1s",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-01 20:58:18 KST"
+          }
+        ]
+      },
+      {
+        "name": "헬스케어",
+        "freq": 1,
+        "summary": "모더나, 일라이릴리 등 헬스케어 섹터의 강세가 언급되었습니다.",
+        "refs": [
+          1
+        ],
+        "reason": "모더나, 일라이릴리 등 헬스케어 섹터의 강세가 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "젠슨 황, 청문회서 칩 우회 반출 사실상 시인…모더나·일라이릴리 등 헬스케어 강세 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=AUK8GhEtBg4",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-03 07:16:25 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 1,
+        "summary": "삼성전자와 SK하이닉스의 전고점 회복 가능성에 대한 의문이 제기되었습니다.",
+        "refs": [
+          4
+        ],
+        "reason": "삼성전자와 SK하이닉스의 전고점 회복 가능성에 대한 의문이 제기되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "쏠림에 쏠림을 더했던 증시…삼전닉스 전고점 회복을 장담할 수 없는 이유ㅣ명민준, 박가영, 박종연 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=s-qrVw88NKE",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-02 21:00:16 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 1,
+        "summary": "삼성전자와 SK하이닉스의 전고점 회복 가능성에 대한 의문이 제기되었습니다.",
+        "refs": [
+          4
+        ],
+        "reason": "삼성전자와 SK하이닉스의 전고점 회복 가능성에 대한 의문이 제기되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "쏠림에 쏠림을 더했던 증시…삼전닉스 전고점 회복을 장담할 수 없는 이유ㅣ명민준, 박가영, 박종연 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=s-qrVw88NKE",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-02 21:00:16 KST"
+          }
+        ]
+      },
+      {
+        "name": "테슬라",
+        "freq": 1,
+        "summary": "테슬라와의 기술 격차를 따라잡을 수 있는지에 대한 논의가 있었습니다. 테슬라의 FSD 기술과 노인 운전에서의 활용 가능성 등이 언급되었습니다.",
+        "refs": [
+          10
+        ],
+        "reason": "테슬라와의 기술 격차를 따라잡을 수 있는지에 대한 논의가 있었습니다. 테슬라의 FSD 기술과 노인 운전에서의 활용 가능성 등이 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "테슬라와의 기술 격차 따라잡을 수 있을까?",
+            "url": "https://www.youtube.com/watch?v=zkoopvF5vL0",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-01 18:48:33 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 2
+        },
+        {
+          "name": "Warren Buffett",
+          "freq": 7
+        },
+        {
+          "name": "Jensen Huang",
+          "freq": 7
+        },
+        {
+          "name": "Trump",
+          "freq": 4
+        },
+        {
+          "name": "Salesforce",
+          "freq": 3
+        },
+        {
+          "name": "Ford",
+          "freq": 3
+        },
+        {
+          "name": "Flock",
+          "freq": 1
+        },
+        {
+          "name": "Fidelity",
+          "freq": 1
+        },
+        {
+          "name": "E*TRADE",
+          "freq": 1
+        },
+        {
+          "name": "Kalshi",
+          "freq": 1
+        },
+        {
+          "name": "Twitch",
+          "freq": 1
+        },
+        {
+          "name": "CoreWeave",
+          "freq": 1
+        },
+        {
+          "name": "Snowflake",
+          "freq": 1
+        },
+        {
+          "name": "Sandisk",
+          "freq": 1
+        },
+        {
+          "name": "Allegiant Air",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "Automotive",
+          "freq": 3
+        },
+        {
+          "name": "Credit Cards",
+          "freq": 2
+        },
+        {
+          "name": "핀테크",
+          "freq": 2
+        },
+        {
+          "name": "Retail",
+          "freq": 2
+        },
+        {
+          "name": "Cloud Computing",
+          "freq": 2
+        },
+        {
+          "name": "Food & Beverage",
+          "freq": 2
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 1
+        },
+        {
+          "name": "Prediction Markets",
+          "freq": 1
+        },
+        {
+          "name": "Livestreaming",
+          "freq": 1
+        },
+        {
+          "name": "Biotechnology",
+          "freq": 1
+        },
+        {
+          "name": "Trucking",
+          "freq": 1
+        },
+        {
+          "name": "Data Centers",
+          "freq": 1
+        },
+        {
+          "name": "Aviation",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "freq": 2
+        },
+        {
+          "name": "KB국민카드",
+          "freq": 1
+        },
+        {
+          "name": "셀트리온",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차",
+          "freq": 1
+        },
+        {
+          "name": "기아",
+          "freq": 1
+        },
+        {
+          "name": "KG모빌리티",
+          "freq": 1
+        },
+        {
+          "name": "에프엘오토코리아",
+          "freq": 1
+        },
+        {
+          "name": "폭스바겐그룹코리아",
+          "freq": 1
+        },
+        {
+          "name": "더코디",
+          "freq": 1
+        },
+        {
+          "name": "롯데마트",
+          "freq": 1
+        },
+        {
+          "name": "신세계백화점",
+          "freq": 1
+        },
+        {
+          "name": "SKT",
+          "freq": 1
+        },
+        {
+          "name": "KT",
+          "freq": 1
+        },
+        {
+          "name": "Kakao",
+          "freq": 1
+        },
+        {
+          "name": "현대백화점",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "소상공인 지원",
+          "freq": 2
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "Healthcare",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
+          "freq": 2
+        },
+        {
+          "name": "문화/예술",
+          "freq": 2
+        },
+        {
+          "name": "부동산",
+          "freq": 2
+        },
+        {
+          "name": "유통",
+          "freq": 2
+        },
+        {
+          "name": "농업",
+          "freq": 1
+        },
+        {
+          "name": "수산",
+          "freq": 1
+        },
+        {
+          "name": "건설",
+          "freq": 1
+        },
+        {
+          "name": "게임",
+          "freq": 1
+        },
+        {
+          "name": "자율주행",
+          "freq": 1
+        },
+        {
+          "name": "인문학",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
