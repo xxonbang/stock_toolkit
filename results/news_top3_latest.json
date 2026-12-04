@@ -1,1231 +1,747 @@
 {
-  "generated_at": "2026-12-04 20:01 KST",
-  "phase": 1,
+  "generated_at": "2026-12-05 07:31 KST",
+  "phase": 2,
   "us": {
-    "news": [
+    "top3_sectors": [
       {
-        "batch": "us_news",
-        "idx": 1,
-        "title": "Italy construction PMI falls to 46.9 in November as activity drops",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/economic-indicators/italy-construction-pmi-falls-to-469-in-november-as-activity-drops-93CH-5066861",
-        "published_at": "2026-12-04 19:53:32 KST",
-        "title_ko": "이탈리아 건설 PMI, 11월 활동 감소로 46.9 하락"
-      },
-      {
-        "batch": "us_news",
-        "idx": 2,
-        "title": "Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
-        "published_at": "2026-12-04 19:52:53 KST",
-        "title_ko": "OpenAI 보고서 AI 수익에 대한 의구심 증폭, Nasdaq 선물 하락"
-      },
-      {
-        "batch": "us_news",
-        "idx": 3,
-        "title": "ULTA Beauty stock price target raised to $640 from $500 by B.Riley",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/analyst-ratings/ulta-beauty-stock-price-target-raised-to-640-from-500-by-briley-93CH-5066859",
-        "published_at": "2026-12-04 19:52:49 KST",
-        "title_ko": "ULTA Beauty 주가 목표 B.Riley가 $500에서 $640으로 상향"
-      },
-      {
-        "batch": "us_news",
-        "idx": 4,
-        "title": "Needham resumes REalloys stock coverage with Buy rating, $8 target",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/analyst-ratings/needham-resumes-realloys-stock-coverage-with-buy-rating-8-target-93CH-5066860",
-        "published_at": "2026-12-04 19:52:49 KST",
-        "title_ko": "Needham, REalloys 주식 커버리지 '매수' 등급, $8 목표로 재개"
-      },
-      {
-        "batch": "us_news",
-        "idx": 5,
-        "title": "Why is AST SpaceMobile stock sliding today?",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-sliding-today-93CH-5066858",
-        "published_at": "2026-12-04 19:49:55 KST",
-        "title_ko": "AST SpaceMobile 주가 오늘 왜 하락하나?"
-      },
-      {
-        "batch": "us_news",
-        "idx": 6,
-        "title": "OECD lifts global growth forecasts as economy weathers energy shock",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702",
-        "published_at": "2026-12-04 19:48:57 KST",
-        "title_ko": "OECD, 경제 에너지 충격 견뎌내며 세계 성장 전망 상향"
-      },
-      {
-        "batch": "us_news",
-        "idx": 7,
-        "title": "Take Five: A final rate reckoning",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/economy-news/take-five-a-final-rate-reckoning-5066855",
-        "published_at": "2026-12-04 19:48:40 KST",
-        "title_ko": "Take Five: 최종 금리 결정"
-      },
-      {
-        "batch": "us_news",
-        "idx": 8,
-        "title": "Analysis-Under fire in Washington, Nvidia’s Huang finds sympathy in China",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/economy-news/analysisunder-fire-in-washington-nvidias-huang-finds-sympathy-in-china-5066649",
-        "published_at": "2026-12-04 19:48:25 KST",
-        "title_ko": "분석-워싱턴의 비난 속 Nvidia의 Huang, 중국에서 동정 얻어"
-      },
-      {
-        "batch": "us_news",
-        "idx": 9,
-        "title": "Guidewire stock price target cut to $200 from $215 by Raymond James",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/analyst-ratings/guidewire-stock-price-target-cut-to-200-from-215-by-raymond-james-93CH-5066854",
-        "published_at": "2026-12-04 19:47:00 KST",
-        "title_ko": "Guidewire 주가 목표 Raymond James가 $215에서 $200으로 하향"
-      },
-      {
-        "batch": "us_news",
-        "idx": 10,
-        "title": "UiPath stock Buy rating reiterated by Needham on solid Q3 results",
-        "body": "(InvestingCom)",
-        "url": "https://www.investing.com/news/analyst-ratings/uipath-stock-buy-rating-reiterated-by-needham-on-solid-q3-results-93CH-5066853",
-        "published_at": "2026-12-04 19:46:59 KST",
-        "title_ko": "Needham, UiPath 주식 '매수' 등급 Q3 실적 호조로 재확인"
-      },
-      {
-        "batch": "us_news",
-        "idx": 11,
-        "title": "Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health",
-        "body": "These celebrities have spoken candidly about the health-related circumstances that inspired them to make a big move to a new home. (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 18:58:00 KST",
-        "title_ko": "곰팡이, 습기, 유독 금속 탈출: 유명인 6명 건강 위해 이사 이야기"
-      },
-      {
-        "batch": "us_news",
-        "idx": 12,
-        "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-        "body": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled. (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 17:11:00 KST",
-        "title_ko": "초기 AI 투자자, Nvidia 주식 '매력적', SK Hynix는 시장 예상 붕괴 없을 것"
-      },
-      {
-        "batch": "us_news",
-        "idx": 13,
-        "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-        "body": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors. (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 11:34:00 KST",
-        "title_ko": "Anthropic, 상장 불과 몇 주 만에 Nasdaq-100 편입 가속화"
-      },
-      {
-        "batch": "us_news",
-        "idx": 14,
-        "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-        "body": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC. (CNBC_TopNews)",
-        "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-        "published_at": "2026-12-04 11:13:48 KST",
-        "title_ko": "로봇 스타트업 Foundation CEO, $4.6M 대출 분쟁 후 공동 창업자 Mike LeBlanc 해고"
-      },
-      {
-        "batch": "us_news",
-        "idx": 15,
-        "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-        "body": "“The paucity of her personal details makes it impossible to stand in judgment.” (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 10:45:00 KST",
-        "title_ko": "‘충격적이다’: 500달러 가진 66세 간호사에게 왜 그리 심했나?"
-      },
-      {
-        "batch": "us_news",
-        "idx": 16,
-        "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-        "body": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance. (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 10:30:00 KST",
-        "title_ko": "워렌 버핏, 부를 키울 3가지 '마법의 씨앗' 발견. 나는 그것들을 귀하게 여긴다."
-      },
-      {
-        "batch": "us_news",
-        "idx": 17,
-        "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-        "body": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 09:17:00 KST",
-        "title_ko": "Nvidia의 Jensen Huang 비난받고 AI 변동성 증가. S&P 500은 얼마나 노출되었나."
-      },
-      {
-        "batch": "us_news",
-        "idx": 18,
-        "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-        "body": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects. (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 08:23:00 KST",
-        "title_ko": "Tesla 연례 회의, 투자자가 가장 중요하게 생각하는 것 빼고 모든 것 다뤄"
-      },
-      {
-        "batch": "us_news",
-        "idx": 19,
-        "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-        "body": "“She had unmonitored access to their entire estate but denied taking anything.” (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 08:15:00 KST",
-        "title_ko": "‘8년간의 고문이었다’: 여동생이 부모님 $1.8M 유산 다 써버렸다. 너무 쉽게 했다."
-      },
-      {
-        "batch": "us_news",
-        "idx": 20,
-        "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-        "body": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights. (CNBC_TopNews)",
-        "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-        "published_at": "2026-12-04 08:08:47 KST",
-        "title_ko": "YouTube, 다년 계약으로 오스카 중계권 $415M에 구매"
-      },
-      {
-        "batch": "us_news",
-        "idx": 21,
-        "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-        "body": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.” (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 08:00:00 KST",
-        "title_ko": "항공 마일리지로 나와 파트너 항공권 구매. 그는 공짜 돈이라 주장. 누가 맞나?"
-      },
-      {
-        "batch": "us_news",
-        "idx": 22,
-        "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
-        "body": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead. (MarketWatch)",
-        "url": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
-        "published_at": "2026-12-04 07:45:00 KST",
-        "title_ko": "GameStop, '역사상 가장 중요한 비디오 게임 컬렉션' 경매 — 비평가들 분노"
-      },
-      {
-        "batch": "us_news",
-        "idx": 23,
-        "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-        "body": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026. (CNBC_TopNews)",
-        "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
-        "published_at": "2026-12-04 02:12:30 KST",
-        "title_ko": "Toyota, 힘든 전환기 후 2027년 RAV4 미국 판매 기록 예상"
-      },
-      {
-        "batch": "us_news",
-        "idx": 24,
-        "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-        "body": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food. (CNBC_TopNews)",
-        "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-        "published_at": "2026-12-04 01:24:42 KST",
-        "title_ko": "트럼프 행정부, 초가공 식품 첫 정의 제안, 새로운 학교 점심 규정"
-      },
-      {
-        "batch": "us_news",
-        "idx": 25,
-        "title": "Victoria’s Secret to wind down operations of Adore Me brand",
-        "body": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands. (CNBC_TopNews)",
-        "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
-        "published_at": "2026-12-04 01:03:07 KST",
-        "title_ko": "Victoria’s Secret, Adore Me 브랜드 운영 중단 예정"
+        "name": "AI",
+        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 6건)",
+        "us_news_refs": [
+          8,
+          16,
+          19,
+          44,
+          92,
+          100
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "AI adoption could boost euro zone productivity sharply, ECB’s Vujcic says",
+            "title_ko": "ECB Vujcic, AI 도입 유로존 생산성 크게 높일 것",
+            "url": "https://www.investing.com/news/economy-news/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-5066437",
+            "published_at": "2026-12-05 07:12:41 KST"
+          },
+          {
+            "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+            "title_ko": "Nvidia, Oracle 등 AI 주식, OpenAI 재정 의문 제기 후 하락",
+            "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+            "published_at": "2026-12-05 06:30:00 KST"
+          },
+          {
+            "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+            "title_ko": "AI, 당신의 일자리를 빼앗는 것이 아니라 새 일자리를 창출한다",
+            "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+            "published_at": "2026-12-05 05:22:00 KST"
+          }
+        ]
       }
-    ]
+    ],
+    "top3_stocks": [
+      {
+        "name": "OpenAI",
+        "reason": "AI 기술 발전 및 관련 기업과의 협력 소식이 주목받음 (총 4건)",
+        "us_news_refs": [
+          16,
+          20,
+          44,
+          51
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+            "title_ko": "Nvidia, Oracle 등 AI 주식, OpenAI 재정 의문 제기 후 하락",
+            "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+            "published_at": "2026-12-05 06:30:00 KST"
+          },
+          {
+            "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+            "title_ko": "Oracle 주가, 부채 우려로 2001년 이후 최악 연간 실적 향해 하락",
+            "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+            "published_at": "2026-12-05 05:16:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세 및 기술 혁신이 주가에 긍정적인 영향을 미침 (총 2건)",
+        "us_news_refs": [
+          1,
+          11,
+          16,
+          77,
+          97
+        ],
+        "related_news": [
+          {
+            "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+            "title_ko": "Nvidia 주가, 프로토콜 '중대 취약점'으로 10-Q 제출 지연 후 추가 하락",
+            "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+            "published_at": "2026-12-05 07:28:00 KST"
+          },
+          {
+            "title": "Analysis-As Huang falters before lawmakers, Nvidia board confronts governance test",
+            "title_ko": "분석-황, 의원들 앞에서 주춤하자 Nvidia 이사회 거버넌스 시험대",
+            "url": "https://www.investing.com/news/stock-market-news/analysisas-huang-falters-before-lawmakers-nvidia-board-confronts-governance-test-5068067",
+            "published_at": "2026-12-05 07:06:20 KST"
+          },
+          {
+            "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+            "title_ko": "Nvidia, Oracle 등 AI 주식, OpenAI 재정 의문 제기 후 하락",
+            "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+            "published_at": "2026-12-05 06:30:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Oracle",
+        "reason": "AI 기술 발전 및 관련 기업과의 협력 소식이 주목받음 (총 2건)",
+        "us_news_refs": [
+          16,
+          20
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+            "title_ko": "Nvidia, Oracle 등 AI 주식, OpenAI 재정 의문 제기 후 하락",
+            "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+            "published_at": "2026-12-05 06:30:00 KST"
+          },
+          {
+            "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+            "title_ko": "Oracle 주가, 부채 우려로 2001년 이후 최악 연간 실적 향해 하락",
+            "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+            "published_at": "2026-12-05 05:16:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 26
+    }
   },
   "kr": {
-    "news": [
-      {
-        "batch": "kr_news",
-        "idx": 1,
-        "title": "‘스시자로’ 되팔았다간…징역 5년 또는 벌금 5천만 원 - KBS 뉴스",
-        "body": "‘스시자로’ 되팔았다간…징역 5년 또는 벌금 5천만 원 KBS 뉴스 \"한국보다 5배나 싸다고?\"…배 타고 일본 몰려가더니 결국 한국경제 [단독] 日 대마도 “한국 ‘스시자로 원정대’, 지역사회 안전 위협” 국민일보 '스시자로' 국내 재판매, 비만치료제 불법판매 게시물 92건 적발 MBC 뉴스 \"헬스장 안 가, 대신\" 반의반 값 '스시자로' 원정 구매...달라진 다이어트 머니투데이 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52WnhGNF9xaWV4TmhOOGNobjJfVDF2cU0yRjBfcTA1T2NmcGc5bUF5MHRYN2tkc0xOQnBPWWd1MVRhRjlvQ290NWxkcEk1bElhY2d1U1RDQjNTRVU3SDFJdjdxcTI4UQ?oc=5",
-        "published_at": "2026-12-04 19:25:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 2,
-        "title": "전국민 AI비서, 진짜 '모두의 AI' 됐다 - 머니투데이",
-        "body": "전국민 AI비서, 진짜 '모두의 AI' 됐다 머니투데이 ‘모두의 AI’ 12월 15일 출시…KTX 승차권 대화형 예매 추진 제민일보 [AIx소프트웨이브 2026] 하정우 부위원장 “국민·기업·정부 함께 '모두의 AI' 키워야” 전자신문 [김재섭의 뒤집어보기] 이재명 모두의 AI에 '데이터 배당' 제안, 김대중의 '초고속인터넷 월 3만 원' 발언 역할 할까 비즈니스포스트 정부, AI 에이전트 '피클 논란' 계기 AI 에이전트 실태 점검 뉴시스 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vcmNraWdxcktXa2F4NWlxVnBTWVZ4aUNqT0hkVllteWZvZzM2Zkw3MktJdmFTMTlIcnRhQWRQVnp5YkJORzdTNXNheVhuRGRJVmFQYUp0VXY2TmZ4b29BMmdYWHVqVTTSAWxBVV95cUxOeVpadnRHeXhoTWlEMExZZHg1TmdCc0xkNGRkTnlZemRSbElBN0hhQXNJWHQzcUVtcEdpblpfTG5XVzZ5N1NoWHZ1QzZ6ZXB2dWZ0YXRfNFVILUZ0NUdXeEp5S0ljZU4tcEhDUU0?oc=5",
-        "published_at": "2026-12-04 18:35:28 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 3,
-        "title": "영상 수출 1조 달러 달성 기념! 역대급 규모 드론쇼 (Feat. 뚝섬한강공원) - 대한민국 정책브리핑",
-        "body": "영상 수출 1조 달러 달성 기념! 역대급 규모 드론쇼 (Feat. 뚝섬한강공원) 대한민국 정책브리핑 [포토] 李대통령 무역의 날 기념식서 \"韓, 대체불가 무역강국으로 우뚝\" 매일경제 수출 1조달러 시대…삼성전자, 첫 ‘2000억불 수출의 탑’ 동아일보 李 \"불합리한 규제 때문에 기업이 투자 미루는일 없게 할것\" 조선일보 수출 1조달러 유공자에 628점 포상…삼전닉스 부사장 금탑훈장(종합) 연합뉴스 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVlI2dTNGOW9oWTMxaVJKLWFFMU9KQ284akhCVzRBci02c3VHNzExbEhNSEJ1VnVQWEpVTmJwaXBTWHlXcGNtX0hRZ2xobUpOX0ktSFVselpJdVZud2VaU2hoN1NPTURqc3NEeGtRN3hDWWdva1F4NzZfeVI1QVh4Um1feUR6YUg5SUE?oc=5",
-        "published_at": "2026-12-04 18:11:15 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 4,
-        "title": "K조선, 11월 수주 전년比 62% 감소…중국은 점유율 80% 돌파 - 한국무역협회-KITA.NET",
-        "body": "K조선, 11월 수주 전년比 62% 감소…중국은 점유율 80% 돌파 한국무역협회-KITA.NET 한국 조선업 11월 수주 점유율 14%로 1년 새 반토막…중국은 81% 연합뉴스 11월 선박 수주 주춤…韓 조선은 누계 수주 26% ↑ 마켓인 HD한국조선해양, 1조 규모 LNG선 3척 수주…\"연간 목표 99% 달성\" 뉴시스 HD현대, 한 달 새 가스운반선 2.2조원 수주 지디넷코리아 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQmg4NGRhTU04V1dKOGZVbHpwQlhzV3BDTTZQTlA2bllTTlI0bmZCdURld2lxbERlVU5ZVG50UjRUZjZHRGphZUh1b0trV2VBbF96ZWFIbGhjM3ZYTVVOLTRnS3FGc1FHbGpLVWJwLTR6QXVYLThoR19ZRFR0SE1xV1NtOXBEZzN5Y3JldkdwOHhHUWtkUklLd2kwWkxkQVJkMG5sSXBRcXg1ZFpLZlEwa3FUVnNPX2ZLeXBKQ1hkREFVZWluU2ZMU0JRTnZqQ2ItZU5OQXN3?oc=5",
-        "published_at": "2026-12-04 17:42:11 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 5,
-        "title": "관세청 '모두의 수출' 종합대책 추진…수출 유망기업 3000곳 발굴·지원 - 대한민국 정책브리핑",
-        "body": "관세청 '모두의 수출' 종합대책 추진…수출 유망기업 3000곳 발굴·지원 대한민국 정책브리핑 중진공 \"AI로 기업에 맞는 해외 바이어 찾는다\" 뉴시스 관세청, 내수기업·소상공인 해외진출 돕는「모두의 수출」 종합대책 추진 서울Pn 중진공, 수출지원사업 간담회 中企 1천곳 참여…\"해외진출 확대\" 연합뉴스 수출 유망기업 3000곳 발굴…관세청, 첫 수출부터 재도전까지 돕는다 브릿지경제 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM3IzWWQ4T2l1WFpXLTBkVW9odnJwRExna2JPZlF0eVEzbkk5Z1dLaWdqU01YSnl6TGxlTlBXWjBRaWhhTHlVN2ZBQkh2MUI0OUsySDQ2ZzI4V2RzLXRBTVBHMWZpczhwUTFfNmVDTmlkYkVWR0cwVzByNEFLTWljd0VlamJqcG9JV3c?oc=5",
-        "published_at": "2026-12-04 16:45:38 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 6,
-        "title": "CJ 인사 발표, 신임 경영리더 중 여성 11명…1980년대생이 54% - 한국경제",
-        "body": "CJ 인사 발표, 신임 경영리더 중 여성 11명…1980년대생이 54% 한국경제 담합·정보유출에도 안정 택한 CJ 이재현…주요 계열사 CEO 유임 IT조선 CJ그룹, 여성·젊은 리더 키운다…신임 임원 30% 여성 발탁 뉴시스 CJ, 수장 대신 부문장 교체…이재현의 '핀셋 인사' 연합인포맥스 CJ, 중앙일보 인수 후 첫 대표에 이석준 부회장 단장 선임 동아일보 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56emhodjV5RlVZQnRmZm9SVFl0MS1udHdGZGZ5ZmF5cVV3TkJIakFJY1RRNS1xeTdBNVYzTVcxdDdNcU5FbjhmdkNYRk5oVlVXZ1J5NUJFaHZyQQ?oc=5",
-        "published_at": "2026-12-04 16:35:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 7,
-        "title": "대웅제약 '나보타', 쿠웨이트 공식 출시 - MEDI:GATE NEWS",
-        "body": "대웅제약 '나보타', 쿠웨이트 공식 출시 MEDI:GATE NEWS 대웅제약, 보툴리눔 톡신 ‘나보타’ 쿠웨이트 출시… 중동 7개국 진출 동아일보 대웅제약 ‘나보타’, 중동 7번째 깃발 꽂았다… 고소득 요충지 쿠웨이트 공식 출격 팜이데일리 ’오일머니’ 겨냥한 대웅제약 나보타…쿠웨이트 공식 상륙 By EBN Investing.com 한국어 대웅제약 보툴리눔톡신 '나보타' 쿠웨이트 출시, 중동 진출국 7곳으로 확대 비즈니스포스트 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vemlBUEhTUUNuOFRmN2JCWEdEX19MRFlYbWMwbXJEaWludFJFbG90ZG81Q3UwQ1NXSVpVYnhlVUpVaTVTeTNiUS1UMlVJUUVIUEJOVklacw?oc=5",
-        "published_at": "2026-12-04 16:12:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 8,
-        "title": "키옥시아, 최대 2조2천억엔 규모 자사주 매입…발행주식의 25% - 연합인포맥스",
-        "body": "키옥시아, 최대 2조2천억엔 규모 자사주 매입…발행주식의 25% 연합인포맥스 日키옥시아 18조원대 자사주 매입…美증시 상장 서류 제출 연합뉴스 日 키옥시아 1만선 탈환…칩수출 규제 우려 中 증시는 하락[Asia오전] 머니투데이 키옥시아, 18조원 자사주 매입..발행주식 25% 사들인다 파이낸셜뉴스 [일본 특징주] 키옥시아 2조엔 배당금 향방은...자사주 매입 기대에 주가 반등 뉴스핌 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qRWZfamVfTXJXbHhtMkhLR1VVREZYMzJSclE3clp5N3duSTNheVZOMTRueXZ1cmFzalVtMnd4aklfTVdlRjhpeXBNRzllb1cwS1ZBVVI4R21LZ0k3d2hVWGpOSGlzNHFVWmtyYkZLZ0U?oc=5",
-        "published_at": "2026-12-04 16:05:19 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 9,
-        "title": "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조 - 머니투데이",
-        "body": "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조 머니투데이 양자컴도 못 여는 암호, AI가 뚫나…코인株 와르르 매일경제 [비트코인 폭락] \"비트코인 720만개, 양자컴 위협 노출\" IT조선 AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합) 연합뉴스 AI발 암호 위협에 긴장한 주요국…양자내성암호 전환 촉구 전자신문 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSb2h1eE9pMkNqUkxWZk43QVM4Vi00Y21rWlk0cEpsRVl1dUF5dkY5QkZ4bTg5ZVY3bE9tV2FyQXJ5SWExVmRrMU1YUWVGY1Z0VUNncXltVE5wc1loNGNBQjFwZ0JYZzdl0gFuQVVfeXFMTndGbmxmeDk2ek5MTHZodzJvNVZDY09qUTcyc0Z3X0FsRWFTektmY2pCZHRlc3hBS1lkTmJTd3B3b2tiblNQZVJjZTdJM29sSnZQakVSZGdJWDlKUUpvRHJSY3Y2dTZQbGxyT2dJaFE?oc=5",
-        "published_at": "2026-12-04 16:02:15 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 10,
-        "title": "한국은행, 극단적 폭염·탄소 규제 강화 겹치면 내년 GDP 2.1% 감소 - MBC 뉴스",
-        "body": "한국은행, 극단적 폭염·탄소 규제 강화 겹치면 내년 GDP 2.1% 감소 MBC 뉴스 “폭염·폭우+탄소가격 상승 땐 내년 GDP 2.1% 감소…물가상승률 확대” 경향신문 “기후변화로 2030년까지 금융권 62조원 손실 발생 가능” 동아일보 전국 40도 폭염에 극단 폭우 충격 시…\"손보사 건전성 급격히 악화\" 머니투데이 “기후재해 피해 기업에 대출 늘려야…은행 손실 막는 길” 마켓인 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aNlBuVXBSeW1CMWR1V1d1aFJ3NG9oSHd6VmFXaUFhVmFtQVVYS2ZJenNVaTZiZ21obkdhdkcwaHhrSVFsSElCT3A1RWxlUzdBZDE2TEI4cmxXSFVuN3ZlY2dRQzNQS0pCUWpoVW9oUjhLcm9J0gF0QVVfeXFMUFR1ekxGSHYxZUk1SUhNYjJDTFJDM216OW14UFhFVUhLRjlVLXdvYXk5VW9DWlZBRnJBUFBJcEVLb3dTMnJCY1RRWmFDeG9lYnZJcU9QcVhOSnVjd2wtM2pHZlk3aEdPTWRQVTY1ZURLY1pENHY?oc=5",
-        "published_at": "2026-12-04 15:54:07 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 11,
-        "title": "박윤영 KT, 경영 효율화·세대교체로 ‘확실한 성장’ 승부 - 지디넷코리아",
-        "body": "박윤영 KT, 경영 효율화·세대교체로 ‘확실한 성장’ 승부 지디넷코리아 [단독] KT SAT 이종식·KT클라우드 김용남···KT그룹사 대표 ‘물갈이’ 시사저널e KT, 임원·상무보 25% 감축... AX 조직 강화 조선일보 (단독)박윤영 KT 대표, AX 조직 인적쇄신 단행 뉴스토마토 박윤영 KT 대표, 임원 감축 승부수 … 상무보 폐지·임원 25% 감축 뉴데일리 경제 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wbDEwdXlBeTFXSEp1S1VHQkx2dGp4Z21yS2NUU3AyeGlRU3hkOTc5SVRyb2VITjRrbGgtZms1Q00tM1RLV1dHTlJGUkdXS0JCTTVuME5n?oc=5",
-        "published_at": "2026-12-04 15:41:51 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 12,
-        "title": "경찰, '심야소집 갑질 논란' DL그룹 회장 수사 착수‥고발인 조사 - MBC 뉴스",
-        "body": "경찰, '심야소집 갑질 논란' DL그룹 회장 수사 착수‥고발인 조사 MBC 뉴스 DL이앤씨 쇄신안에 노조 반발…\"이해욱 사과·퇴진\" By FinancialPost Investing.com 한국어 “강원도 별장 가서 개밥 주고 와라” “주말에 김장해라”…상상 초월하는 회장님들의 ‘갑질’ 문화일보 경찰, '이해욱 갑질' 고발인 조사...수사 본격 속도 YTN '이해욱 갑질' 강력팀에서 수사...오늘 고발인 조사 YTN (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IdWFyY2lqTlZPOWotR1VyNG1oejlQeEJDeG40Znd6bXMzeTNocWUtZjBLQWJQVGVmVHRydG1aWUpjVkxPZnBOUC1yMjhtQ0xOZDNJdlpPVnNIOVNXc0xJSUVSSWRxTjZSQnVvMlNvczRaa3lha2JR0gF3QVVfeXFMTTM2dmp4ZHdmTTI1MnVvYm9KQXI3WEdBeUZhbWFtVFIxTnViblJydEM5bjcyRjdocWFya0ZJUUVyS2luSTNqRDcyY2lsa3gxRWF5QVo0Zzc0S0RpRXVrdk5GYmstRG9PQnFxMGxzcDZLUEJQYVJuX2s?oc=5",
-        "published_at": "2026-12-04 15:34:56 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 13,
-        "title": "[바이오의 덫①]기업·환자 위협하는 코스닥의 역설…신약 56개, 한국이었다면 탄생했을까 - 약업신문",
-        "body": "[바이오의 덫①]기업·환자 위협하는 코스닥의 역설…신약 56개, 한국이었다면 탄생했을까 약업신문 \"신약개발 한계 더는 없다\" 일 내는 K-제약바이오 히트뉴스 K바이오 과제는…전문가 \"바이오 원부자재 국산화 추진해야\" 연합뉴스 '고속 성장'한 비만치료제, AI신약은 검증 단계…내년 K-바이오 전망 보니 뉴스1 美 바이오기업 코스닥에 있었다면…신약 내기도 전 상장폐지 위기 매일경제 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nQWpmU3dxWlM0MEVwOFVMdGs2Z3l3blh5dkNlbU04WWRZMm5VZXh1YTJTSVoyU0FkU2FLbFZNdmd2a3VNRGhIY2trMXBWd0JxTHRuaENxS3pNWFlzX1BiUU1adGpkM2VXUVhVdE56Z0RwRDJLQlhZZWx3?oc=5",
-        "published_at": "2026-12-04 15:32:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 14,
-        "title": "‘평양 무인기’ 윤석열·김용현 나란히 30년→23년…여인형·김용대도 감형 - JTBC",
-        "body": "‘평양 무인기’ 윤석열·김용현 나란히 30년→23년…여인형·김용대도 감형 JTBC 코스피 5,500선 돌파, FOMC 피벗 기대와 AI 보안 경보 네이버페이 머니스토리 코스피 6% 넘게 급등…증안펀드 규모 키운다 KBS 뉴스 반토막 났던 코스피의 대반전…외신 \"올해 세 번째 강세장 눈앞\" 뉴시스 코스피 5,500선 안착 기대감…삼성전자·SK하이닉스 프리마켓 거래서 급등 제민일보 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoVV8tSW9Xd2RyNTEtUmdSSmVDMWNBQ3o5MU94Y2NnT3V4MFlIZ214aElDRzdSOWFLbzhqYkRpUmw1QjBRcnQzQUJhZWRqSFVzSjhQRw?oc=5",
-        "published_at": "2026-12-04 15:22:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 15,
-        "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카 - 한겨레",
-        "body": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카 한겨레 6거래일간 17% 오른 코스피, 하루 만에 5%↓…증시 부진 이어질까 머니투데이 매일경제TV 뉴스M 주요뉴스 (12월 4일 금요일) 매일경제 마켓 코스피 장중 5% 가까이 하락‥코스닥과 동반 '매도 사이드카' MBC 뉴스 오픈AI 쇼크에 코스피 5%대 급락…삼전닉스도 6%대 떨어져 동아일보 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
-        "published_at": "2026-12-04 15:11:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 16,
-        "title": "WSJ \"오픈AI 매출 두 달째 제자리…4분기 내부 목표 20% 미달\" - 한국경제",
-        "body": "WSJ \"오픈AI 매출 두 달째 제자리…4분기 내부 목표 20% 미달\" 한국경제 오픈AI, 연환산 매출 목표치 20% 밑돌아…IPO 앞두고 '빨간불' 뉴시스 OpenAI 매출 내부 목표 미달 보도에 글로벌 AI 반도체주 하락 Investing.com 한국어 오픈AI, 매출 두 달째 제자리…또 암초 만난 ‘AI 투심’ 서울경제 앤트로픽 매출 170억 vs 오픈AI 100억 달러… 회계 차이 빼도 1.5배, 들고 있다면 제 판정 네이버 프리미엄콘텐츠 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43SndMZGtEb29sd241aFgtRUJpVkM0ZWg4QnR4ZnA5SFUtbDJWY2E5Zk1Ba2tfMkZDS2dNZ0JFUHc1bGt3M2VfSkloZUpHSmVuRGZxVmQ1SzRUdw?oc=5",
-        "published_at": "2026-12-04 14:55:09 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 17,
-        "title": "백악관 아니라는데…\"비트코인 다 털린다고?\" 가상자산주 '패닉셀' - 머니투데이",
-        "body": "백악관 아니라는데…\"비트코인 다 털린다고?\" 가상자산주 '패닉셀' 머니투데이 은행도 정부도 필요 없다더니…“재산 0원 될 수도” 비트코인 종말론 다시 고개 [이윤정 기자의 소소월드] 경향신문 블록체인 무용지물 공포에 …가상자산시장 ‘와르르’ 문화일보 타이거리서치 \"양자컴퓨터로 비트코인 암호 못 뚫어…투매 과도\" 연합뉴스 “AI에 암호 뚫릴수도”…비트코인 2년만에 5만달러 선까지 하락 동아일보 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVW9sM0VhRW1oRnRvZ1BlQlZpX3NiNjRfcVhUWlJBak01Y01uOEU5Q3NDWWlIc1liWGdGNjRQLTVhU05qaFNTSGxLSndFM1JUbUxqZXdCaE1CalBqMXMxMUFsYUhDTzRZ0gFuQVVfeXFMTm94OHduSHdzVUIzNk41T092YVNPUlpkQkJfRFVMVC1wQkxwZ21KOV9WS0Y1TEwxVXl3SVNSZEM3aWVBSXpzQ05mWjJaY1BvUG5iVklReHVzRUMtbUs0V1ZVX1RaQ3BMbW9DVEEtN0E?oc=5",
-        "published_at": "2026-12-04 14:52:26 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 18,
-        "title": "청문회 출석 젠슨 황, '사임 요구' 의원들 질타에도 \"후계자 지명 안 해\" - MBC 뉴스",
-        "body": "청문회 출석 젠슨 황, '사임 요구' 의원들 질타에도 \"후계자 지명 안 해\" MBC 뉴스 중국에 팔린 엔비디아 칩...이란의 미군 기지 공격에 사용? YTN 사이언스 ‘美 핵기밀 보안 인가’ 보유했던 젠슨 황, 최근 박탈당해 동아일보 中, 젠슨 황 '중국이 美안보 위협' 인정에 반발 뉴시스 젠슨 황 \"메가스피드, 제품상자 점검 막아 판매금지기업 등재\" 연합뉴스 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UNnFseFc5bWVVdEl2czAyeGxseEdaNm5WVVBGaTJxd0JCOElyTHF5YUlINVF3N0JUb05SOWo4RmlYRnZSc0JaWWE1bV9sbTF6UDBZX2hVMFhiMVZ0Q28tbmtscjdPdlQ2YnBVQmVITGVpRVZZ0gF0QVVfeXFMTXdYd2VBd3N4ODFyNFFnekNmNFFoakQ3QTBnY2tQYmNjQWtacE13WVh3MDZCckJiRGNsTko3Rl9mVEdZSzVsRExfY1VfT0pEdmltaDhRM1c3WmdkamtJQlk5RkQwN0ZwM0Ffai02QzhoY3J0UXA?oc=5",
-        "published_at": "2026-12-04 14:38:11 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 19,
-        "title": "현대차 모셔널, 美 라스베이거스서 ‘완전 무인 로보택시’ 상용화 - 조선일보",
-        "body": "현대차 모셔널, 美 라스베이거스서 ‘완전 무인 로보택시’ 상용화 조선일보 현대차 모셔널, 우버와 손잡고 '자율주행 택시 격전지' 라스베이거스에서 로보택시 운행 YTN 사이언스 무인 ‘K로보택시’ 미국서 상용 운행 경향신문 “테슬라가 아니네?”…미국서 자율택시 호출하니 등장한 ‘한국차’ 매일경제 정의선 콕 집은 현대차 모셔널, 美서 완전 무인 아이오닉 5 띄웠다 헤럴드경제 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWJKb2NxOGJhVkRCOWxSWmg2amRBNmNOMjdIVVBrT3RjQUNmTEQ0dFBVcTlzVi1ZSjVyU1ZNS0pOQS02c19tcUFwbTIxUmU2YWpnUzN5VkVzUG84S0JLN2tIMGpJblE5N0MtRnBCZzBGS3lkZVBic0JMMGt4NE1oMWNhSzBfd21uTjdxZlRqaw?oc=5",
-        "published_at": "2026-12-04 14:28:36 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 20,
-        "title": "\"그냥 마운자로 맞을래요\" 돌변하자…직격탄 맞은 업계 [이슈+] - 한국경제",
-        "body": "\"그냥 마운자로 맞을래요\" 돌변하자…직격탄 맞은 업계 [이슈+] 한국경제 \"20대 여성들 응급실 실려와\" 경고 수위 높아지는데…감량 효과에 가려진 위험[비만약 광풍의 그늘]② 아시아경제 日보다 5배 비싼데 … 마운자로, 9개월 새 1조2600억어치 팔렸다 뉴데일리 경제 GLP-1 비만치료제 사용 이후에도 중요한 체중관리…부작용 살피고 건강한 생활습관 이어가야 바이오타임즈 Scott Galloway: Cut GLP-1 Prices 50% and You “More Than Double the Sales.” Eli Lilly Is the Proof TIKR.com (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qYzgzMkJ6TjAxNTRCWWFwR290aUNoU3piQkY4cU9YREgySVdtM0JiWDdhZ2lyT3NXR1RieExaMnVEaHMyZ3YwcC1NanJzM1lXTWVNOFFSVmIwUQ?oc=5",
-        "published_at": "2026-12-04 14:16:55 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 21,
-        "title": "[네트] 서부발전, 국내 중소기업 오만 두큼 발전사업 진출 지원 - YTN",
-        "body": "[네트] 서부발전, 국내 중소기업 오만 두큼 발전사업 진출 지원 YTN 서부발전, 1조3천억 규모 오만 가스복합발전소 착공…2029년 가동 마켓인 서부발전, 오만 두큼 사업 연계해 中企 수출 지원 브릿지경제 서부발전, 오만 두큼 가스복합발전사업 착공 연합뉴스 서부발전, 오만 발전사업 발판 삼아 중기 수출길 넓힌다 뉴시스 (GoogleNews_BUSINESS_KR)",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GZ0R1cF81NUJmWFRVNmJZMTZPSXpRellqY3dxd3MtQ2FEN1BjWXZuSXZZWGVhc3k2OUhObWpKblo3VkU1M3JETWpoT3Jick9ObV9sMEo2MmpqWjR6ZjZhZGJuaVlBWTVfTlNrbURPbGhESlVlbVE?oc=5",
-        "published_at": "2026-12-04 14:16:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 22,
-        "title": "적자 지방의료원 응급실 유지만해도 '보상'",
-        "body": "내년부터 만성 적자에 시달리는 지방 의료원에 진료 건수가 아니라 '24시간 응급실·분만실 유지' 자체를 기준으로 보상하는 제도가 시범 도입된다. 또 군·보훈병원 같은 특수목적 공공.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/it/12226490",
-        "published_at": "2026-12-04 20:00:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 23,
-        "title": "어린이집 학예회 연습 뒤 머리 빠진 아들…40대 교사 학대 수사",
-        "body": "(양산=연합뉴스) 박영민 기자 = 경남 양산의 한 어린이집 교사가 4세 원아의 머리를 잡아끄는 등 학대했다는 신고가 접수돼 경찰이 수사에 착수했... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204170400052",
-        "published_at": "2026-12-04 19:51:50 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 24,
-        "title": "‘부산 토종 기업’ 라이브엑스, 중기부 장관상 수상…지역 창업 발전 기여",
-        "body": "부산에서 출발한 라이브엑스가 지역 창업 생태계 발전에 기여한 공로로 중소벤처기업부 장관상을 받았다. 4일 업계에 따르면 이날 부산 호텔 농심에서 열린 ‘2026년 부산 벤처창업 페.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/business/12226517",
-        "published_at": "2026-12-04 19:46:47 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 25,
-        "title": "AI가 떠받치는 세계 경제…OECD, 내년 성장률 3.3% 전망",
-        "body": "경제협력개발기구(OECD)가 내년 세계 경제성장률이 올해보다 0.1%포인트 높은 3.3%를 기록할 것으로 전망했다. 인공지능(AI) 관련 투자 확대와 생산·교역 증가가 중동 분쟁에.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/world/12226515",
-        "published_at": "2026-12-04 19:45:56 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 26,
-        "title": "韓 전력·반도체 對美 투자 시계 빨라지나…트럼프 BAAJA법 서명",
-        "body": "도널드 트럼프 미국 대통령이 인공지능(AI) 데이터센터 확장을 위한 발전소·송전망 등 핵심 인프라 인허가를 간소화하는 법에 서명한 가운데, 우리 전력·반도체 업계에 미칠 영향에 관.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/business/12226514",
-        "published_at": "2026-12-04 19:45:20 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 27,
-        "title": "\"호남 반도체 클러스터, 정부 선투자로 기반 다져야\"",
-        "body": "(전남광주=연합뉴스) 장아름 기자 = 호남권 반도체 클러스터의 성공을 위해 중앙정부의 선제적 법·예산·기반 시설(인프라) 투자를 통해 정권 변화... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204169400054",
-        "published_at": "2026-12-04 19:43:20 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 28,
-        "title": "법원장 46명까지 조희대 탄핵 반대…민주당은 폭주 멈춰야 [사설]",
-        "body": "전국 법원장들이 조희대 대법원장 탄핵 추진에 반대하는 입장을 밝혔다. 4일 법원장 46명 전원이 참석한 전국법원장회의에서 \"재판을 이유로 사법의 독립을 위협하는 행위는 헌법질서 아.. (Maeil_Enterprise)",
-        "url": "https://www.mk.co.kr/news/editorial/12226510",
-        "published_at": "2026-12-04 19:41:17 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 29,
-        "title": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
-        "body": "(서울=연합뉴스) 강수련 기자 = 생명보험사의 '즉시연금보험' 분쟁이 소비자에게 370억원을 자율적으로 돌려주고, 상생기금 300억원을 조성하는... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204169200002",
-        "published_at": "2026-12-04 19:41:03 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 30,
-        "title": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
-        "body": "(서울=연합뉴스) 이상서 기자 = 패션기업 F&amp;F[383220]는 글로벌 골프용품 브랜드 테일러메이드를 보유한 사모펀드 센트로이드인베스트... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204168700030",
-        "published_at": "2026-12-04 19:40:10 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 31,
-        "title": "쿠팡이츠, 한집배달비 할인 종료…지역별 890∼1천490원 적용",
-        "body": "(서울=연합뉴스) 김세린 기자 = 쿠팡이츠가 한집배달비 할인 프로모션을 종료하고 배달 환경에 따라 요금을 달리 책정하는 탄력형 배달비를 적용한다... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204165300030",
-        "published_at": "2026-12-04 19:39:36 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 32,
-        "title": "“AI 발전으로 매주 중대한 사이버 공격 있을 것”…빌 게이츠의 섬뜩한 경고",
-        "body": "빌 게이츠 마이크로소프트(MS) 창업자가 앞으로 매주 중대한 사이버 공격이 발생할 수 있다고 경고했다. 그 이유로 인공지능(AI)의 급격한 발전을 거론했다. 미 온라인매체 악시오스.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/society/12226505",
-        "published_at": "2026-12-04 19:37:27 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 33,
-        "title": "張 \"당게 셧다운, 韓대표측 지시 확인\" 韓 \"디도스 점검을 호도\"(종합)",
-        "body": "(서울=연합뉴스) 이정현 노선웅 기자 = 국민의힘 장동혁 대표는 4일 무소속 한동훈 의원의 제명 사유인 이른바 '당원 게시판 사태' 관련, 당시... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204154451001",
-        "published_at": "2026-12-04 19:31:33 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 34,
-        "title": "러, 출처불명 녹취록 내세워 유럽 종전협상 참여 사실상 거부",
-        "body": "(로마=연합뉴스) 민경락 특파원 = 러시아가 출처가 입증되지 않은 영국·프랑스 정상 간 녹취록을 내세우며 유럽의 종전협상 참여를 사실상 거부했다... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204166900109",
-        "published_at": "2026-12-04 19:26:41 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 35,
-        "title": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
-        "body": "재건축 최대어로 꼽히는 서울 서초구 '디에이치반포124'의 분양가가 3.3㎡당 9768만원으로 책정됐다. 당초 반포주공1단지(1·2·4주구) 재건축조합이 제시했던 3.3㎡당 1억원.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/realestate/12226499",
-        "published_at": "2026-12-04 19:22:11 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 36,
-        "title": "중국과 합의하고 칩도 밀수되고…젠슨 황, 美 의회서 코너 몰렸다",
-        "body": "이스라엘 기업 인수 과정서 美에 기술 이전 않기로 합의 첨단칩 中 밀반입도 첫 인정 “판매금지 후에도 불륜 지속 사랑하는 사이는 아니었다”중국 스파이로 의심되는 앨리스 황과의 불륜.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/world/12226498",
-        "published_at": "2026-12-04 19:20:30 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 37,
-        "title": "내란특수본 찾은 李대통령 “누구도 감히 내란 꿈꿀 수 없도록 수사”",
-        "body": "이재명 대통령은 4일 내란 특별수사본부(특수본)를 방문해 “누구도 감히 내란을 꿈꿀 수 없도록 수사해달라”고 당부했다. 김성완 청와대 대변인은 이날 서면 브리핑을 통해 이 대통령이.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/politics/12226496",
-        "published_at": "2026-12-04 19:18:54 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 38,
-        "title": "[인사] 메이크그룹",
-        "body": "■ 메이크그룹 ◆ 메이크커뮤니케이션 (임원승진) ◇ 부회장 양금란 (메이크그룹 부회장 겸) ◆ 한앤브라더스 (임원 선임) ◇ 대표이사 사장 김석주 (GCIC 겸) (임원이동) ◇ .. (Maeil_Enterprise)",
-        "url": "https://www.mk.co.kr/news/society/12226495",
-        "published_at": "2026-12-04 19:18:09 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 39,
-        "title": "또 또 ‘가짜 술’로 난리…인도서 최소 25명 사망·36명 입원",
-        "body": "당국, 7명 구금 조사 한 달 전에도 20명 숨져인도에서 가짜 술을 마시고 주민 수십명이 사망하는 사고가 또다시 발생했다. 4일(현지시간) 로이터 통신에 따르면 지난 2일 저녁 인.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/world/12226493",
-        "published_at": "2026-12-04 19:13:38 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 40,
-        "title": "[인사] KBC 광주방송",
-        "body": "◇ 사장 (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204166700054",
-        "published_at": "2026-12-04 19:10:48 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 41,
-        "title": "마크롱·버넘 비밀대화?…러 \"핵전쟁 계획\", 영프 \"가짜뉴스\"",
-        "body": "(런던=연합뉴스) 김지연 특파원 = 러시아 언론이 영국·프랑스 정상 간 통화 녹취라고 주장하는 내용을 보도한 이후 러시아가 양국을 맹비난하고 영... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204166200085",
-        "published_at": "2026-12-04 19:07:52 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 42,
-        "title": "영암군민속씨름단 송영천, 천하장사대회서 생애 2번째 한라장사",
-        "body": "(서울=연합뉴스) 설하은 기자 = 영암군민속씨름단 송영천이 천하장사대회에서 생애 두 번째로 한라급(105㎏ 이하)을 제패했다. (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204165700007",
-        "published_at": "2026-12-04 19:07:10 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 43,
-        "title": "SK온, 중국 창저우 법인 매각키로…생산거점 3곳서 1곳으로",
-        "body": "(서울=연합뉴스) 김민지 기자 = SK온이 13년 전 중국 베이징자동차그룹과 합작 설립한 베이징BESK테크놀로지(BESK) 지분 전량을 매각하기... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204162000003",
-        "published_at": "2026-12-04 19:07:09 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 44,
-        "title": "[속보] OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
-        "body": "경제협력개발기구(OECD)가 올해와 내년 한국 경제 성장률 전망치를 각각 3.8%와 3.1%로 상향 조정했다. 반도체 호황으로 수출과 투자가 늘어나는 가운데 소비 회복이 본격화하면.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/economy/12226491",
-        "published_at": "2026-12-04 19:05:08 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 45,
-        "title": "전국 법원장도 \"재판독립 침해하는 부당한 탄핵에 단호히 반대\"(종합)",
-        "body": "(서울=연합뉴스) 이영섭 김빛나 기자 = 전국 법원장들이 \"대한민국 헌법이 보장하는 재판 독립을 심대하게 침해하는 부당한 탄핵 등 정치적 시도에... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204164351004",
-        "published_at": "2026-12-04 19:04:02 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 46,
-        "title": "인도서 또 '가짜 술' 마시고 최소 25명 사망·36명 입원",
-        "body": "(하노이=연합뉴스) 박진형 특파원 = 인도에서 가짜 술로 추정되는 술을 마신 주민 최소 25명이 사망했다. (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204165600084",
-        "published_at": "2026-12-04 19:02:35 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 47,
-        "title": "OECD, 세계 경제성장률 올해 3.2％→내년 3.3％ 회복 전망",
-        "body": "(베를린=연합뉴스) 김계연 특파원 = 경제협력개발기구(OECD)는 인공지능(AI) 관련 투자와 생산·무역 호조로 내년 세계 경제성장률이 소폭 반... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204006200082",
-        "published_at": "2026-12-04 19:00:03 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 48,
-        "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
-        "body": "(세종=연합뉴스) 김수현 이대희 기자 = 경제협력개발기구(OECD)가 반도체 호황과 내수 회복에 힘입어 올해 한국 경제 성장률이 3.8%, 내년... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204130700002",
-        "published_at": "2026-12-04 19:00:01 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 49,
-        "title": "\"내년 韓 경제성장률 3.1%\"… OECD,전망치 0.5%P 상향",
-        "body": "경제협력개발기구(OECD)가 한국 경제가 올해에 이어 내년에도 3%대 성장할 것이라는 전망을 내놨다. 반도체 호황으로 올해 수출이 호조를 보인 데 이어 내년엔 소비 회복도 이뤄질 .. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/economy/12226479",
-        "published_at": "2026-12-04 19:00:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 50,
-        "title": "대사관 앞마당에 러시아 드론 떨어지자 ‘발끈’…독일, 우크라에 방공망 지원",
-        "body": "독일 정부가 러시아의 우크라이나 공습으로 자국 대사관이 피해를 입자 우크라이나에 방공 미사일을 추가 지원키로 했다. 4일 연합뉴스에 따르면 독일 국방부는 3일(현지시간) 연방군이 .. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/world/12226489",
-        "published_at": "2026-12-04 18:57:52 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 51,
-        "title": "유럽 13개국 \"AI기업이 창작자에 보상토록 EU 저작권법 손봐야\"",
-        "body": "(브뤼셀=연합뉴스) 현윤경 특파원 = 독일을 비롯한 13개 유럽 국가가 인공지능(AI) 기업들이 창작자들에게 의무적으로 대가를 지불하도록 하는 ... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204164700098",
-        "published_at": "2026-12-04 18:53:31 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 52,
-        "title": "‘탁구 스타’ 신유빈의 나눔, 세계로 향하는 꿈나무들",
-        "body": "탁구 꿈나무 12명 日 국제대회 출전 신, 후배들 경쟁력 강화에 힘 보태탁구 국가대표 에이스 신유빈(대한항공)의 후원이 한국 탁구 꿈나무들의 국제무대 도전으로 이어지고 있다. 신유.. (Maeil_Enterprise)",
-        "url": "https://www.mk.co.kr/news/sports/12226485",
-        "published_at": "2026-12-04 18:52:29 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 53,
-        "title": "강경화 대사 \"북미대화 가능성 여전…美, 안보라인 개편에 기대\"(종합)",
-        "body": "(서울=연합뉴스) 민선희 기자 = 강경화 주미대사는 4일 최근 북중 정상회담 등 한반도 정세 변화 속에서 북미대화 가능성이 여전히 있다고 평가했... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204157851504",
-        "published_at": "2026-12-04 18:52:11 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 54,
-        "title": "尹 '평양 무인기' 2심서 소수의견 눈길…\"일반이적은 이중기소\"",
-        "body": "(서울=연합뉴스) 이밝음 기자 = 4일 열린 윤석열 전 대통령의 일반이적 혐의 2심 재판에서는 해당 재판이 이중 기소에 해당해 공소 기각해야 한... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204163900004",
-        "published_at": "2026-12-04 18:50:31 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 55,
-        "title": "평당 1억원에서 딱 232만원 모자라…분상제 역대 최고가 찍은 반포 이 아파트",
-        "body": "17일 입주자모집공고 전용 84㎡ 33억원 안팎서울 서초구 반포주공1단지 1·2·4주구를 재건축하는 ‘디에이치 반포124’의 일반분양가가 3.3㎡당 9768만원으로 확정됐다. 이는.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/realestate/12226482",
-        "published_at": "2026-12-04 18:48:31 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 56,
-        "title": "[전문] 전국법원장회의 '대법원장 탄핵 반대' 공동 입장",
-        "body": "(서울=연합뉴스) 김빛나 기자 = 전국법원장회의는 4일 여권의 조희대 대법원장의 탄핵 추진에 대해 \"재판의 독립을 침해하는 부당한 탄핵 등 정치... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204164900004",
-        "published_at": "2026-12-04 18:46:41 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 57,
-        "title": "김규하 합참의장 후보자, 재산 9억3천만원 신고",
-        "body": "(서울=연합뉴스) 안정훈 기자 = 김규하 합동참모의장 후보자가 자신과 배우자 명의로 모두 9억3천여만원 상당의 재산을 신고한 것으로 4일 확인됐... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204162500001",
-        "published_at": "2026-12-04 18:46:15 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 58,
-        "title": "독일, 키이우 대사관 앞 드론 떨어지자 방공망 지원",
-        "body": "(베를린=연합뉴스) 김계연 특파원 = 독일 정부가 러시아의 우크라이나 공습으로 자국 대사관이 피해를 입자 우크라이나에 방공 미사일을 추가로 지원... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204163800082",
-        "published_at": "2026-12-04 18:42:22 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 59,
-        "title": "[2보] 전국 법원장 \"재판 독립 침해하는 부당한 탄핵 반대\" 공동입장",
-        "body": "(서울=연합뉴스) 이영섭 김빛나 기자 = 전국 법원장들이 \"대한민국 헌법이 보장하는 재판 독립을 심대하게 침해하는 부당한 탄핵 등 정치적 시도에... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204164300004",
-        "published_at": "2026-12-04 18:41:32 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 60,
-        "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
-        "body": "(서울=연합뉴스) 박원희 기자 = 어벤져스 일원들과 함께 악당 타노스로부터 우주를 구해낸 스티브 로저스(크리스 에번스 분)는 연인 페기 카터(헤... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204162700005",
-        "published_at": "2026-12-04 18:40:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 61,
-        "title": "李대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
-        "body": "(서울=연합뉴스) 고동욱 기자 = 이재명 대통령은 4일 서울 소공동에 문을 연 '내란 등 종합특검 인계사건 중대범죄수사청·경찰청 합동 특별수사본... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204163100001",
-        "published_at": "2026-12-04 18:38:52 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 62,
-        "title": "이란 혁명수비대 \"호르무즈서 가스운반선 3척 기뢰 충돌후 폭발\"",
-        "body": "(카이로=연합뉴스) 김상훈 특파원 = 이란 이슬람혁명수비대(IRGC)는 4일(현지시간) 호르무즈 해협 해역에서 유조선 3척이 기뢰와 충돌해 화재... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204163600079",
-        "published_at": "2026-12-04 18:36:53 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 63,
-        "title": "“외부 접근 원천차단”…러시아 핵연구도시서 화재, 5명 사망",
-        "body": "러시아 핵무기 연구·개발의 핵심 거점인 사로프의 핵연구센터에서 화재가 발생해 5명이 숨졌다. 4일(현지시간) 러시아 관영 타스통신에 따르면 러시아 연방 핵센터 산하 전(全)러시아 .. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/world/12226473",
-        "published_at": "2026-12-04 18:34:58 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 64,
-        "title": "[속보] 세종시 중학교 흉기 살인 피의자는 35세 김건학",
-        "body": "세종시 한 중학교에 침입해 교직원 1명을 살해하고 다른 1명에게 중상을 입힌 혐의를 받는 전직 세종시교육청 공무원 김건학(35)의 신상정보가 공개됐다. 세종경찰청은 4일 오후 신상.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/society/12226472",
-        "published_at": "2026-12-04 18:34:42 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 65,
-        "title": "공소청, '제자 성폭행' 남경주 1심 징역 1년 6개월에 항소",
-        "body": "(서울=연합뉴스) 김빛나 기자 = 공소청이 제자 성폭행 혐의로 기소된 뮤지컬배우 남경주씨의 1심 징역 1년 6개월 판결에 불복해 항소했다. (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204163300004",
-        "published_at": "2026-12-04 18:34:36 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 66,
-        "title": "세종경찰청, 중학교 흉기피습 피의자 35세 김선학 신상 공개",
-        "body": "세종의 한 중학교에서 흉기를 휘둘러 교직원 1명을 숨지게 하고 1명에게 중상을 입힌 전직 세종시교육청 직원 김건학(35)의 신상정보가 공개됐다. 세종경찰청은 4일 ‘신상정보공개 심.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/society/12226471",
-        "published_at": "2026-12-04 18:34:27 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 67,
-        "title": "조용식 울산교육감 “지방교육재정교부금 개정안 가결 유감”",
-        "body": "교육 현장 의견 반영 안 돼 “기본교육 만큼은 지킬 것”조용식 울산교육감이 지방교육재정교부금 개정안 가결 관련 가정통신문을 통해 유감을 표명했다. 울산시교육청은 조 교육감이 지방교.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/society/12226470",
-        "published_at": "2026-12-04 18:33:50 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 68,
-        "title": "[속보] 법원장들 \"외부 압력에서 자유로운 재판 받게 책무 다할 것\"",
-        "body": "( (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204163500004",
-        "published_at": "2026-12-04 18:33:35 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 69,
-        "title": "“선원 있을 공간 거의 없어”…태안 해광호 수중수색 종료",
-        "body": "조타실·기관실 상당 부분 유실 해상수색 지속…화재·침몰 인과관계 조사충남 태안 격렬비열도 인근 해상에서 침몰해 선원 7명이 실종된 7.93t급 어선 해광호에 대한 수중수색이 종료된.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/society/12226469",
-        "published_at": "2026-12-04 18:33:34 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 70,
-        "title": "[속보] 법원장들 \"어떤 상황에서도 흔들림 없이 사법 독립 수호\"",
-        "body": "( (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204163400004",
-        "published_at": "2026-12-04 18:33:17 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 71,
-        "title": "코카콜라음료, 3년 연속 희망퇴직 실시…전 직군 대상",
-        "body": "(서울=연합뉴스) 한주홍 기자 = 코카콜라음료가 3년 연속 희망퇴직을 실시한다. (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204159800030",
-        "published_at": "2026-12-04 18:32:48 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 72,
-        "title": "[속보] 전국 법원장들 “재판 독립 침해하는 탄핵에 단호히 반대”",
-        "body": "전국 법원장들이 여권의 조희대 대법원장 탄핵 추진과 관련해 “대한민국 헌법이 보장하는 재판 독립을 심대하게 침해하는 부당한 탄핵 등 정치적 시도에 단호히 반대한다”고 밝혔다. 전국.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/society/12226468",
-        "published_at": "2026-12-04 18:32:28 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 73,
-        "title": "[북한단신] '국제 장애자의 날' 기념모임 열려",
-        "body": "(서울=연합뉴스) ▲ '국제 장애자(장애인)의 날' 기념 모임이 3일 철도성문화회관에서 진행됐다고 조선중앙통신이 4일 보도했다. 전승국 내각부총... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204161500504",
-        "published_at": "2026-12-04 18:31:23 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 74,
-        "title": "[속보] 법원장들 \"재판 이유로 사법 독립 위협, 결코 용인 안 돼\"",
-        "body": "( (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204162800004",
-        "published_at": "2026-12-04 18:31:16 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 75,
-        "title": "[1보] 전국 법원장들 \"재판 독립 침해하는 탄핵에 단호히 반대\"",
-        "body": "( (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204162600004",
-        "published_at": "2026-12-04 18:30:12 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 76,
-        "title": "[속보] 법원장 회의 4시간 24분만에 종료…곧 공동입장 낼 듯",
-        "body": "(Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/society/12226465",
-        "published_at": "2026-12-04 18:29:52 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 77,
-        "title": "한준호 학력·이력논란 청문 쟁점화…\"여의도 전청조\" vs \"착오\"(종합2보)",
-        "body": "(서울=연합뉴스) 이정현 박수윤 차민지 노선웅 기자 = 11·23 개각에 따른 국회 인사청문회 위크를 앞두고 더불어민주당 소속 재선 의원인 한준... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204063452001",
-        "published_at": "2026-12-04 18:29:17 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 78,
-        "title": "시진핑과 친밀대화·특급의전…北, 김정은 방중 다큐 바로 틀었다",
-        "body": "(서울=연합뉴스) 윤보람 기자 = 북한 관영 조선중앙TV가 김정은 국무위원장이 중국 국빈방문을 마치고 귀환한 당일인 4일 기록영화(다큐멘터리)를... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204159400504",
-        "published_at": "2026-12-04 18:27:52 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 79,
-        "title": "에릭 오, 서울시무용단과 협업…\"애니메이션·무용은 같은 언어\"",
-        "body": "(서울=연합뉴스) 권지현 기자 = \"애니메이션과 무용은 근본적으로 닮았어요. 그 출발점 또한 같죠.\" (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204159200005",
-        "published_at": "2026-12-04 18:27:24 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 80,
-        "title": "[속보] 법원장 회의 4시간 24분만에 종료…곧 공동입장 낼 듯",
-        "body": "( (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204162400004",
-        "published_at": "2026-12-04 18:25:35 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 81,
-        "title": "이스라엘 연정 구성 시한 코앞…아이젠코트, 막판 협상 속도",
-        "body": "(카이로=연합뉴스) 김상훈 특파원 = 이스라엘 차기 연립정부 구성 시한(6일)이 임박한 가운데 가디 아이젠코트 야샤르당 대표가 이끄는 이른바 '... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204124700079",
-        "published_at": "2026-12-04 18:20:27 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 82,
-        "title": "서울전자통신, 151억원 제3자 배정 유상증자",
-        "body": "(서울=연합뉴스) 코스닥 상장사 서울전자통신[027040]은 운영자금 등 약 151억원을 조달하고자 제3자배정 유상증자를 결정했다고 4일 공시했... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204161200008",
-        "published_at": "2026-12-04 18:19:10 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 83,
-        "title": "[표] 주간 코스닥 외국인 순매수도 상위종목",
-        "body": "(2026-11-30~2026-12-04)(단위:만원, 주) (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204159900008",
-        "published_at": "2026-12-04 18:11:40 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 84,
-        "title": "[표] 주간 코스닥 기관 순매수도 상위종목",
-        "body": "(2026-11-30~2026-12-04)(단위:만원, 주) (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204160000008",
-        "published_at": "2026-12-04 18:11:30 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 85,
-        "title": "[표] 주간 거래소 외국인 순매수도 상위종목",
-        "body": "(2026-11-30~2026-12-04)(단위:억원, 만주) (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204160100008",
-        "published_at": "2026-12-04 18:11:19 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 86,
-        "title": "[표] 주간 거래소 기관 순매수도 상위종목",
-        "body": "(2026-11-30~2026-12-04)(단위:억원, 만주) (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204160200008",
-        "published_at": "2026-12-04 18:11:06 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 87,
-        "title": "러 핵무기 개발 연구소 사고로 5명 사망…\"핵시설은 위험 없어\"",
-        "body": "(로마=연합뉴스) 민경락 특파원 = 러시아 핵무기 연구·개발의 핵심 거점인 사로프에서 \"중대 사고\"가 발생했다고 러시아 관영 타스 통신이 4일(... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204158100109",
-        "published_at": "2026-12-04 18:10:40 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 88,
-        "title": "부산시 체육회장에 장인화·김영철 2파전…16일 선거",
-        "body": "(부산=연합뉴스) 박성제 기자 = 부산시 체육회장을 뽑는 선거가 2파전으로 치러진다. (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204159600051",
-        "published_at": "2026-12-04 18:10:19 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 89,
-        "title": "민간병원도 공공의료 맡는다…'공익의료법인' 도입 추진",
-        "body": "(서울=연합뉴스) 김잔디 기자 = 정부가 필수·공공의료 서비스를 제공하는 민간병원에 공공병원에 준하는 지원을 하는 '공익의료법인' 제도 도입을 ... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204072100530",
-        "published_at": "2026-12-04 18:06:09 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 90,
-        "title": "세종시 중학교 흉기살인 피의자는 35세 김건학…경찰, 신상공개",
-        "body": "(세종=연합뉴스) 이주형 기자 = 경찰이 스토킹 피해자가 근무하는 세종시 한 중학교에 무단 침입해 흉기를 휘둘러 교직원 1명을 숨지게 하고 1명... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204158700063",
-        "published_at": "2026-12-04 18:05:33 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 91,
-        "title": "'분당의 초교 태양절 학습지' 논란에 경기교육청 반박",
-        "body": "(수원=연합뉴스) 이영주 기자 = 경기도교육청은 최근 경기 성남시 분당구의 한 초등학교 수업에서 북한 김일성 주석의 생일인 태양절 날짜를 적게 ... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204158300061",
-        "published_at": "2026-12-04 18:02:11 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 92,
-        "title": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합)",
-        "body": "(서울=연합뉴스) 조승한 오지은 박건희 김미정 기자 = 미국 정부는 물론 주요 빅테크 기업들까지 인공지능(AI) 위협으로 기존 암호화 기술이 더... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204120551017",
-        "published_at": "2026-12-04 18:02:02 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 93,
-        "title": "'유명 성착취물 유포 사이트' 모방 운영한 30대 구속 송치",
-        "body": "(서울=연합뉴스) 이민영 기자 = 국내 최대 규모의 성착취물 유포 사이트 2개가 폐쇄된 뒤 이름이 동일한 모방 사이트를 개설해 운영한 30대 남... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204158600004",
-        "published_at": "2026-12-04 18:01:26 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 94,
-        "title": "\"韓日정상 1월 후쿠이현서 회담\" … 23년만에 온천 외교 성사되나",
-        "body": "이재명 대통령과 다카이치 사나에 일본 총리가 내년 1월 초 일본 후쿠이현에서 정상회담을 할 것으로 보인다. 지난 3일 일본 교도통신은 복수의 한일 외교 소식통을 인용해 양국 정부가.. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/politics/12226423",
-        "published_at": "2026-12-04 18:01:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 95,
-        "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-        "body": "■ '평양 무인기' 尹 2심서 징역 23년…\"계엄 위해 北도발 유도\" (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204147300011",
-        "published_at": "2026-12-04 18:00:01 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 96,
-        "title": "[속보] 세종시 중학교 흉기 살인 피의자는 35세 김건학",
-        "body": "coolee@yna.co.kr\n(끝) (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204157300063",
-        "published_at": "2026-12-04 18:00:00 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 97,
-        "title": "폴란드 총리 내주 방중…미중러 회담·우크라전 등 논의 전망",
-        "body": "(베이징=연합뉴스) 정성조 특파원 = 러시아-우크라이나 전쟁에서 우크라이나의 주요 지원국 중 하나인 폴란드의 도날트 투스크 총리가 중국을 방문한... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204157200083",
-        "published_at": "2026-12-04 17:58:01 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 98,
-        "title": "강경화 주미대사 \"북미대화 가능성 여전히 있어…美와 긴밀공조\"",
-        "body": "(서울=연합뉴스) 민선희 기자 = 강경화 주미국대사는 4일 최근 북중 정상회담 등 한반도 정세 변화 속에서 북미대화 가능성이 여전히 있다고 평가... (Yonhap_TopNews)",
-        "url": "https://www.yna.co.kr/view/AKR20261204157800504",
-        "published_at": "2026-12-04 17:54:54 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 99,
-        "title": "“몸 안에 안좋은 뭔가 있어”…‘퇴마’ 빌미로 여제자 수차례 성폭행한 70대 승려",
-        "body": "퇴마 의식을 빌미로 30대 여제자를 여러 차례 성폭행한 70대 승려가 2심에서도 실형을 선고받았다. 4일 법조계에 따르면 부산고법 형사2부(부장 박운삼)는 최근 강간, 유사강간, .. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/society/12226457",
-        "published_at": "2026-12-04 17:54:28 KST",
-        "title_ko": ""
-      },
-      {
-        "batch": "kr_news",
-        "idx": 100,
-        "title": "요즘 명품 살 돈 없다는 2030세대…‘oooo맛 패딩’에 꽂혔다는데",
-        "body": "브랜드 로고보다 디자인으로 얇아진 주머니에 트렌드 변화“별 기대없이 입어 봤는데, 네 벌 다 사고 싶더라니깐요.” “완전 ‘갓성비템’이죠.” 최근 명품 패딩의 디자인과 유사하지만 .. (Maeil_Economy)",
-        "url": "https://www.mk.co.kr/news/business/12226456",
-        "published_at": "2026-12-04 17:54:12 KST",
-        "title_ko": ""
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전 및 관련 기업들의 움직임이 주목받음 (총 7건)",
+        "kr_news_refs": [
+          1,
+          2,
+          4,
+          10,
+          35,
+          36,
+          44
+        ],
+        "related_news": [
+          {
+            "title": "“중국 연계 해커들, AI 활용해 미국 CIA·FBI 등 잇따라 해킹” - KBS 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91aTRQUW1oWjRwV0R6dWprQnpnRll6b19seE15aEhMc0N1Wnk3aHpYQlp3Z0FyN1VzZkFYLU1VOHp0Wk9kTGJONWotR3YyOVpaTUluUTYzVU1TbEE?oc=5",
+            "published_at": "2026-12-05 06:52:00 KST"
+          },
+          {
+            "title": "AI 암호위협에 비트코인 5만 달러 깨져‥2년 4개월 만에 처음 - MBC 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GVlUwRGZVNkg5OHNydVVYYlJvcmJwbktXVGR0M0FKSklkV0t4TW1xT29MTlZSWGJVTlZoSG5kRmNiSDJBRklnYlhGbTJydWFteW1VR19hVGpWZXRNZktfWVlQdW9JZl9ncjM5amx6NTI5cE5W0gF0QVVfeXFMTVpabjMzVmZTRnJXVG82UE5uZjhEMVpfakUwMmM2clJkTGhHNHlUY1ZabHBNRlRCTFNmUmlSYkVJNHJwUFRkbURLYUlWVzQteWc0ZEVGSXUyWGZLUExaRG9Vc0Y0dWV4anJfWE9LTWQzWlBUZkE?oc=5",
+            "published_at": "2026-12-05 06:33:32 KST"
+          },
+          {
+            "title": "짝퉁 가방에 열 가하면 ‘숨은 지문’이 쏙~…AI 복제도 ‘차단’ - KBS 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UcGVFYzlLRnNZZHJkdE1RTzYxaFFGVEM0ZzhMV0REN2c3enlBM1VjOWM1Nk1UdUpET3k0NTVMYkJSM2RtQUdDcHpYOGZfb2VHSkJ0WnpfUlFGYlc3UTFFN1VXMENCUQ?oc=5",
+            "published_at": "2026-12-05 03:16:57 KST"
+          },
+          {
+            "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205008951072",
+            "published_at": "2026-12-05 07:25:27 KST"
+          },
+          {
+            "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 5일)",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/society/12226386",
+            "published_at": "2026-12-05 07:00:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "가상화폐",
+        "reason": "비트코인 등 가상자산 시장의 변동성과 투자 동향이 보도됨 (총 3건)",
+        "kr_news_refs": [
+          2,
+          72,
+          80
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "AI 암호위협에 비트코인 5만 달러 깨져‥2년 4개월 만에 처음 - MBC 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GVlUwRGZVNkg5OHNydVVYYlJvcmJwbktXVGR0M0FKSklkV0t4TW1xT29MTlZSWGJVTlZoSG5kRmNiSDJBRklnYlhGbTJydWFteW1VR19hVGpWZXRNZktfWVlQdW9JZl9ncjM5amx6NTI5cE5W0gF0QVVfeXFMTVpabjMzVmZTRnJXVG82UE5uZjhEMVpfakUwMmM2clJkTGhHNHlUY1ZabHBNRlRCTFNmUmlSYkVJNHJwUFRkbURLYUlWVzQteWc0ZEVGSXUyWGZLUExaRG9Vc0Y0dWV4anJfWE9LTWQzWlBUZkE?oc=5",
+            "published_at": "2026-12-05 06:33:32 KST"
+          },
+          {
+            "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205006700075",
+            "published_at": "2026-12-05 05:43:26 KST"
+          },
+          {
+            "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12226212",
+            "published_at": "2026-12-05 05:00:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "영화",
+        "reason": "영화 산업의 흥행 및 관련 기업들의 실적이 주목받음 (총 3건)",
+        "kr_news_refs": [
+          42,
+          84,
+          89
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "이창동·전도연 일냈다…‘가능한 사랑’ 크리틱스 초이스 3개 부문 후보",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/culture/12226747",
+            "published_at": "2026-12-05 06:50:20 KST"
+          },
+          {
+            "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205003551075",
+            "published_at": "2026-12-05 04:26:17 KST"
+          },
+          {
+            "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205003500075",
+            "published_at": "2026-12-05 02:44:22 KST"
+          }
+        ]
       }
-    ]
+    ],
+    "top3_stocks": [
+      {
+        "name": "오픈AI",
+        "reason": "AI 기술 발전 및 관련 기업과의 협력 소식이 주목받음 (총 3건)",
+        "kr_news_refs": [
+          1,
+          10,
+          35
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "“중국 연계 해커들, AI 활용해 미국 CIA·FBI 등 잇따라 해킹” - KBS 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91aTRQUW1oWjRwV0R6dWprQnpnRll6b19seE15aEhMc0N1Wnk3aHpYQlp3Z0FyN1VzZkFYLU1VOHp0Wk9kTGJONWotR3YyOVpaTUluUTYzVU1TbEE?oc=5",
+            "published_at": "2026-12-05 06:52:00 KST"
+          },
+          {
+            "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205008951072",
+            "published_at": "2026-12-05 07:25:27 KST"
+          },
+          {
+            "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 5일)",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/society/12226386",
+            "published_at": "2026-12-05 07:00:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "비트코인",
+        "reason": "가상자산 시장의 변동성과 투자 동향이 주목받음 (총 3건)",
+        "kr_news_refs": [
+          2,
+          72,
+          80
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "AI 암호위협에 비트코인 5만 달러 깨져‥2년 4개월 만에 처음 - MBC 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GVlUwRGZVNkg5OHNydVVYYlJvcmJwbktXVGR0M0FKSklkV0t4TW1xT29MTlZSWGJVTlZoSG5kRmNiSDJBRklnYlhGbTJydWFteW1VR19hVGpWZXRNZktfWVlQdW9JZl9ncjM5amx6NTI5cE5W0gF0QVVfeXFMTVpabjMzVmZTRnJXVG82UE5uZjhEMVpfakUwMmM2clJkTGhHNHlUY1ZabHBNRlRCTFNmUmlSYkVJNHJwUFRkbURLYUlWVzQteWc0ZEVGSXUyWGZLUExaRG9Vc0Y0dWV4anJfWE9LTWQzWlBUZkE?oc=5",
+            "published_at": "2026-12-05 06:33:32 KST"
+          },
+          {
+            "title": "AI 암호위협에 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205006700075",
+            "published_at": "2026-12-05 05:43:26 KST"
+          },
+          {
+            "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12226212",
+            "published_at": "2026-12-05 05:00:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세 및 기술 혁신이 주가에 긍정적인 영향을 미침 (총 2건)",
+        "kr_news_refs": [
+          3,
+          10,
+          46,
+          85
+        ],
+        "related_news": [
+          {
+            "title": "젠슨 황, 미국 핵기밀 접근 최고수준 인가 수년간 유지…최근 박탈 - KBS 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZcFcwVll6WlJWZFNuamlMblI4S1gtbHYtekxGeDNqY19BSVY4cnBvYjkzNkFOd0dITUFnMVZoWWxhZS0wZHdubG1qMWF5UG5jWS1DaXVvblFtLWM?oc=5",
+            "published_at": "2026-12-05 04:38:00 KST"
+          },
+          {
+            "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205008951072",
+            "published_at": "2026-12-05 07:25:27 KST"
+          },
+          {
+            "title": "젠슨 황, 불륜 중에도 美 핵 ‘극비’ 접근 권한…최근 박탈",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/world/12226739",
+            "published_at": "2026-12-05 06:36:05 KST"
+          },
+          {
+            "title": "젠슨황, 美핵기밀 취급 최고수준 인가 수년간 유지…최근 박탈",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205004300091",
+            "published_at": "2026-12-05 03:47:36 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
   },
   "youtube": {
-    "videos": [
+    "top3_sectors": [
       {
-        "video_id": "oRLWC8V1SiE",
-        "title": "반등 막히는 구간 보인다. 넘는 순간, 희망찬 시기 온다 (박세익, 백찬규 | 주식프리미어리그)",
-        "description": "차가운 겨울 같은 시장 분위기, 지금은 바닥을 지났을까요? \"증안펀드 100조\" 발언의 주인공, 체슬리투자자문 박세익 대표와 글로벌 ...",
-        "channel_name": "김작가 TV",
-        "published_at": "2026-12-04 20:00:01 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=oRLWC8V1SiE"
+        "name": "반도체",
+        "freq": 4,
+        "summary": "HBM 구매 구조 변화 조짐과 2028년 이후 업황 전망에 대한 논의가 있었습니다. 고배당 반도체 투자법에 대한 내용도 언급되었습니다. 특정 종목의 고가 매수 후 대응 전략도 제시되었습니다.",
+        "refs": [
+          1,
+          5,
+          8
+        ],
+        "reason": "HBM 구매 구조 변화 조짐과 2028년 이후 업황 전망에 대한 논의가 있었습니다. 고배당 반도체 투자법에 대한 내용도 언급되었습니다. 특정 종목의 고가 매수 후 대응 전략도 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "HBM 구매 구조에 변화 조짐…삼전닉스 2028년 이후 업황을 다시 봐야 하는 이유ㅣ명민준, 박가영, 김장열 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=p8uFdzfyflc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-04 21:00:29 KST"
+          },
+          {
+            "title": "삼성전자 30만대, SK하이닉스 200만원대 물렸으면 꼭 '이렇게' 하세요 (백만개미 한세구)",
+            "url": "https://www.youtube.com/watch?v=9sFxuy97rco",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-04 19:15:27 KST"
+          },
+          {
+            "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
+            "url": "https://www.youtube.com/watch?v=QT9ED8rawtQ",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-04 17:31:50 KST"
+          }
+        ]
       },
       {
-        "video_id": "9sFxuy97rco",
-        "title": "삼성전자 30만대, SK하이닉스 200만원대 물렸으면 꼭 '이렇게' 하세요 (백만개미 한세구)",
-        "description": "삼성전자 30만대, SK하이닉스 200만원대 물렸으면, 꼭 '이렇게' 하세요 (백만개미 한세구 2부) - 촬영일시: 12월 3일 김작가 신간 ...",
-        "channel_name": "김작가 TV",
-        "published_at": "2026-12-04 19:15:27 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=9sFxuy97rco"
+        "name": "증시",
+        "freq": 4,
+        "summary": "최근 증시의 급락 및 반등 상황에 대한 분석과 함께 추가 하락 가능성 및 12월 투자 전략에 대한 논의가 있었습니다. 코스피의 급반등 이후 위험 신호에 대한 경고도 있었습니다.",
+        "refs": [
+          3,
+          4,
+          6,
+          7
+        ],
+        "reason": "최근 증시의 급락 및 반등 상황에 대한 분석과 함께 추가 하락 가능성 및 12월 투자 전략에 대한 논의가 있었습니다. 코스피의 급반등 이후 위험 신호에 대한 경고도 있었습니다.",
+        "related_videos": [
+          {
+            "title": "엿새간의 반등 뒤 다시 급락한 증시…추가 하락 가능성과 손실을 만회하기 위한 12월 투자 전략ㅣ명민준, 박가영, 차영주 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=0-dsLOqTpYQ",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-04 20:00:06 KST"
+          },
+          {
+            "title": "반등 막히는 구간 보인다. 넘는 순간, 희망찬 시기 온다 (박세익, 백찬규 | 주식프리미어리그)",
+            "url": "https://www.youtube.com/watch?v=oRLWC8V1SiE",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-04 20:00:01 KST"
+          },
+          {
+            "title": "[26.12.04 오후 방송 전체보기] 분위기 좋았던 국내증시, 코스닥은 또 다시 매도 사이드카…미 고용지표 발표 앞두고 점검할 투자 전략은?",
+            "url": "https://www.youtube.com/watch?v=PooEFSmwNeI",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-04 19:11:55 KST"
+          },
+          {
+            "title": "코스피 4586 찍고 급반등했지만, 지금부터 증시 정말 위험합니다 (백만개미 한세구)",
+            "url": "https://www.youtube.com/watch?v=Xk6e2LAhFRE",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-04 18:45:01 KST"
+          }
+        ]
       },
       {
-        "video_id": "PooEFSmwNeI",
-        "title": "[26.12.04 오후 방송 전체보기] 분위기 좋았던 국내증시, 코스닥은 또 다시 매도 사이드카…미 고용지표 발표 앞두고 점검할 투자 전략은?",
-        "description": "주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 박병창&이선엽&김장열&이권희&장우진&박명석&이지환을 지금 만나보세요!",
-        "channel_name": "삼프로TV",
-        "published_at": "2026-12-04 19:11:55 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=PooEFSmwNeI"
-      },
-      {
-        "video_id": "Xk6e2LAhFRE",
-        "title": "코스피 4586 찍고 급반등했지만, 지금부터 증시 정말 위험합니다 (백만개미 한세구)",
-        "description": "코스피 4586 찍고 급반등했지만, 지금부터 증시 정말 위험합니다 (백만개미 한세구 1부) - 촬영일시: 12월 3일 김작가 신간 『머니 ...",
-        "channel_name": "김작가 TV",
-        "published_at": "2026-12-04 18:45:01 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=Xk6e2LAhFRE"
-      },
-      {
-        "video_id": "pB_3WcQ7T-Q",
-        "title": "삼전닉스에 쏠렸던 투자 기회가 넓어진다…지금부터 준비해야 할 1월 장세ㅣ홍선애, 최성환 교보증권 영업부장 [여의도 인사이트]",
-        "description": "주식의 시대 제.대.로 배우자!✨삼프로 구독 서비스 박병창&이선엽&김장열&이권희&장우진&박명석&이지환을 지금 만나보세요!",
-        "channel_name": "삼프로TV",
-        "published_at": "2026-12-04 18:24:30 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=pB_3WcQ7T-Q"
-      },
-      {
-        "video_id": "QT9ED8rawtQ",
-        "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
-        "description": "오늘 소개해드린 KIWOOM 미국반도체TOP10커버드콜ETF 보러가기! https://www.kiwoometf.com/service/invest/KO04020102T?",
-        "channel_name": "소수몽키",
-        "published_at": "2026-12-04 17:31:50 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=QT9ED8rawtQ"
-      },
-      {
-        "video_id": "Dj-WKUtI7zM",
-        "title": "[12월 3일 마감시황] 코스피 5% 급락, 다음 주 반등 가능할까? 외국인 수급과 FOMC·브로드컴 실적이 관건ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-        "description": "주식의 시대 제.대.로 배우자!   이권희의 투자 나침반을 바로 만나보세요! 진짜 투자의 지혜   김장열의 반도체·IT 투자 교실을 ...",
-        "channel_name": "삼프로TV",
-        "published_at": "2026-12-04 17:23:21 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=Dj-WKUtI7zM"
-      },
-      {
-        "video_id": "ggKCEx-cOrA",
-        "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-        "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
-        "channel_name": "슈카월드",
-        "published_at": "2026-12-03 21:14:44 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=ggKCEx-cOrA"
-      },
-      {
-        "video_id": "6VvMoTf9Evc",
-        "title": "분양시장은 뜨거운데, 내 집 마련은 언제쯤 될까",
-        "description": "0:00 주택 공급, 언제 되는건가요 4:20 핫한 3기 신도시 10:34 청약통장은 왜 만든 것인가? 17:19 3040의 청약통장 해지 사유 26:02 ...",
-        "channel_name": "슈카월드",
-        "published_at": "2026-12-03 19:01:26 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=6VvMoTf9Evc"
-      },
-      {
-        "video_id": "Q1CYq6iOcKI",
-        "title": "워렌 버핏 옹이 남긴 말",
-        "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
-        "channel_name": "슈카월드",
-        "published_at": "2026-12-02 21:53:34 KST",
-        "transcript": "",
-        "url": "https://www.youtube.com/watch?v=Q1CYq6iOcKI"
+        "name": "부동산",
+        "freq": 1,
+        "summary": "분양 시장의 열기와 실제 내 집 마련 시점에 대한 질문이 제기되었습니다. 3기 신도시, 청약 통장 관련 내용도 포함되었습니다.",
+        "refs": [
+          10
+        ],
+        "reason": "분양 시장의 열기와 실제 내 집 마련 시점에 대한 질문이 제기되었습니다. 3기 신도시, 청약 통장 관련 내용도 포함되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "분양시장은 뜨거운데, 내 집 마련은 언제쯤 될까",
+            "url": "https://www.youtube.com/watch?v=6VvMoTf9Evc",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-03 19:01:26 KST"
+          }
+        ]
       }
-    ]
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 2,
+        "summary": "고가 매수 후 대응 전략에 대한 구체적인 조언이 제시되었습니다. HBM 구매 구조 변화와 관련하여 업황 전망에 대한 논의가 있었습니다.",
+        "refs": [
+          1,
+          5
+        ],
+        "reason": "고가 매수 후 대응 전략에 대한 구체적인 조언이 제시되었습니다. HBM 구매 구조 변화와 관련하여 업황 전망에 대한 논의가 있었습니다.",
+        "related_videos": [
+          {
+            "title": "HBM 구매 구조에 변화 조짐…삼전닉스 2028년 이후 업황을 다시 봐야 하는 이유ㅣ명민준, 박가영, 김장열 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=p8uFdzfyflc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-04 21:00:29 KST"
+          },
+          {
+            "title": "삼성전자 30만대, SK하이닉스 200만원대 물렸으면 꼭 '이렇게' 하세요 (백만개미 한세구)",
+            "url": "https://www.youtube.com/watch?v=9sFxuy97rco",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-04 19:15:27 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 2,
+        "summary": "고가 매수 후 대응 전략에 대한 구체적인 조언이 제시되었습니다. HBM 구매 구조 변화와 관련하여 업황 전망에 대한 논의가 있었습니다.",
+        "refs": [
+          1,
+          5
+        ],
+        "reason": "고가 매수 후 대응 전략에 대한 구체적인 조언이 제시되었습니다. HBM 구매 구조 변화와 관련하여 업황 전망에 대한 논의가 있었습니다.",
+        "related_videos": [
+          {
+            "title": "HBM 구매 구조에 변화 조짐…삼전닉스 2028년 이후 업황을 다시 봐야 하는 이유ㅣ명민준, 박가영, 김장열 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=p8uFdzfyflc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-04 21:00:29 KST"
+          },
+          {
+            "title": "삼성전자 30만대, SK하이닉스 200만원대 물렸으면 꼭 '이렇게' 하세요 (백만개미 한세구)",
+            "url": "https://www.youtube.com/watch?v=9sFxuy97rco",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-04 19:15:27 KST"
+          }
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "freq": 1,
+        "summary": "AI 관련 투자 논의에서 언급되었을 가능성이 있으나, 제공된 텍스트만으로는 구체적인 언급 내용을 파악하기 어렵습니다.",
+        "refs": [],
+        "reason": "AI 관련 투자 논의에서 언급되었을 가능성이 있으나, 제공된 텍스트만으로는 구체적인 언급 내용을 파악하기 어렵습니다.",
+        "_weak_signal": true
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 2
+        },
+        {
+          "name": "OpenAI",
+          "freq": 4
+        },
+        {
+          "name": "Oracle",
+          "freq": 2
+        },
+        {
+          "name": "Arrow Exploration",
+          "freq": 1
+        },
+        {
+          "name": "Avista Corp",
+          "freq": 1
+        },
+        {
+          "name": "60 Degrees Pharmaceuticals",
+          "freq": 1
+        },
+        {
+          "name": "NeuroOne Medical Technologies",
+          "freq": 1
+        },
+        {
+          "name": "TCGX Acquisition Corp. II",
+          "freq": 1
+        },
+        {
+          "name": "Freedom Holding Corp.",
+          "freq": 1
+        },
+        {
+          "name": "Foundation",
+          "freq": 1
+        },
+        {
+          "name": "YouTube",
+          "freq": 1
+        },
+        {
+          "name": "Toyota",
+          "freq": 1
+        },
+        {
+          "name": "Victoria’s Secret",
+          "freq": 1
+        },
+        {
+          "name": "Adore Me",
+          "freq": 1
+        },
+        {
+          "name": "Tesla",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "Healthcare",
+          "freq": 2
+        },
+        {
+          "name": "Finance",
+          "freq": 2
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 1
+        },
+        {
+          "name": "Gold",
+          "freq": 1
+        },
+        {
+          "name": "바이오",
+          "freq": 1
+        },
+        {
+          "name": "IPO",
+          "freq": 1
+        },
+        {
+          "name": "Robotics",
+          "freq": 1
+        },
+        {
+          "name": "Entertainment",
+          "freq": 1
+        },
+        {
+          "name": "Automotive",
+          "freq": 1
+        },
+        {
+          "name": "Retail",
+          "freq": 1
+        },
+        {
+          "name": "Government",
+          "freq": 1
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "Food",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 2
+        },
+        {
+          "name": "오픈AI",
+          "freq": 3
+        },
+        {
+          "name": "비트코인",
+          "freq": 3
+        },
+        {
+          "name": "SK하이닉스",
+          "freq": 2
+        },
+        {
+          "name": "Tesla",
+          "freq": 2
+        },
+        {
+          "name": "삼성전자",
+          "freq": 1
+        },
+        {
+          "name": "알테오젠",
+          "freq": 1
+        },
+        {
+          "name": "하이트진로",
+          "freq": 1
+        },
+        {
+          "name": "파리바게뜨",
+          "freq": 1
+        },
+        {
+          "name": "노스페이스",
+          "freq": 1
+        },
+        {
+          "name": "오설록",
+          "freq": 1
+        },
+        {
+          "name": "BMW",
+          "freq": 1
+        },
+        {
+          "name": "벤츠",
+          "freq": 1
+        },
+        {
+          "name": "무신사",
+          "freq": 1
+        },
+        {
+          "name": "Alphabet",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "가상화폐",
+          "freq": 3
+        },
+        {
+          "name": "영화",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "사이버 보안",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
+          "freq": 2
+        },
+        {
+          "name": "Healthcare",
+          "freq": 2
+        },
+        {
+          "name": "수출 지원",
+          "freq": 1
+        },
+        {
+          "name": "환율",
+          "freq": 1
+        },
+        {
+          "name": "식음료",
+          "freq": 1
+        },
+        {
+          "name": "아웃도어",
+          "freq": 1
+        },
+        {
+          "name": "바이오",
+          "freq": 1
+        },
+        {
+          "name": "법률",
+          "freq": 1
+        },
+        {
+          "name": "국방",
+          "freq": 1
+        },
+        {
+          "name": "부동산",
+          "freq": 1
+        }
+      ]
+    }
   }
 }
