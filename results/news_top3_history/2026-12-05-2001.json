@@ -1,0 +1,728 @@
+{
+  "generated_at": "2026-12-05 20:01 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "암호화폐",
+        "reason": "암호화폐 관련 뉴스가 다수 보도되며 시장의 높은 관심을 반영 (총 7건)",
+        "us_news_refs": [
+          14,
+          19,
+          31,
+          36,
+          45
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed - CoinDesk",
+            "title_ko": "비트코인 42,000달러 아래로 하락, 레버리지 투자자 노출 - CoinDesk",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0RzTXdmQkE3ME1EdG1aZHVFSkVPbEdDakhranF6LUZLZzdJVzhaMjEzM3c5M01vQlRyTUJ4TnFMaVBNQnllYnRQMVVOTjJzV3Y5M2FZVkFBQ0lHRFlteWtibUtHekJVV3VXdEF0c0JxczgtNTZCTkNGWW1zcUVQcHQxYlRCNU1ubWZCbmlyaV81SHcwbXBNcTNvQjZub3NpQl9WUnhuUmpJTTRoaVRVV3RxTlFQZDFBNHEwUjlwUW5ka09LRS00U0NSMEhaWGp6UVZr?oc=5",
+            "published_at": "2026-12-05 11:11:00 KST"
+          },
+          {
+            "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan - CoinDesk",
+            "title_ko": "Trump Media, 비트코인 담보 2억 달러 대출 마진콜 당했다는 보도 - CoinDesk",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0x3U2Qwa25hdkFHSV81NmxRWWxjcUs0LVdLZTBpdThHQl9vMTJMUlRXbE5nbDlCUnBWVHdlN21CeGRSclFLajJNR3VoM05CUDRReHVfTl9rUHlLUlFXRlBuMHBEUklDNWZFUXkyRl8tME5PLUkyNTZjNVRSbGd2UWk3SkZHNUk1UnNOS3hMNkxYbndHOVJwUUtlU2VpWEtKSEZiZXpuMVBWY29RRG1PTTJpXzQwUTZpbzI4RnJYVnhVWVdrTFE?oc=5",
+            "published_at": "2026-12-05 08:52:40 KST"
+          },
+          {
+            "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets - Yahoo Finance",
+            "title_ko": "비트코인 50,000달러 아래로 하락, NSA 양자 컴퓨팅 경고로 암호화폐 시장 흔들려 - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHphYTdxQll2VDEzR2dSV1FGcnd6bzdSQkhVdHJVc1ljNVZxc0tPXzRmZ21kR0NmTy1pLXAybUN0MTZGMnpaYmRmMl9ndTQwenRZREdKRXhtNFFKTHEyREstRzd5SzUtaC1vTFNHRllhY2phVVp0SmEwc1hyYjY2TUc5cGJVcjkyYko0TVN2RDl2RGVQekE?oc=5",
+            "published_at": "2026-12-05 04:48:56 KST"
+          },
+          {
+            "title": "Bitcoin faces a race against time to prepare for quantum threat - CNBC",
+            "title_ko": "비트코인, 양자 위협 대비 시간과의 싸움 직면 - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclZYQ3Z4RW5Ybno1ZE40TVNRRGgyZDBXNTY4MV9WYXNIM0FwbW9IbmJydU55U2VqejZHSnVLeG1CUDVCZ29RaEhjSWk5NWNidmtxOUVQbXdFT1pCdWhZMm9VMXpxQlY0Y1E4ZFJFeVNyWHFLZHVtSkxVX28wN1h5TzBrTUpHaDdOZjJ4ajdiUk1EMHpESjZKVkxsdmszaktjMXfSAacBQVVfeXFMTmtPdWZqUGVsZUYyWU14cDhnVXNHRG9sTS0zWEdncFBCY2k5aGsxOG9RUmo4ZHpFM0RvZm53Y3NBZHd2dHo1VXRiNkI0V0dod3hVVGJLSmlfWnlsTWtlRGdZaEpoSV9rSmxGWVZBUUgyOFpjNkNVbTlGQlo3cDh6UFBSanBIaF9NcU9TTmJwOG5ueFVKWFQxX2pKTUxLZzRsQkc2YnFVRkU?oc=5",
+            "published_at": "2026-12-05 03:42:58 KST"
+          },
+          {
+            "title": "The Federal Reserve has a new problem brewing in the bond market - TheStreet",
+            "title_ko": "연준, 채권 시장에서 새로운 문제 발생 - TheStreet",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTQ1NVdRbW13RWg5bklHT1Z1bUJaMGMyaVRXeVQ4SmszdnhlNEJKOUoyd005YV9XS0FsVlZpUDhrei1HV2ZONmFJeUI5ejJ6eUxiajdCN1pLZXdMVWpQMXYza0VndkZIR0c4NnVGbDFVYWJBdjJPNjdzSXZQeFdpU0VZWExzb2hnNnRvc2RVU1Jrb1FQY20zM2dn?oc=5",
+            "published_at": "2026-12-05 00:47:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 관련 기술 발전 및 수요 증가에 대한 뉴스가 주목받음 (총 4건)",
+        "us_news_refs": [
+          1,
+          3,
+          14,
+          16,
+          21,
+          23,
+          24,
+          27,
+          29,
+          31,
+          32,
+          34,
+          37,
+          43,
+          44,
+          97
+        ],
+        "related_news": [
+          {
+            "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony - The New York Times",
+            "title_ko": "Jensen Huang 의회 증언 5가지 요점 - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcU9aREw2djllaksxSkFlZXRJMTY5UUhpdDBrd3YxTnJvNmx2MlV0QjU1QngyUlU0V2tFR2JKRXpsSzVtSEp6NjAwbzZDSFgxR3dobEI4elF4Y3BHZ3ZBOUZFMzI0TGVMY1J0VU9MQTg3eFFHdC1lLTZfc3VkNTVaNGFNVjM0REJLRHc?oc=5",
+            "published_at": "2026-12-05 17:22:37 KST"
+          },
+          {
+            "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress - The New York Times",
+            "title_ko": "황의 의회 질의 후 중국 내 동정론과 분노 - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0wzLVVlalN3M25rWWdkQmNydm1sc0xuZkhEdl85OWg5b3FTRlhlc0wzUGtxWVdnbnJKeFhEUjI2TVA2bnBNYm5JcmxEZjk1T3p6dXp3a2theWhIV3VRUndGWGFlTWxTT3Rta0VjUmQzRkdrZ3U1bzVtVzVMQnNoeWdFRUV5czA?oc=5",
+            "published_at": "2026-12-05 14:24:35 KST"
+          },
+          {
+            "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed - CoinDesk",
+            "title_ko": "비트코인 42,000달러 아래로 하락, 레버리지 투자자 노출 - CoinDesk",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0RzTXdmQkE3ME1EdG1aZHVFSkVPbEdDakhranF6LUZLZzdJVzhaMjEzM3c5M01vQlRyTUJ4TnFMaVBNQnllYnRQMVVOTjJzV3Y5M2FZVkFBQ0lHRFlteWtibUtHekJVV3VXdEF0c0JxczgtNTZCTkNGWW1zcUVQcHQxYlRCNU1ubWZCbmlyaV81SHcwbXBNcTNvQjZub3NpQl9WUnhuUmpJTTRoaVRVV3RxTlFQZDFBNHEwUjlwUW5ka09LRS00U0NSMEhaWGp6UVZr?oc=5",
+            "published_at": "2026-12-05 11:11:00 KST"
+          },
+          {
+            "title": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing - Fortune",
+            "title_ko": "Nvidia, 전 영업 책임자 Super Micro 임원과의 관계 조사 중, 10-Q 제출 지연 - Fortune",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZTdxbUZHQ3hDWUI5b19kZ3FKMkx4X3o4LVJNTnduekRPSW5xdFU0TVpfZGQyTmxvYkFXM2Vzd3h3T08xSUg4Q3FQeHBGZ3lfbWJpOXBTaVN1UzkyeDFVV3Rjc19zZ3NEVy0wY1A1ZDdqN2p4N0I1VFU3empLazdfVWhlR2thOW5YdTNtZ3pKZVJaUW5nYjY2bVJiZURRQmxGaGl3SlBMRVkyZw?oc=5",
+            "published_at": "2026-12-05 09:45:00 KST"
+          },
+          {
+            "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says - NBC News",
+            "title_ko": "Jensen Huang, 보안 허가 취소, 트럼프 행정부 관계자 '복구 어려울 것' - NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVpJMV9pZDc5MV8tZVktTW9SWi01SU9fMTAteWJyNllUcmZfT3l3MFE2Z0FIVlJUNENxNWtiYkU3aGlMZFBEUllaRG9FZDR4bjZCM1RDUGxfMmFmeE5BOVE0Y0QwQXpNTFlVdXVMbFBzLU94UEFaRXlMdms5Q2FGS1RTQU94aDQ1bDhoY1JRaldYT0wtcDR4cGh6Z1BTc1Q0LTlFNk5NRTVuMUM4V2pIejFjaml1RFczR2JWeHNOQTNCRy0yNTJQNw?oc=5",
+            "published_at": "2026-12-05 08:12:44 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "reason": "반도체 산업의 성장과 기술 혁신에 대한 뉴스가 꾸준히 언급됨 (총 4건)",
+        "us_news_refs": [
+          1,
+          3,
+          9,
+          16,
+          20,
+          22,
+          44
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony - The New York Times",
+            "title_ko": "Jensen Huang 의회 증언 5가지 요점 - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcU9aREw2djllaksxSkFlZXRJMTY5UUhpdDBrd3YxTnJvNmx2MlV0QjU1QngyUlU0V2tFR2JKRXpsSzVtSEp6NjAwbzZDSFgxR3dobEI4elF4Y3BHZ3ZBOUZFMzI0TGVMY1J0VU9MQTg3eFFHdC1lLTZfc3VkNTVaNGFNVjM0REJLRHc?oc=5",
+            "published_at": "2026-12-05 17:22:37 KST"
+          },
+          {
+            "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress - The New York Times",
+            "title_ko": "황의 의회 질의 후 중국 내 동정론과 분노 - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0wzLVVlalN3M25rWWdkQmNydm1sc0xuZkhEdl85OWg5b3FTRlhlc0wzUGtxWVdnbnJKeFhEUjI2TVA2bnBNYm5JcmxEZjk1T3p6dXp3a2theWhIV3VRUndGWGFlTWxTT3Rta0VjUmQzRkdrZ3U1bzVtVzVMQnNoeWdFRUV5czA?oc=5",
+            "published_at": "2026-12-05 14:24:35 KST"
+          },
+          {
+            "title": "Foxconn November revenue jumps 49% as AI demand drives record sales",
+            "title_ko": "Foxconn 11월 매출 49% 급증, AI 수요로 사상 최대 판매",
+            "url": "https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802",
+            "published_at": "2026-12-05 19:29:02 KST"
+          },
+          {
+            "title": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing - Fortune",
+            "title_ko": "Nvidia, 전 영업 책임자 Super Micro 임원과의 관계 조사 중, 10-Q 제출 지연 - Fortune",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZTdxbUZHQ3hDWUI5b19kZ3FKMkx4X3o4LVJNTnduekRPSW5xdFU0TVpfZGQyTmxvYkFXM2Vzd3h3T08xSUg4Q3FQeHBGZ3lfbWJpOXBTaVN1UzkyeDFVV3Rjc19zZ3NEVy0wY1A1ZDdqN2p4N0I1VFU3empLazdfVWhlR2thOW5YdTNtZ3pKZVJaUW5nYjY2bVJiZURRQmxGaGl3SlBMRVkyZw?oc=5",
+            "published_at": "2026-12-05 09:45:00 KST"
+          },
+          {
+            "title": "SK Hynix drops plans for $45 billion chip factory in New York - Reuters",
+            "title_ko": "SK Hynix, 뉴욕 450억 달러 반도체 공장 계획 취소 - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
+            "published_at": "2026-12-05 08:18:50 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 4건)",
+        "us_news_refs": [
+          1,
+          3,
+          16,
+          21,
+          23,
+          24,
+          37,
+          43,
+          44
+        ],
+        "related_news": [
+          {
+            "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony - The New York Times",
+            "title_ko": "Jensen Huang 의회 증언 5가지 요점 - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcU9aREw2djllaksxSkFlZXRJMTY5UUhpdDBrd3YxTnJvNmx2MlV0QjU1QngyUlU0V2tFR2JKRXpsSzVtSEp6NjAwbzZDSFgxR3dobEI4elF4Y3BHZ3ZBOUZFMzI0TGVMY1J0VU9MQTg3eFFHdC1lLTZfc3VkNTVaNGFNVjM0REJLRHc?oc=5",
+            "published_at": "2026-12-05 17:22:37 KST"
+          },
+          {
+            "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress - The New York Times",
+            "title_ko": "황의 의회 질의 후 중국 내 동정론과 분노 - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ0wzLVVlalN3M25rWWdkQmNydm1sc0xuZkhEdl85OWg5b3FTRlhlc0wzUGtxWVdnbnJKeFhEUjI2TVA2bnBNYm5JcmxEZjk1T3p6dXp3a2theWhIV3VRUndGWGFlTWxTT3Rta0VjUmQzRkdrZ3U1bzVtVzVMQnNoeWdFRUV5czA?oc=5",
+            "published_at": "2026-12-05 14:24:35 KST"
+          },
+          {
+            "title": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing - Fortune",
+            "title_ko": "Nvidia, 전 영업 책임자 Super Micro 임원과의 관계 조사 중, 10-Q 제출 지연 - Fortune",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZTdxbUZHQ3hDWUI5b19kZ3FKMkx4X3o4LVJNTnduekRPSW5xdFU0TVpfZGQyTmxvYkFXM2Vzd3h3T08xSUg4Q3FQeHBGZ3lfbWJpOXBTaVN1UzkyeDFVV3Rjc19zZ3NEVy0wY1A1ZDdqN2p4N0I1VFU3empLazdfVWhlR2thOW5YdTNtZ3pKZVJaUW5nYjY2bVJiZURRQmxGaGl3SlBMRVkyZw?oc=5",
+            "published_at": "2026-12-05 09:45:00 KST"
+          },
+          {
+            "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says - NBC News",
+            "title_ko": "Jensen Huang, 보안 허가 취소, 트럼프 행정부 관계자 '복구 어려울 것' - NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVpJMV9pZDc5MV8tZVktTW9SWi01SU9fMTAteWJyNllUcmZfT3l3MFE2Z0FIVlJUNENxNWtiYkU3aGlMZFBEUllaRG9FZDR4bjZCM1RDUGxfMmFmeE5BOVE0Y0QwQXpNTFlVdXVMbFBzLU94UEFaRXlMdms5Q2FGS1RTQU94aDQ1bDhoY1JRaldYT0wtcDR4cGh6Z1BTc1Q0LTlFNk5NRTVuMUM4V2pIejFjaml1RFczR2JWeHNOQTNCRy0yNTJQNw?oc=5",
+            "published_at": "2026-12-05 08:12:44 KST"
+          },
+          {
+            "title": "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures - Business Insider",
+            "title_ko": "Nvidia, Jensen Huang 조사로 보고 실패 발견 후 SEC 제출 지연 - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1Z3Um00TlFtSERKeWk3bnhBdGZTdExVZEFFMm5WNUlHdDd6N3JoQTFsd0pUZ2ljbjdFV1NXNVM4QmpBMlpyaW43TzZzQWNSczVLNnNlV0ZvQzB2SjFuU0N0VHEyczhmZEpXcTRnS21zaml5SHJDUDJqUEJld3lvN3hfTHh2aUxNRjk0WkFxTmd0OEhfYUNSYnF6b1JmQk44eXFHSlFLZkVicWtVdFliWQ?oc=5",
+            "published_at": "2026-12-05 07:50:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Tesla",
+        "reason": "전기차 시장 경쟁 심화 속에서 신기술 및 생산 관련 뉴스가 언급됨 (총 2건)",
+        "us_news_refs": [
+          41,
+          42
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Musk Says Passengers Do 'Unspeakable Things' In Tesla Cybercabs - CarScoops",
+            "title_ko": "Musk, Tesla 사이버캡에서 승객들이 '말할 수 없는 일' 한다고 말해 - CarScoops",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM2FuWUlKU3FWSnkwY3duYUNhYmF4UU5ycThCZ2huRE9XdDZ4VkZIX1ZhSWQtYm96cU9MTWRNM2NHOTRZQ0t3dHRsVEROZlk3MTdheWNYbHdkSFhILU9mVWpRNWIwT2Rzc052REtMZXJuOUZmNzNfcjdKd2E2TUdBRUxibWZLb0dHS0E?oc=5",
+            "published_at": "2026-12-05 01:36:26 KST"
+          },
+          {
+            "title": "What a combined Tesla and SpaceX would look like in one chart - Yahoo Finance",
+            "title_ko": "통합된 Tesla와 SpaceX의 모습은 이 차트에서 - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmVEZHBGTVk4eE4ydkVGZ1RKZXdFQ0szUHhsWUFSVjd6LUx0am5GbnFnTk5YMGZGRjBuYWJYMGpPY25kbkoyWlZ6V1FKbGQxd0ZVWExDWmJ3TTdyNXhfT3pCTXBrX0lVMkkybC1jMFZobEtlb0lYR1BLN0ZVNElWNnFIWVFMMnBsWmJzZTZkWkx2SU5YUks3M3FlQWFXdFNGeXFSUmEwcUJDOHFTaHdDdVVPZzFXVWhJNU8wR0tB?oc=5",
+            "published_at": "2026-12-05 01:21:56 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "부동산",
+        "reason": "부동산 시장 동향 및 정책 변화에 대한 뉴스가 집중적으로 보도됨 (총 10건)",
+        "kr_news_refs": [
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          76
+        ],
+        "related_news": [
+          {
+            "title": "마포구 상암월드컵파크12단지 59.73㎡ 10억 8천만원… 최근 3년 신고가 [MAI부동산]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/realestate/12226905",
+            "published_at": "2026-12-05 17:39:25 KST"
+          },
+          {
+            "title": "강동구 암사동한솔 84.73㎡ 14억 3500만원… 최근 3년 신고가 [MAI부동산]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/realestate/12226909",
+            "published_at": "2026-12-05 17:39:25 KST"
+          },
+          {
+            "title": "영등포구 당산반도유보라팰리스 84.99㎡ 17억 8천만원… 최근 3년 신고가 [MAI부동산]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/realestate/12226908",
+            "published_at": "2026-12-05 17:39:25 KST"
+          },
+          {
+            "title": "강서구 등촌동 주공10단지 37.67㎡ 8억 5천만원… 최근 3년 신고가 [MAI부동산]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/realestate/12226907",
+            "published_at": "2026-12-05 17:39:25 KST"
+          },
+          {
+            "title": "마포구 마포래미안푸르지오3단지 84.89㎡ 25억원… 최근 3년 신고가 [MAI부동산]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/realestate/12226906",
+            "published_at": "2026-12-05 17:39:25 KST"
+          }
+        ]
+      },
+      {
+        "name": "스포츠",
+        "reason": "스포츠 산업 전반에 걸친 다양한 이벤트 및 관련 뉴스가 다수 언급됨 (총 5건)",
+        "kr_news_refs": [
+          5,
+          9,
+          16,
+          24,
+          26,
+          28,
+          71,
+          84,
+          85,
+          93,
+          96,
+          99
+        ],
+        "related_news": [
+          {
+            "title": "대구FC 승격 앞장선 고재현 \"세징야 2부 은퇴 용납할 수 없었다\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205050300007",
+            "published_at": "2026-12-05 19:39:12 KST"
+          },
+          {
+            "title": "쇼트트랙 최민정, 월드 투어 1,000ｍ 5개 대회 연속 우승 좌절(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205042951007",
+            "published_at": "2026-12-05 19:29:35 KST"
+          },
+          {
+            "title": "최성용 대구FC 감독 \"오늘이 이렇게 좋은 하루가 될지 몰랐다\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205049200007",
+            "published_at": "2026-12-05 19:15:15 KST"
+          },
+          {
+            "title": "3명 합해 '30골 22도움'…대구 1부 복귀 중심엔 브라질 트리오",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205047800007",
+            "published_at": "2026-12-05 18:36:23 KST"
+          },
+          {
+            "title": "대구FC 강등 1년 만에 K리그1 승격 달성…이랜드 2-0 완파",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205047600007",
+            "published_at": "2026-12-05 18:27:40 KST"
+          }
+        ]
+      },
+      {
+        "name": "여행/레저",
+        "reason": "여행 및 레저 산업의 회복세와 관련 소비 트렌드에 대한 뉴스가 주목받음 (총 3건)",
+        "kr_news_refs": [
+          11,
+          23,
+          37,
+          42,
+          70
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "“자기, 아직 예약 가능하대”…연말 분위기 ‘물씬’, 크리스마스에 진심인 호텔들",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12226927",
+            "published_at": "2026-12-05 19:25:55 KST"
+          },
+          {
+            "title": "“크리스마스엔 집 나가면 고생? 여기로 모여”…잠들 새 없는 호텔 데이트",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12226918",
+            "published_at": "2026-12-05 18:36:49 KST"
+          },
+          {
+            "title": "작년에만 1098만명 왔다는 서울 ‘이 축제’…올해는 무대 더 넓힌다 [제철축제]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/society/12226914",
+            "published_at": "2026-12-05 18:01:56 KST"
+          },
+          {
+            "title": "“어디서도 소개된 적 없다”…대한민국 강타한 치이카와, 케리비안 베이와 만났다 [르포]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/culture/12226910",
+            "published_at": "2026-12-05 17:52:03 KST"
+          },
+          {
+            "title": "유독 한국서 잘나가네…매출 2000억원 돌파한 ‘요가복계 샤넬’ 뭐길래 [현장]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12226894",
+            "published_at": "2026-12-05 17:11:53 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "웅진씽크빅",
+        "reason": "교육 콘텐츠 사업 및 신규 사업 진출 관련 뉴스가 언급됨 (총 2건)",
+        "kr_news_refs": [
+          8,
+          31
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261205049800030",
+            "published_at": "2026-12-05 19:29:54 KST"
+          },
+          {
+            "title": "“자녀 이름·생년월일까지 새어나갔다”…웅진씽크빅 또 해킹 유출 사고",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/society/12226917",
+            "published_at": "2026-12-05 18:15:23 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "반도체",
+        "freq": 3,
+        "summary": "반도체 산업의 초호황이 끝나면 시장에 부정적인 영향이 있을 수 있다는 경고가 있습니다. 또한, 고배당 반도체 투자법에 대한 언급도 있습니다.",
+        "refs": [
+          3,
+          9
+        ],
+        "reason": "반도체 산업의 초호황이 끝나면 시장에 부정적인 영향이 있을 수 있다는 경고가 있습니다. 또한, 고배당 반도체 투자법에 대한 언급도 있습니다.",
+        "related_videos": [
+          {
+            "title": "반도체 초호황 끝나면 무섭다, 한국은행이 경고한 네덜란드 병 (이현훈 교수)",
+            "url": "https://www.youtube.com/watch?v=CuwacX5dmUg",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-05 19:00:07 KST"
+          },
+          {
+            "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
+            "url": "https://www.youtube.com/watch?v=QT9ED8rawtQ",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-04 17:31:50 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "freq": 1,
+        "summary": "AI 관련 주식이 압도적인 황제주가 될 것이라는 전망이 제시되었습니다.",
+        "refs": [
+          1
+        ],
+        "reason": "AI 관련 주식이 압도적인 황제주가 될 것이라는 전망이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "'이 주식' 왜 안 사는지 모르겠다, 결국 압도적인 황제주가 된다 (강정수 박사)",
+            "url": "https://www.youtube.com/watch?v=6oNrDqctXGM",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-05 20:00:28 KST"
+          }
+        ]
+      },
+      {
+        "name": "방산",
+        "freq": 1,
+        "summary": "K9 수출과 관련하여 현재 상황에 대한 분석이 언급되었습니다.",
+        "refs": [
+          6
+        ],
+        "reason": "K9 수출과 관련하여 현재 상황에 대한 분석이 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "지금 K9 수출로 기뻐할 때가 아닙니다... | 샤를세환 & 박주근 대표 [신과대화]",
+            "url": "https://www.youtube.com/watch?v=MX4nuG4BRbQ",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-05 13:00:29 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "freq": 1,
+        "summary": "AI 관련 주식으로 언급되며 압도적인 황제주가 될 것이라는 전망이 제시되었습니다.",
+        "refs": [
+          1
+        ],
+        "reason": "AI 관련 주식으로 언급되며 압도적인 황제주가 될 것이라는 전망이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "'이 주식' 왜 안 사는지 모르겠다, 결국 압도적인 황제주가 된다 (강정수 박사)",
+            "url": "https://www.youtube.com/watch?v=6oNrDqctXGM",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-05 20:00:28 KST"
+          }
+        ]
+      },
+      {
+        "name": "롤렉스",
+        "freq": 1,
+        "summary": "가격 인상 가능성과 관련하여 언급되었습니다.",
+        "refs": [
+          2
+        ],
+        "reason": "가격 인상 가능성과 관련하여 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "모히또 한잔, 젓지 말고 흔들어서.",
+            "url": "https://www.youtube.com/watch?v=CVTaooXMMjo",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-05 19:33:10 KST"
+          }
+        ]
+      },
+      {
+        "name": "오메가",
+        "freq": 1,
+        "summary": "롤렉스와 비교되며 가격 인상에 대한 언급이 있었습니다.",
+        "refs": [
+          2
+        ],
+        "reason": "롤렉스와 비교되며 가격 인상에 대한 언급이 있었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "모히또 한잔, 젓지 말고 흔들어서.",
+            "url": "https://www.youtube.com/watch?v=CVTaooXMMjo",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-05 19:33:10 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 4
+        },
+        {
+          "name": "Oracle",
+          "freq": 3
+        },
+        {
+          "name": "Tesla",
+          "freq": 2
+        },
+        {
+          "name": "Super Micro",
+          "freq": 2
+        },
+        {
+          "name": "TSMC",
+          "freq": 2
+        },
+        {
+          "name": "SpaceX",
+          "freq": 2
+        },
+        {
+          "name": "Anthropic",
+          "freq": 1
+        },
+        {
+          "name": "Motorola Solutions",
+          "freq": 1
+        },
+        {
+          "name": "Mastech Digital",
+          "freq": 1
+        },
+        {
+          "name": "Ameren",
+          "freq": 1
+        },
+        {
+          "name": "GlobalFoundries",
+          "freq": 1
+        },
+        {
+          "name": "Mercedes-Benz",
+          "freq": 1
+        },
+        {
+          "name": "Volvo",
+          "freq": 1
+        },
+        {
+          "name": "SK Hynix",
+          "freq": 1
+        },
+        {
+          "name": "CoreWeave",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 4
+        },
+        {
+          "name": "반도체",
+          "freq": 4
+        },
+        {
+          "name": "암호화폐",
+          "freq": 7
+        },
+        {
+          "name": "보안",
+          "freq": 4
+        },
+        {
+          "name": "자동차",
+          "freq": 3
+        },
+        {
+          "name": "Energy",
+          "freq": 2
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "미디어",
+          "freq": 1
+        },
+        {
+          "name": "유틸리티",
+          "freq": 1
+        },
+        {
+          "name": "전자상거래",
+          "freq": 1
+        },
+        {
+          "name": "부동산",
+          "freq": 1
+        },
+        {
+          "name": "IT",
+          "freq": 1
+        },
+        {
+          "name": "식음료",
+          "freq": 1
+        },
+        {
+          "name": "금융",
+          "freq": 1
+        },
+        {
+          "name": "운송",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "웅진씽크빅",
+          "freq": 2
+        }
+      ],
+      "sectors": [
+        {
+          "name": "부동산",
+          "freq": 10
+        },
+        {
+          "name": "스포츠",
+          "freq": 5
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "여행/레저",
+          "freq": 3
+        },
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "유통",
+          "freq": 2
+        },
+        {
+          "name": "식음료",
+          "freq": 2
+        },
+        {
+          "name": "Energy",
+          "freq": 2
+        },
+        {
+          "name": "보안",
+          "freq": 1
+        },
+        {
+          "name": "IT",
+          "freq": 1
+        },
+        {
+          "name": "물류",
+          "freq": 1
+        },
+        {
+          "name": "건설",
+          "freq": 1
+        },
+        {
+          "name": "미디어",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "제조",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
