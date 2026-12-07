@@ -1,222 +1,449 @@
 {
-  "generated_at": "2026-12-07 20:01 KST",
+  "generated_at": "2026-12-08 07:31 KST",
   "phase": 2,
   "us": {
     "top3_sectors": [
       {
-        "name": "Finance",
-        "reason": "금융 섹터는 워렌 버핏 등 주요 투자자들의 행보와 골드만삭스의 분석이 주목받으며 관련 뉴스가 다수 보도되었습니다 (총 3건).",
+        "name": "AI",
+        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 6건)",
         "us_news_refs": [
-          17,
-          18,
-          19
+          3,
+          4,
+          5,
+          9,
+          15,
+          17
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-            "title_ko": "Warren Buffett의 3가지 부의 성장 '마법 콩'",
-            "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-            "published_at": "2026-12-07 08:30:00 KST"
+            "title": "Stock Market News, Dec. 7, 2026: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia shares pressure tech sector - MarketWatch",
+            "title_ko": "주식 시장 뉴스, 2026년 12월 7일: Nvidia 주가 하락으로 기술주 압박, 다우 300포인트 이상 하락",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
+            "published_at": "2026-12-08 06:30:00 KST"
           },
           {
-            "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-            "title_ko": "연금과 사회보장으로 생활, 재정적으로 안정되었지만…",
-            "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-            "published_at": "2026-12-07 08:15:00 KST"
+            "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up - TechCrunch",
+            "title_ko": "Nvidia, 베이징 규제 당국과 비밀 거래로 중국 AI 연구소 지원",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXN5eXFfbHdBUVZoR1Q3dDF2SkVkMFhSRjFiMm9lR2hYbEJWNU5LSndwcnZUWHRtbHhOc2tKbWc1RlJRMEwwVzRPRlBnWExYX3RTMWYzc3JldVBkOFIxMTBWVWM3N2dOTEVJMW1jdXlXSkNsMXo3a1FzREMzSjlMQ2NLMWZTWDNxSFJpSy1DaThiM2p1dThQZzhicUhxSU1tQ3h0MmxqWHZIMkEtUjg0?oc=5",
+            "published_at": "2026-12-08 06:23:35 KST"
           },
           {
-            "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-            "title_ko": "70만 달러 투자 계좌, 세금 손실 수확 권유 현명한가?",
-            "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-            "published_at": "2026-12-07 08:00:00 KST"
+            "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+            "title_ko": "Tesla 주가 하락, SpaceX 합병 논의 중단에도 '긍정적 측면' 있다는 분석",
+            "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+            "published_at": "2026-12-08 06:20:00 KST"
+          },
+          {
+            "title": "Vance says Huang is not under investigation for relationship with alleged Chinese spy - ABC News - Breaking News, Latest News and Videos",
+            "title_ko": "Vance, Huang이 중국 스파이 연루 조사 대상 아님 주장",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5",
+            "published_at": "2026-12-08 05:18:35 KST"
+          },
+          {
+            "title": "Verizon to acquire fiber-optic ‌broadband operator Fidium in $6.5 billion deal - Reuters",
+            "title_ko": "Verizon, 65억 달러에 광섬유 초고속망 사업자 Fidium 인수",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2dqNUhHdUdpREJyXy1xWnpaVUp6dEEwQ0ZwOTY2aTJMa2JmVkVpZXo0WndNMGZUWVhPc2F3aFBrcVpuaXNNSlJGWXJIV0ZwTFdhTDZoMVIyeFR0TzhNQmNySm1WX2h4QUFESllzMEU3OWZmYXBSbXd2U2pEekMycW9oRXAtU08zTnVRRElLY0pLdWhQN3g4bXYzd0VvQkJvNkpfV1JlTTZDUnAwNHV1eg?oc=5",
+            "published_at": "2026-12-08 03:45:55 KST"
           }
         ]
-      }
-    ],
-    "top3_stocks": [],
-    "outlook": {
-      "sectors": [],
-      "stocks": []
-    },
-    "collected": {
-      "news": 20
-    }
-  },
-  "kr": {
-    "top3_sectors": [
+      },
       {
-        "name": "Legal",
-        "reason": "법률 및 규제 관련 이슈가 여러 건 보도되며 주목받았습니다 (총 4건).",
-        "kr_news_refs": [
-          11,
-          17,
-          29,
+        "name": "Tech Sector",
+        "reason": "기술 섹터 전반의 동향 및 주요 기업들의 성과가 주목받고 있음 (총 3건)",
+        "us_news_refs": [
+          3,
+          13,
           33
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "앞으로 ‘관계 강요·위치추적’ 처벌…스토킹처벌법 개정안 법사위 소위 통과",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/politics/12228176",
-            "published_at": "2026-12-07 19:33:02 KST"
+            "title": "Stock Market News, Dec. 7, 2026: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia shares pressure tech sector - MarketWatch",
+            "title_ko": "주식 시장 뉴스, 2026년 12월 7일: Nvidia 주가 하락으로 기술주 압박, 다우 300포인트 이상 하락",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
+            "published_at": "2026-12-08 06:30:00 KST"
           },
           {
-            "title": "교제폭력 '관계 강요·위치추적'도 스토킹…법사위 소위 통과",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261207156700001",
-            "published_at": "2026-12-07 19:17:24 KST"
+            "title": "Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case - Forbes",
+            "title_ko": "Fawn Weaver, 2억 5천만 달러 Uncle Nearest 사기 사건 기소",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWWp4N1VUejV3TGs4Rk9lQTRWVkdtQTBjNVN0YVNweWZ5Rk5OTllRT1hITHNKTWdndUlub1A0XzY2ZWxTenQtZDNQZElBLUpBRmIyMGptMkZWa0F3cTdRSnV3bGx5cG1KVTNGZWJlMUcwaHdVejQwcFE3d1hHaGZ2bk4tNG4zSXRwUGtaNTZIUVdzNUtRR3BxajFCQkxnV2ktQXNrRFNSZHo4cGkzTW15LVdtRk9DSTV1OW9kZ1plZDNnX2txNUlPNnk1LUJWcjA?oc=5",
+            "published_at": "2026-12-08 04:24:22 KST"
           },
           {
-            "title": "[속보] 서울중앙지법 부장판사들, 회의 다시 열고 추가 논의키로",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12228167",
-            "published_at": "2026-12-07 18:42:26 KST"
-          },
-          {
-            "title": "[속보] 서울중앙지법 부장판사들도 \"재판 독립 흔드는 부당 탄핵 반대\"",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261207155100004",
-            "published_at": "2026-12-07 18:38:55 KST"
-          }
-        ]
-      },
-      {
-        "name": "Finance",
-        "reason": "금융 섹터는 투자 은행 및 증권 관련 뉴스로 다수 언급되었습니다 (총 4건).",
-        "kr_news_refs": [
-          3,
-          14,
-          56,
-          60
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "내년 2월부터 보안 강화된 새 공동인증서 발급 개시",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/it/12228180",
-            "published_at": "2026-12-07 19:54:36 KST"
-          },
-          {
-            "title": "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/economy/12228174",
-            "published_at": "2026-12-07 19:23:22 KST"
-          },
-          {
-            "title": "자본시장대전환위, '의무공개매수 50%+1주' 제동…입법 변수",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261207151100002",
-            "published_at": "2026-12-07 18:07:21 KST"
-          },
-          {
-            "title": "“자산운용사 친구, 동창회 안나옵니다”…순이익 94% 사라졌다는데",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/stock/12228148",
-            "published_at": "2026-12-07 18:02:02 KST"
-          }
-        ]
-      },
-      {
-        "name": "Investment Banking",
-        "reason": "투자 은행 및 증권사들의 동향이 여러 뉴스를 통해 다루어졌습니다 (총 3건).",
-        "kr_news_refs": [
-          68,
-          83,
-          85
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "대전환위, 유진·다올證 공개 저격…인수 불확실성 키웠다",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/stock/12228145",
-            "published_at": "2026-12-07 17:55:24 KST"
-          },
-          {
-            "title": "소액주주 보호하려다 성사된 M&A도 흔들 …의무공개매수 '확전'",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/stock/12228137",
-            "published_at": "2026-12-07 17:43:15 KST"
-          },
-          {
-            "title": "자본시장위 저격에 유진證 \"일반주주 보호취지 공감\"",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/stock/12228136",
-            "published_at": "2026-12-07 17:43:14 KST"
+            "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+            "title_ko": "CoreWeave 등 클라우드 주식 월요일 하락한 두 가지 이유",
+            "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+            "published_at": "2026-12-08 06:24:00 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "한미약품",
-        "reason": "한미약품은 바이오 섹터 내에서 신약 개발 및 임상 관련 뉴스로 주목받았습니다 (총 2건).",
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세와 관련 기술 발전으로 지속적인 주목을 받고 있음 (총 13건)",
+        "us_news_refs": [
+          3,
+          4,
+          6,
+          8,
+          9,
+          14,
+          16,
+          21,
+          25,
+          35,
+          42,
+          49,
+          50
+        ],
+        "related_news": [
+          {
+            "title": "Stock Market News, Dec. 7, 2026: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia shares pressure tech sector - MarketWatch",
+            "title_ko": "주식 시장 뉴스, 2026년 12월 7일: Nvidia 주가 하락으로 기술주 압박, 다우 300포인트 이상 하락",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
+            "published_at": "2026-12-08 06:30:00 KST"
+          },
+          {
+            "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up - TechCrunch",
+            "title_ko": "Nvidia, 베이징 규제 당국과 비밀 거래로 중국 AI 연구소 지원",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXN5eXFfbHdBUVZoR1Q3dDF2SkVkMFhSRjFiMm9lR2hYbEJWNU5LSndwcnZUWHRtbHhOc2tKbWc1RlJRMEwwVzRPRlBnWExYX3RTMWYzc3JldVBkOFIxMTBWVWM3N2dOTEVJMW1jdXlXSkNsMXo3a1FzREMzSjlMQ2NLMWZTWDNxSFJpSy1DaThiM2p1dThQZzhicUhxSU1tQ3h0MmxqWHZIMkEtUjg0?oc=5",
+            "published_at": "2026-12-08 06:23:35 KST"
+          },
+          {
+            "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors - MarketWatch",
+            "title_ko": "Nvidia 주가 하락, 10-Q 지연으로 투자자들 새 의문 제기",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQem1WMmxfYlZIbktTTEhyNkg2YmdGbnc2ZjByaTAzYnlCSThYM1pPM3JRZ2U1QnExNFVrc0tEaGcwRlNUU1NlZUlNQnNSdUNSdGgycnQ2LWxjWVl4UWVhSWMwbXBYYmFzVjh0ZkxLUDVuNmtMT1JYMkg5Uks5SnR1d0l2THJVMm9XZkd1ZW4yVFhXeFQ0b2ZjQUxfT2J4ekZCbDJYbGVCR29CMEJqMUNQa2NVMA?oc=5",
+            "published_at": "2026-12-08 06:11:00 KST"
+          },
+          {
+            "title": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript - CNBC",
+            "title_ko": "Nvidia 변호사, 하원 위원회에 'Jensen 생각 몰라'",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1BRYzJrMXM4UnN3emtZNmV0QWREZVAyOUtrclNZVXhrS0JVV1E0QkFWQnBBWVcwN3lhbGZuczdhdDk0bVhLclh0dHA2OThON3lRYlozYVNtZ2k2OEJiUWVnSVBLVk9yYXRnSDlMbW1jcHN1YlpTMVJPVTZYR2x1dtIBhgFBVV95cUxQckJ5ckhMTEdJZXZuUG9SSVl3bGIyN1hjUW1FbjM5RllxcTZ3VUhVNnhrWXNFUmxZTlpqcDd5YXlxUjN2NnBCdktJMnc5X0J5TW1hSDV3a2pTTk1pc0tHb2lNRlJRM3B2SV9DWUY4ZnVQNTV1RGFjV3VGTnhtbThvVXBQejlldw?oc=5",
+            "published_at": "2026-12-08 06:00:26 KST"
+          },
+          {
+            "title": "Vance says Huang is not under investigation for relationship with alleged Chinese spy - ABC News - Breaking News, Latest News and Videos",
+            "title_ko": "Vance, Huang이 중국 스파이 연루 조사 대상 아님 주장",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5",
+            "published_at": "2026-12-08 05:18:35 KST"
+          }
+        ]
+      },
+      {
+        "name": "Tesla",
+        "reason": "전기차 시장에서의 경쟁력과 신규 사업 계획에 대한 관심이 높음 (총 2건)",
+        "us_news_refs": [
+          3,
+          5,
+          11,
+          13
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Stock Market News, Dec. 7, 2026: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia shares pressure tech sector - MarketWatch",
+            "title_ko": "주식 시장 뉴스, 2026년 12월 7일: Nvidia 주가 하락으로 기술주 압박, 다우 300포인트 이상 하락",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5",
+            "published_at": "2026-12-08 06:30:00 KST"
+          },
+          {
+            "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+            "title_ko": "Tesla 주가 하락, SpaceX 합병 논의 중단에도 '긍정적 측면' 있다는 분석",
+            "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+            "published_at": "2026-12-08 06:20:00 KST"
+          },
+          {
+            "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price - AP News",
+            "title_ko": "Tesla, SpaceX, 가격 합의 실패로 역사상 최대 합병 무산",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
+            "published_at": "2026-12-08 04:46:00 KST"
+          },
+          {
+            "title": "Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case - Forbes",
+            "title_ko": "Fawn Weaver, 2억 5천만 달러 Uncle Nearest 사기 사건 기소",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWWp4N1VUejV3TGs4Rk9lQTRWVkdtQTBjNVN0YVNweWZ5Rk5OTllRT1hITHNKTWdndUlub1A0XzY2ZWxTenQtZDNQZElBLUpBRmIyMGptMkZWa0F3cTdRSnV3bGx5cG1KVTNGZWJlMUcwaHdVejQwcFE3d1hHaGZ2bk4tNG4zSXRwUGtaNTZIUVdzNUtRR3BxajFCQkxnV2ktQXNrRFNSZHo4cGkzTW15LVdtRk9DSTV1OW9kZ1plZDNnX2txNUlPNnk1LUJWcjA?oc=5",
+            "published_at": "2026-12-08 04:24:22 KST"
+          }
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "reason": "우주 탐사 및 위성 인터넷 사업 등 혁신적인 프로젝트 진행으로 주목받고 있음 (총 3건)",
+        "us_news_refs": [
+          5,
+          11,
+          26
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+            "title_ko": "Tesla 주가 하락, SpaceX 합병 논의 중단에도 '긍정적 측면' 있다는 분석",
+            "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+            "published_at": "2026-12-08 06:20:00 KST"
+          },
+          {
+            "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price - AP News",
+            "title_ko": "Tesla, SpaceX, 가격 합의 실패로 역사상 최대 합병 무산",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
+            "published_at": "2026-12-08 04:46:00 KST"
+          },
+          {
+            "title": "Why is Oil-Dri stock climbing today?",
+            "title_ko": "Oil-Dri 주가 오늘 상승 이유는?",
+            "url": "https://www.investing.com/news/stock-market-news/why-is-oildri-stock-climbing-today-93CH-5072026",
+            "published_at": "2026-12-08 07:17:04 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전과 관련 기업들의 성장이 국내 증시에서 주요 테마로 부상하고 있음 (총 7건)",
+        "kr_news_refs": [
+          1,
+          5,
+          9,
+          15,
+          32,
+          70,
+          71
+        ],
+        "related_news": [
+          {
+            "title": "[경제포커스] \"삼전닉스 이익 늘어난다... 조금만 더 참고 버티시길\" - 조선일보",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDEwQXRoZ19hVnNKUURnY1M5N0FSSGgwTnhTMEpuNWg5QnNMWXNvSmIzZEdwc1NoczU3QTJCSFJHN0gxLURxdlZwdnp3SXRyekJ2b2Q5ck5xM1lYT2VoMHZ3YmJYUUR6dy1ETTRMZ3oxekc2WUVSNHRXTWZmY1dQLVN5WGNwdDZpS2RteA?oc=5",
+            "published_at": "2026-12-08 06:49:19 KST"
+          },
+          {
+            "title": "샘 올트먼 \"AI 특이점 임박…기존 반도체 가치 달라질 수도\" [IT썰] - 머니투데이",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zQ1dXeDVFUkZ5VHNlY200NDZGamkxdk1xMG93QWpwTU41UDg3bmQtb2hIc0h1cGtjQmgzbm85U1FrX2UzWUc5TVVyZVVLUVNxLTBGckpoME9EZUlUVXQ2UFVlQzlRUWfSAWxBVV95cUxOdVpYdzdpZHdhcGNNRXdJZUItNGpPdW1kZUt1Q1BraHZvSlEyWDRSbnM4YzNOdzFITy1MRHQ3dnpkZ1VpWUZUSnREeGNsc2xSeUNHaEFQUkhoaUR5OGxJTWZsaHNyVzZ6c2tKWGc?oc=5",
+            "published_at": "2026-12-08 03:48:24 KST"
+          },
+          {
+            "title": "오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261208015600009",
+            "published_at": "2026-12-08 07:18:07 KST"
+          },
+          {
+            "title": "\"中연계 동남아 AI거점에 美자금 10조원 유입…공적연금도 투자\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261208012800071",
+            "published_at": "2026-12-08 07:09:24 KST"
+          },
+          {
+            "title": "피클이 불붙인 AI 에이전트 시장…토종·외산 5개사 격돌 예고",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261207132700017",
+            "published_at": "2026-12-08 06:30:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "reason": "글로벌 반도체 시장의 수요 회복 및 기술 혁신이 국내 관련 기업들의 주가에 긍정적인 영향을 미치고 있음 (총 5건)",
+        "kr_news_refs": [
+          1,
+          2,
+          5,
+          71,
+          73
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[경제포커스] \"삼전닉스 이익 늘어난다... 조금만 더 참고 버티시길\" - 조선일보",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDEwQXRoZ19hVnNKUURnY1M5N0FSSGgwTnhTMEpuNWg5QnNMWXNvSmIzZEdwc1NoczU3QTJCSFJHN0gxLURxdlZwdnp3SXRyekJ2b2Q5ck5xM1lYT2VoMHZ3YmJYUUR6dy1ETTRMZ3oxekc2WUVSNHRXTWZmY1dQLVN5WGNwdDZpS2RteA?oc=5",
+            "published_at": "2026-12-08 06:49:19 KST"
+          },
+          {
+            "title": "[뉴욕증시-1보] 엔비디아發 불안에 테슬라 쇼크까지…필리 4% 급락 - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91cG16VE9yb2MtdnVsRjhfcXFyX0ptUlFPbWNWVDV6RjlRTnE3bDBEQmI2RjhUR2g1QjBYdjlwNGI5eWVrVTcta2owbGtYVmhGMEVNbTFTNktKTFZfcTBtTW5MNkZoQjNIRGpmbVZXT3A?oc=5",
+            "published_at": "2026-12-08 06:07:48 KST"
+          },
+          {
+            "title": "샘 올트먼 \"AI 특이점 임박…기존 반도체 가치 달라질 수도\" [IT썰] - 머니투데이",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zQ1dXeDVFUkZ5VHNlY200NDZGamkxdk1xMG93QWpwTU41UDg3bmQtb2hIc0h1cGtjQmgzbm85U1FrX2UzWUc5TVVyZVVLUVNxLTBGckpoME9EZUlUVXQ2UFVlQzlRUWfSAWxBVV95cUxOdVpYdzdpZHdhcGNNRXdJZUItNGpPdW1kZUt1Q1BraHZvSlEyWDRSbnM4YzNOdzFITy1MRHQ3dnpkZ1VpWUZUSnREeGNsc2xSeUNHaEFQUkhoaUR5OGxJTWZsaHNyVzZ6c2tKWGc?oc=5",
+            "published_at": "2026-12-08 03:48:24 KST"
+          },
+          {
+            "title": "성장률 좋다좋다 하는데 왜 힘들지…반도체 뺐더니 3.9→1.6%됐다",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12228366",
+            "published_at": "2026-12-08 05:52:36 KST"
+          },
+          {
+            "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12228364",
+            "published_at": "2026-12-08 05:52:04 KST"
+          }
+        ]
+      },
+      {
+        "name": "가상자산",
+        "reason": "가상자산 시장의 변동성과 규제 동향에 대한 관심이 높아지고 있음 (총 3건)",
         "kr_news_refs": [
           8,
-          22
+          42,
+          50
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "황상연 한미약품 대표, 취임 9개월만에 자진 사퇴(종합)",
+            "title": "비트코인, 붕괴 후 급반등 롤러코스터…4만8000달러 문턱 - 머니투데이",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261207153551017",
-            "published_at": "2026-12-07 19:39:15 KST"
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyaXBEVGk1aG9YRmJsTWswN0xnZ09hdVR5eEdKaTRzTUpBZTFRMkdLdENhZTNLak1RbzdRZGEzLU55N3FfOV8xRHlQQ3E1a21rMTlGcHdSZHVyc1BCdVg0dlhtRjQ2NWRI0gFuQVVfeXFMTmw1MVBkanROOHhGLXEzRm1XNm96a25KNVV3VjFWV3Z6WTl6RndBd1dfOVE5YmJqTFpYWW1qVTE2NnFrS3hpN2VHdDIyT2NiMnZ2MnVYMmdGZXRfS1N1Rjg3ZzNqTG1Xa09udHF5b3c?oc=5",
+            "published_at": "2026-12-08 01:53:59 KST"
           },
           {
-            "title": "황상연 한미약품 대표, 취임 9개월만에 자진 사퇴",
+            "title": "가상자산 거래소 '양자 위협' 대응 속도…국내도 암호 전환 착수",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261207153500017",
-            "published_at": "2026-12-07 19:00:37 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261207138800002",
+            "published_at": "2026-12-08 06:13:01 KST"
+          },
+          {
+            "title": "비트코인 급락에 국내 거래대금 2.3배…김치프리미엄 연중 최고",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261207154700002",
+            "published_at": "2026-12-08 06:05:01 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Tesla",
+        "reason": "전기차 시장의 성장과 자율주행 기술 개발에 대한 기대감이 주가에 반영되고 있음 (총 4건)",
+        "kr_news_refs": [
+          2,
+          13,
+          22,
+          26,
+          33
+        ],
+        "related_news": [
+          {
+            "title": "[뉴욕증시-1보] 엔비디아發 불안에 테슬라 쇼크까지…필리 4% 급락 - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91cG16VE9yb2MtdnVsRjhfcXFyX0ptUlFPbWNWVDV6RjlRTnE3bDBEQmI2RjhUR2g1QjBYdjlwNGI5eWVrVTcta2owbGtYVmhGMEVNbTFTNktKTFZfcTBtTW5MNkZoQjNIRGpmbVZXT3A?oc=5",
+            "published_at": "2026-12-08 06:07:48 KST"
+          },
+          {
+            "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10.4%↓(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261208010751072",
+            "published_at": "2026-12-08 07:14:50 KST"
+          },
+          {
+            "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 8일)",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/society/12228103",
+            "published_at": "2026-12-08 07:00:00 KST"
+          },
+          {
+            "title": "테슬라·스페이스X 합병 무산…4천조원대 '머스크 제국' 제동(종합2보)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261207163852009",
+            "published_at": "2026-12-08 06:41:44 KST"
+          },
+          {
+            "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10%↓",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261208010700072",
+            "published_at": "2026-12-08 06:27:51 KST"
           }
         ]
       },
       {
-        "name": "LG에너지솔루션",
-        "reason": "LG에너지솔루션은 2차전지 섹터에서 사이버 보안 관련 이슈와 함께 언급되었습니다 (총 2건).",
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 증가와 기술 리더십을 바탕으로 국내 증시에서도 주목받고 있음 (총 3건)",
         "kr_news_refs": [
-          24,
-          28
+          2,
+          9,
+          13,
+          74,
+          93,
+          94
         ],
-        "_weak_signal": true,
         "related_news": [
           {
-            "title": "국가수사본부, LG에너지솔루션 '사이버 공격' 내사 착수",
+            "title": "[뉴욕증시-1보] 엔비디아發 불안에 테슬라 쇼크까지…필리 4% 급락 - 연합인포맥스",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261207156300004",
-            "published_at": "2026-12-07 18:55:46 KST"
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91cG16VE9yb2MtdnVsRjhfcXFyX0ptUlFPbWNWVDV6RjlRTnE3bDBEQmI2RjhUR2g1QjBYdjlwNGI5eWVrVTcta2owbGtYVmhGMEVNbTFTNktKTFZfcTBtTW5MNkZoQjNIRGpmbVZXT3A?oc=5",
+            "published_at": "2026-12-08 06:07:48 KST"
           },
           {
-            "title": "사이버 테러에 LG엔솔 모든 공장 멈췄다…하루 피해 650억 추산",
+            "title": "오픈AI·MS·엔비디아, AI에이전트간 데이터 호환 연합",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12228168",
-            "published_at": "2026-12-07 18:48:07 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261208015600009",
+            "published_at": "2026-12-08 07:18:07 KST"
+          },
+          {
+            "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10.4%↓(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261208010751072",
+            "published_at": "2026-12-08 07:14:50 KST"
+          },
+          {
+            "title": "“벌어준게 얼마인데, 일탈 한번 봐줍시다”…서학개미 순매수 1위로",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12228363",
+            "published_at": "2026-12-08 05:51:13 KST"
+          },
+          {
+            "title": "엔비디아, 창사 33년 만에 '최고준법감시책임자' 채용절차 착수",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261208006300091",
+            "published_at": "2026-12-08 04:37:36 KST"
           }
         ]
       },
       {
-        "name": "코오롱티슈진",
-        "reason": "코오롱티슈진은 바이오 섹터 내에서 임상 및 규제 관련 뉴스로 주목받았습니다 (총 2건).",
+        "name": "삼성전자",
+        "reason": "메모리 반도체 시장 회복 및 신규 기술 투자에 대한 기대감으로 주목받고 있음 (총 3건)",
         "kr_news_refs": [
-          47,
-          57
+          1,
+          73,
+          94
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "코오롱티슈진 ‘인보사’ 美 임상 3상 2건 모두 유효성 입증 실패",
+            "title": "[경제포커스] \"삼전닉스 이익 늘어난다... 조금만 더 참고 버티시길\" - 조선일보",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/it/12228155",
-            "published_at": "2026-12-07 18:24:22 KST"
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDEwQXRoZ19hVnNKUURnY1M5N0FSSGgwTnhTMEpuNWg5QnNMWXNvSmIzZEdwc1NoczU3QTJCSFJHN0gxLURxdlZwdnp3SXRyekJ2b2Q5ck5xM1lYT2VoMHZ3YmJYUUR6dy1ETTRMZ3oxekc2WUVSNHRXTWZmY1dQLVN5WGNwdDZpS2RteA?oc=5",
+            "published_at": "2026-12-08 06:49:19 KST"
           },
           {
-            "title": "코오롱티슈진 TG-C, 美 임상 3상 두번째도 1차 지표 미충족",
+            "title": "‘대책없는 긍정왕’ 노무라마저…삼성전자 목표가 낮췄다",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261207152700017",
-            "published_at": "2026-12-07 18:04:38 KST"
+            "url": "https://www.mk.co.kr/news/stock/12228364",
+            "published_at": "2026-12-08 05:52:04 KST"
+          },
+          {
+            "title": "“엔비디아·삼전닉스, 나가 있어” … 내년 AI판 뒤집는다는 ‘추론 5대장’",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12228144",
+            "published_at": "2026-12-08 04:30:00 KST"
           }
         ]
       }
@@ -232,70 +459,32 @@
   "youtube": {
     "top3_sectors": [
       {
-        "name": "반도체",
-        "freq": 3,
-        "summary": "엔비디아 실적 발표 및 FOMC 결과에 따라 반도체 섹터의 향방이 결정될 수 있다는 분석이 있습니다. AI 기술 발전으로 인한 보안 시스템 교체 사이클에서 수혜를 볼 수 있는 종목들이 언급되었습니다.",
-        "refs": [
-          1,
-          3,
-          5
-        ],
-        "reason": "엔비디아 실적 발표 및 FOMC 결과에 따라 반도체 섹터의 향방이 결정될 수 있다는 분석이 있습니다. AI 기술 발전으로 인한 보안 시스템 교체 사이클에서 수혜를 볼 수 있는 종목들이 언급되었습니다.",
-        "related_videos": [
-          {
-            "title": "AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들",
-            "url": "https://www.youtube.com/watch?v=DiU9UPPbcgE",
-            "channel_name": "소수몽키",
-            "published_at": "2026-12-07 19:55:08 KST"
-          },
-          {
-            "title": "FOMC보다 걱정되는 엔비디아 분기보고서…숨죽인 증시, 12월 10일이 중요한 이유ㅣ홍선애, 박병창 MP파트너스 대표 [여의도 인사이트]",
-            "url": "https://www.youtube.com/watch?v=oSjjJcjti58",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-07 18:31:25 KST"
-          },
-          {
-            "title": "[12월 7일 마감시황] 오픈AI·엔비디아 악재에 흔들리는 삼전닉스, FOMC·브로드컴 실적 이후 반등의 실마리 찾을까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-            "url": "https://www.youtube.com/watch?v=IJdOqCx8F6Q",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-07 17:15:14 KST"
-          }
-        ]
-      },
-      {
         "name": "AI",
         "freq": 2,
-        "summary": "AI 기술 발전이 기존 보안 시스템을 무용지물로 만들 수 있다는 전망과 함께, AI 관련 보안 대교체 사이클의 수혜주에 대한 논의가 있었습니다. 또한, 오픈AI 관련 이슈가 증시에 영향을 미치는 요소로 언급되었습니다.",
+        "summary": "AI 기술 발전이 기존 보안 시스템을 무력화할 수 있다는 분석이 제시되었습니다. 이에 따라 AI 발 보안 대교체 사이클의 수혜주에 대한 관심이 언급되었습니다.",
         "refs": [
-          1,
-          5
+          4
         ],
-        "reason": "AI 기술 발전이 기존 보안 시스템을 무용지물로 만들 수 있다는 전망과 함께, AI 관련 보안 대교체 사이클의 수혜주에 대한 논의가 있었습니다. 또한, 오픈AI 관련 이슈가 증시에 영향을 미치는 요소로 언급되었습니다.",
+        "reason": "AI 기술 발전이 기존 보안 시스템을 무력화할 수 있다는 분석이 제시되었습니다. 이에 따라 AI 발 보안 대교체 사이클의 수혜주에 대한 관심이 언급되었습니다.",
         "related_videos": [
           {
             "title": "AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들",
             "url": "https://www.youtube.com/watch?v=DiU9UPPbcgE",
             "channel_name": "소수몽키",
             "published_at": "2026-12-07 19:55:08 KST"
-          },
-          {
-            "title": "[12월 7일 마감시황] 오픈AI·엔비디아 악재에 흔들리는 삼전닉스, FOMC·브로드컴 실적 이후 반등의 실마리 찾을까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-            "url": "https://www.youtube.com/watch?v=IJdOqCx8F6Q",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-07 17:15:14 KST"
           }
         ]
       },
       {
         "name": "부동산",
         "freq": 3,
-        "summary": "강남 지역 아파트 급매 속출 및 집값 하락 가능성에 대한 언급이 있었습니다. 또한, 서울의 핵심 지역(용산, 여의도, 성수 등)의 미래 가치에 대한 분석이 제시되었습니다.",
+        "summary": "강남 지역 아파트 급매물이 속출하며 폭락 가능성이 제기되었습니다. 또한, 향후 10년 뒤 서울 핵심 지역의 가치 상승 가능성과 함께, 집값이 내년부터 하락할 것이라는 전망이 나왔습니다.",
         "refs": [
-          4,
+          5,
           6,
           8
         ],
-        "reason": "강남 지역 아파트 급매 속출 및 집값 하락 가능성에 대한 언급이 있었습니다. 또한, 서울의 핵심 지역(용산, 여의도, 성수 등)의 미래 가치에 대한 분석이 제시되었습니다.",
+        "reason": "강남 지역 아파트 급매물이 속출하며 폭락 가능성이 제기되었습니다. 또한, 향후 10년 뒤 서울 핵심 지역의 가치 상승 가능성과 함께, 집값이 내년부터 하락할 것이라는 전망이 나왔습니다.",
         "related_videos": [
           {
             "title": "강남 아파트 폭락 급매 속출한다, 지금 절대 급하게 사지마라 (김효선 위원)",
@@ -316,66 +505,84 @@
             "published_at": "2026-12-06 19:00:39 KST"
           }
         ]
+      },
+      {
+        "name": "보안",
+        "freq": 1,
+        "summary": "AI 기술 발전으로 인해 기존 보안 시스템이 무용지물이 될 수 있다는 점이 지적되었습니다. 이는 보안 산업 전반에 걸친 대교체 사이클의 도래 가능성을 시사합니다.",
+        "refs": [
+          4
+        ],
+        "reason": "AI 기술 발전으로 인해 기존 보안 시스템이 무용지물이 될 수 있다는 점이 지적되었습니다. 이는 보안 산업 전반에 걸친 대교체 사이클의 도래 가능성을 시사합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들",
+            "url": "https://www.youtube.com/watch?v=DiU9UPPbcgE",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-07 19:55:08 KST"
+          }
+        ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "엔비디아",
+        "name": "테슬라",
         "freq": 2,
-        "summary": "엔비디아의 분기 보고서 발표가 증시의 중요한 변수로 작용할 수 있다는 분석이 있었습니다. 오픈AI 관련 악재와 함께 엔비디아의 실적이 삼전닉스(삼성전자, SK하이닉스)를 흔드는 요인으로 언급되었습니다.",
+        "summary": "테슬라와 스페이스X 간의 합병 논의가 중단되었다는 소식이 전해졌습니다. 이는 두 회사의 미래 전략 및 투자자들의 관심사에 영향을 미칠 수 있는 사안입니다.",
         "refs": [
-          3,
-          5
+          1,
+          2
         ],
-        "reason": "엔비디아의 분기 보고서 발표가 증시의 중요한 변수로 작용할 수 있다는 분석이 있었습니다. 오픈AI 관련 악재와 함께 엔비디아의 실적이 삼전닉스(삼성전자, SK하이닉스)를 흔드는 요인으로 언급되었습니다.",
+        "reason": "테슬라와 스페이스X 간의 합병 논의가 중단되었다는 소식이 전해졌습니다. 이는 두 회사의 미래 전략 및 투자자들의 관심사에 영향을 미칠 수 있는 사안입니다.",
         "related_videos": [
           {
-            "title": "FOMC보다 걱정되는 엔비디아 분기보고서…숨죽인 증시, 12월 10일이 중요한 이유ㅣ홍선애, 박병창 MP파트너스 대표 [여의도 인사이트]",
-            "url": "https://www.youtube.com/watch?v=oSjjJcjti58",
+            "title": "엔비디아, AI 개발 중단 논란 속 4일 연속 하락…테슬라, 스페이스X 합병 논의 중단 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=5nZsa8SPjpg",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-07 18:31:25 KST"
+            "published_at": "2026-12-08 07:08:15 KST"
           },
           {
-            "title": "[12월 7일 마감시황] 오픈AI·엔비디아 악재에 흔들리는 삼전닉스, FOMC·브로드컴 실적 이후 반등의 실마리 찾을까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-            "url": "https://www.youtube.com/watch?v=IJdOqCx8F6Q",
+            "title": "테슬라-스페이스X 합병 무산 | LG엔솔 하루 매출 1100억 날아가…사이버 공격에 초유의 셧다운 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=Hm9i8lo28y4",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-07 17:15:14 KST"
+            "published_at": "2026-12-08 05:29:39 KST"
           }
         ]
       },
       {
-        "name": "삼성전자",
+        "name": "엔비디아",
         "freq": 1,
-        "summary": "오픈AI 및 엔비디아 관련 악재로 인해 삼성전자 주가가 흔들릴 수 있다는 분석이 있었습니다. FOMC 및 브로드컴 실적 발표 이후 반등의 실마리를 찾을 수 있을지에 대한 관심이 나타났습니다.",
+        "summary": "엔비디아가 AI 개발 중단 논란 속에서 4일 연속 하락세를 보였다는 내용이 언급되었습니다. 이는 AI 기술 개발 및 관련 기업의 주가에 대한 시장의 반응을 보여줍니다.",
         "refs": [
-          5
+          1
         ],
-        "reason": "오픈AI 및 엔비디아 관련 악재로 인해 삼성전자 주가가 흔들릴 수 있다는 분석이 있었습니다. FOMC 및 브로드컴 실적 발표 이후 반등의 실마리를 찾을 수 있을지에 대한 관심이 나타났습니다.",
+        "reason": "엔비디아가 AI 개발 중단 논란 속에서 4일 연속 하락세를 보였다는 내용이 언급되었습니다. 이는 AI 기술 개발 및 관련 기업의 주가에 대한 시장의 반응을 보여줍니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "[12월 7일 마감시황] 오픈AI·엔비디아 악재에 흔들리는 삼전닉스, FOMC·브로드컴 실적 이후 반등의 실마리 찾을까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-            "url": "https://www.youtube.com/watch?v=IJdOqCx8F6Q",
+            "title": "엔비디아, AI 개발 중단 논란 속 4일 연속 하락…테슬라, 스페이스X 합병 논의 중단 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=5nZsa8SPjpg",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-07 17:15:14 KST"
+            "published_at": "2026-12-08 07:08:15 KST"
           }
         ]
       },
       {
-        "name": "SK하이닉스",
+        "name": "LG엔솔",
         "freq": 1,
-        "summary": "오픈AI 및 엔비디아 관련 악재로 인해 SK하이닉스 주가가 흔들릴 수 있다는 분석이 있었습니다. FOMC 및 브로드컴 실적 발표 이후 반등의 실마리를 찾을 수 있을지에 대한 관심이 나타났습니다.",
+        "summary": "LG엔솔이 사이버 공격으로 인한 초유의 셧다운 사태를 겪으며 하루 매출 1100억 원의 손실을 입었다는 내용이 보도되었습니다. 이는 기업의 운영 안정성과 사이버 보안의 중요성을 부각합니다.",
         "refs": [
-          5
+          2
         ],
-        "reason": "오픈AI 및 엔비디아 관련 악재로 인해 SK하이닉스 주가가 흔들릴 수 있다는 분석이 있었습니다. FOMC 및 브로드컴 실적 발표 이후 반등의 실마리를 찾을 수 있을지에 대한 관심이 나타났습니다.",
+        "reason": "LG엔솔이 사이버 공격으로 인한 초유의 셧다운 사태를 겪으며 하루 매출 1100억 원의 손실을 입었다는 내용이 보도되었습니다. 이는 기업의 운영 안정성과 사이버 보안의 중요성을 부각합니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "[12월 7일 마감시황] 오픈AI·엔비디아 악재에 흔들리는 삼전닉스, FOMC·브로드컴 실적 이후 반등의 실마리 찾을까?ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-            "url": "https://www.youtube.com/watch?v=IJdOqCx8F6Q",
+            "title": "테슬라-스페이스X 합병 무산 | LG엔솔 하루 매출 1100억 날아가…사이버 공격에 초유의 셧다운 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=Hm9i8lo28y4",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-07 17:15:14 KST"
+            "published_at": "2026-12-08 05:29:39 KST"
           }
         ]
       }
@@ -387,230 +594,80 @@
       "stocks": [
         {
           "name": "Nvidia",
-          "freq": 1
+          "freq": 4
         },
         {
-          "name": "Fevara",
-          "freq": 1
+          "name": "Tesla",
+          "freq": 2
         },
         {
-          "name": "Stabilus",
-          "freq": 1
+          "name": "SpaceX",
+          "freq": 3
         },
         {
-          "name": "Blue Origin",
-          "freq": 1
+          "name": "CoreWeave",
+          "freq": 3
         },
         {
-          "name": "Genmab",
-          "freq": 1
+          "name": "Eli Lilly",
+          "freq": 2
+        },
+        {
+          "name": "Accenture",
+          "freq": 2
+        },
+        {
+          "name": "Verizon",
+          "freq": 2
         },
         {
           "name": "Micron",
+          "freq": 2
+        },
+        {
+          "name": "Meta",
+          "freq": 2
+        },
+        {
+          "name": "Alphabet",
           "freq": 1
         },
         {
-          "name": "Halle Berry",
+          "name": "Intel",
           "freq": 1
         },
         {
-          "name": "Kanye West",
+          "name": "MasTec",
           "freq": 1
         },
         {
-          "name": "Warren Buffett",
+          "name": "Oil-Dri",
           "freq": 1
         },
         {
-          "name": "OpenAI",
+          "name": "USANA Health Sciences",
           "freq": 1
         },
         {
-          "name": "Anthropic",
-          "freq": 1
-        },
-        {
-          "name": "Goldman Sachs",
-          "freq": 1
-        },
-        {
-          "name": "Bernstein",
-          "freq": 1
-        },
-        {
-          "name": "DOJ",
-          "freq": 1
-        },
-        {
-          "name": "Alice Huang",
+          "name": "Alliance Laundry",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "Finance",
-          "freq": 3
-        },
-        {
           "name": "AI",
-          "freq": 1
-        },
-        {
-          "name": "India",
           "freq": 2
         },
         {
-          "name": "Real Estate",
-          "freq": 2
-        },
-        {
-          "name": "Quantum",
-          "freq": 1
-        },
-        {
-          "name": "Tech",
-          "freq": 1
-        },
-        {
-          "name": "Industrial",
-          "freq": 1
-        },
-        {
-          "name": "Auto",
-          "freq": 1
-        },
-        {
-          "name": "Space",
-          "freq": 1
-        },
-        {
-          "name": "Currency",
-          "freq": 1
-        },
-        {
-          "name": "Healthcare",
-          "freq": 1
-        },
-        {
-          "name": "Memory Chip",
-          "freq": 1
-        },
-        {
-          "name": "Alcohol",
-          "freq": 1
-        },
-        {
-          "name": "Encryption",
-          "freq": 1
-        },
-        {
-          "name": "Buyback",
-          "freq": 1
-        }
-      ]
-    },
-    "kr": {
-      "stocks": [
-        {
-          "name": "한미약품",
-          "freq": 2
-        },
-        {
-          "name": "LG에너지솔루션",
-          "freq": 2
-        },
-        {
-          "name": "코오롱티슈진",
-          "freq": 2
-        },
-        {
-          "name": "유진투자증권",
-          "freq": 2
-        },
-        {
-          "name": "다올투자증권",
-          "freq": 2
-        },
-        {
-          "name": "폴라리스AI",
-          "freq": 1
-        },
-        {
-          "name": "폴라리스세원",
-          "freq": 1
-        },
-        {
-          "name": "코오롱생명과학",
-          "freq": 1
-        },
-        {
-          "name": "삼성전자",
-          "freq": 1
-        },
-        {
-          "name": "SK하이닉스",
-          "freq": 1
-        },
-        {
-          "name": "SM",
-          "freq": 1
-        },
-        {
-          "name": "산업은행",
-          "freq": 1
-        },
-        {
-          "name": "파르나스호텔",
-          "freq": 1
-        },
-        {
-          "name": "FC서울",
-          "freq": 1
-        },
-        {
-          "name": "울산 HD",
-          "freq": 1
-        }
-      ],
-      "sectors": [
-        {
-          "name": "Legal",
-          "freq": 4
-        },
-        {
-          "name": "Finance",
-          "freq": 4
-        },
-        {
-          "name": "AI",
-          "freq": 1
-        },
-        {
-          "name": "Sports",
-          "freq": 2
-        },
-        {
-          "name": "Natural Disaster",
+          "name": "Tech Sector",
           "freq": 3
         },
         {
-          "name": "Investment Banking",
-          "freq": 3
-        },
-        {
-          "name": "Cybersecurity",
+          "name": "Cryptocurrency",
           "freq": 2
         },
         {
-          "name": "2차전지",
-          "freq": 2
-        },
-        {
-          "name": "바이오",
-          "freq": 2
-        },
-        {
-          "name": "Data Security",
+          "name": "Obesity Drug",
           "freq": 2
         },
         {
@@ -618,19 +675,169 @@
           "freq": 1
         },
         {
-          "name": "Real Estate",
+          "name": "Data Center",
+          "freq": 2
+        },
+        {
+          "name": "Gold",
+          "freq": 2
+        },
+        {
+          "name": "Weight Loss Drug",
           "freq": 1
         },
         {
-          "name": "Space",
+          "name": "Fiber-optic Broadband",
           "freq": 1
         },
         {
-          "name": "Retail",
+          "name": "Sneaker",
           "freq": 1
         },
         {
-          "name": "Automotive",
+          "name": "Trading",
+          "freq": 1
+        },
+        {
+          "name": "Precision Agriculture",
+          "freq": 1
+        },
+        {
+          "name": "Neocloud",
+          "freq": 1
+        },
+        {
+          "name": "Whiskey",
+          "freq": 1
+        },
+        {
+          "name": "Silver",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 3
+        },
+        {
+          "name": "Tesla",
+          "freq": 4
+        },
+        {
+          "name": "삼성전자",
+          "freq": 3
+        },
+        {
+          "name": "SK하이닉스",
+          "freq": 2
+        },
+        {
+          "name": "마이크론",
+          "freq": 2
+        },
+        {
+          "name": "한국유나이티드제약",
+          "freq": 1
+        },
+        {
+          "name": "코오롱티슈진",
+          "freq": 1
+        },
+        {
+          "name": "한화제약",
+          "freq": 1
+        },
+        {
+          "name": "우리홈쇼핑",
+          "freq": 1
+        },
+        {
+          "name": "이디야커피",
+          "freq": 1
+        },
+        {
+          "name": "신라젠",
+          "freq": 1
+        },
+        {
+          "name": "Broadcom",
+          "freq": 1
+        },
+        {
+          "name": "화웨이",
+          "freq": 1
+        },
+        {
+          "name": "텐센트",
+          "freq": 1
+        },
+        {
+          "name": "DJI",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 4
+        },
+        {
+          "name": "반도체",
+          "freq": 4
+        },
+        {
+          "name": "가상자산",
+          "freq": 3
+        },
+        {
+          "name": "로봇",
+          "freq": 2
+        },
+        {
+          "name": "메모리 반도체",
+          "freq": 2
+        },
+        {
+          "name": "회계",
+          "freq": 2
+        },
+        {
+          "name": "AI 에이전트",
+          "freq": 2
+        },
+        {
+          "name": "커피",
+          "freq": 2
+        },
+        {
+          "name": "PR",
+          "freq": 1
+        },
+        {
+          "name": "바이오",
+          "freq": 1
+        },
+        {
+          "name": "국제유가",
+          "freq": 1
+        },
+        {
+          "name": "제조업",
+          "freq": 1
+        },
+        {
+          "name": "농식품",
+          "freq": 1
+        },
+        {
+          "name": "철도",
+          "freq": 1
+        },
+        {
+          "name": "금융",
           "freq": 1
         }
       ]
