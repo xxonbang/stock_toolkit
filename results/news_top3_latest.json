@@ -1,137 +1,138 @@
 {
-  "generated_at": "2026-12-11 07:31 KST",
+  "generated_at": "2026-12-11 20:01 KST",
   "phase": 2,
   "us": {
     "top3_sectors": [
       {
-        "name": "Interest Rates",
-        "reason": "금리 변동성에 대한 시장의 관심이 지속되며 관련 뉴스가 다수 언급되었습니다 (총 7건).",
+        "name": "AI",
+        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 5건)",
         "us_news_refs": [
           1,
-          5,
-          17,
-          20,
-          37,
-          38,
+          2,
+          7,
+          8,
+          9,
+          10,
+          15,
+          24,
+          25,
+          26,
+          30,
+          33,
+          39,
+          40,
+          42,
+          43,
+          45,
+          47,
+          48,
+          50
+        ],
+        "related_news": [
+          {
+            "title": "Stock futures fall as AI funding fears ripple through global markets: Live updates - CNBC",
+            "title_ko": "주식 선물 하락, AI 자금 우려 확산",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ?oc=5",
+            "published_at": "2026-12-11 19:31:01 KST"
+          },
+          {
+            "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
+            "title_ko": "Anthropic, AI 위험 평가 높여, CEO는 기술 리더 비판",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+            "published_at": "2026-12-11 19:26:04 KST"
+          },
+          {
+            "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government - The New York Times",
+            "title_ko": "호주, 사이버 공격 확산에 몸살",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVk1TUtPaEFEcmY0NklsS1BHOTQ2Qkl3ZHVQM3VBMXM2T3NzcDFFR2FoRHhkbVhQV0R4RktMNmM2X0RhMmpua0VEMnRDVjk4T1dqQXRfZnF0N3RzNHNkeFNkTFJITV84eGhSb01SeVd1MnBKR0tscmRKMDJYaUtBbkF3?oc=5",
+            "published_at": "2026-12-11 15:29:28 KST"
+          },
+          {
+            "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - The Motley Fool",
+            "title_ko": "Nvidia 주식 1만 달러 투자, 10년 후 10만 달러 될까?",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTDhhTGhOcS1oWG9DMHVsWmwwNm5jSHR3eWo5eThNUnBBRExnNE1kd2pEUDJ2ZmRwako2R21Kd0JqR21BNVNiNEQ5MmlDOXJiUHVXclBKclJYYTE3c0ZOQ3NjM1NSdXFwejlkbU5ucEt2bktJXzhfUVlENEUtVWhWd3lrNDZtOHlmZEtZSHp2Z0J5dXhvaktVQm91VjNoaUlUMkpGeUl6LTFBMks1ZjV5VFYwN2hUeEg4cWtmVFE1WWZDNGZuTmxYc0JFcw?oc=5",
+            "published_at": "2026-12-11 15:07:02 KST"
+          },
+          {
+            "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
+            "title_ko": "주식 폭락, 채권 랠리, AI 우려 고조",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
+            "published_at": "2026-12-11 14:58:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Interest Rates",
+        "reason": "금리 변동성에 대한 시장의 관심이 지속되고 있음 (총 3건)",
+        "us_news_refs": [
+          1,
+          9,
+          36,
+          39,
+          42,
+          44
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Stock futures fall as AI funding fears ripple through global markets: Live updates - CNBC",
+            "title_ko": "주식 선물 하락, AI 자금 우려 확산",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ?oc=5",
+            "published_at": "2026-12-11 19:31:01 KST"
+          },
+          {
+            "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
+            "title_ko": "주식 폭락, 채권 랠리, AI 우려 고조",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
+            "published_at": "2026-12-11 14:58:00 KST"
+          },
+          {
+            "title": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates - Bloomberg.com",
+            "title_ko": "공급 충격 시대 인플레이션, 중앙은행 금리 인상 압박",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5",
+            "published_at": "2026-12-11 07:00:03 KST"
+          },
+          {
+            "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so. - MarketWatch",
+            "title_ko": "연준, 금리 인상 과했나? AI 부채, 신용 위험 신호",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWFBQZjhMeVZxaGU2UFR3WEFicWtlMUc3eGdvaWJyTnYzRFdycE8wWE9Sc2lQd2ZzVHQ5Q2k3dzVzZmFGZlE2cU9uYWZYcGJwVFZNWFBMQThpRHJ4MUJCV3BBc19BUzMzamdvQzdWUndaaVJaRVpUNWJJd0FaeklwVjNReUNGdndZTUlXb1hnckY0Nk1NT1JjQ0hWUDhKdG9zRUx0VVBhSS1PQkdIcl8tZWtvcmV1WTN4RURNQXJ2MV81cl9iemV0ME13?oc=5",
+            "published_at": "2026-12-11 06:39:00 KST"
+          },
+          {
+            "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries - Yahoo Finance",
+            "title_ko": "Nvidia 주식, 연준 매파적 태도, 자금 우려에 5% 하락",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5",
+            "published_at": "2026-12-11 06:11:35 KST"
+          }
+        ]
+      },
+      {
+        "name": "Inflation",
+        "reason": "인플레이션 관련 지표 및 논의가 시장의 주목을 받고 있음 (총 3건)",
+        "us_news_refs": [
+          9,
+          36,
           41
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes - WSJ",
-            "title_ko": "CPI 데이터로 Fed 금리 인상 확정 후 주식 시장 하락",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5",
-            "published_at": "2026-12-11 06:56:00 KST"
+            "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
+            "title_ko": "주식 폭락, 채권 랠리, AI 우려 고조",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
+            "published_at": "2026-12-11 14:58:00 KST"
           },
           {
-            "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board' - Fox Business",
-            "title_ko": "트럼프, 금리 인상 후 Fed 의장 질책: '그는 보드에 나서고 싶지 않다'",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGZJVjdUeURUaUdGOFZNU25rbVNXVXNfVk85WGZhYzNtN2ZHcVJTZkU0b1dmMkd6ang5YUlPNG5UbS0xbmx4Vl9uOG9EMEtiS3U2dHprQ0tCaFpDQzcybmcwcVJUMTdpU3ZlZF9IaGtDbEZWSHRiWnVxTTVMVThJUFlfcGhIVXdXb0ZaYUFtT2YwTXFEZ0wzYkRBSFRCUUlfQjAyZTRFaHUtRmVfQUZ5Y05R0gG3AUFVX3lxTE5uelZlM21WODJEN1dCVkNEa19OcGQzOFJvMHdvVkZuSkYweUt0ckhvRS1iOUFTbEZpeE1pTGQtblNHMGZ6VWtBZWtFcExaOFNiVUlmNDltLUF3SHowMTVPa3BUYXZwTU5tcU1vUXZNZDlFX3l3M2Y1NUYtVlE2cXJVTU1xdEhUMDdsTE8tX0dnaWpMWElOMHBWUnhVV2tMZU1fMWd1SHJwYml1N0dheWtBd2FGNWdYMA?oc=5",
-            "published_at": "2026-12-11 05:38:00 KST"
+            "title": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates - Bloomberg.com",
+            "title_ko": "공급 충격 시대 인플레이션, 중앙은행 금리 인상 압박",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5",
+            "published_at": "2026-12-11 07:00:03 KST"
           },
           {
-            "title": "Here's the inflation breakdown for November 2026 — in one chart - CNBC",
-            "title_ko": "2026년 11월 인플레이션 내역, 차트 하나로 보기",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZllmNTFTbE0xYmFNRFNEUWVfZ2ZMU2UyVnBNYTAzTk5FSFk1RGtFc0JFaGQ4VFpVaEh4YnFpRExoU0hLSEdXUUFuVWd0UG9WZjBoSUFWUjVlbFR3NzlDcmxEMnI4cUlSdEFheHlsM1Mtc2dHMUpabVdpUnJYRzNUTWdQQdIBiAFBVV95cUxQYUpBdUxlZlNmQnk0UUZRNFNRZksyNktXSWpVaGlMZjFWUWxYSncxUVhxdFdSUk8tYTgyTDBjZ0J2QVRVSmI1d0l6bGg1Y2pnV1o4RVVadVZzUXZDeThnbUY2ZHU0NTRmSkdjYWFfZFVZdjVLaWVwR2p0VndfbDJBT1RnYUtKLTZR?oc=5",
-            "published_at": "2026-12-11 01:46:10 KST"
-          },
-          {
-            "title": "Kevin Warsh’s Fed Defied White House Demands and Hiked Rates to 4.25%. Hours Later, November CPI Showed Rising Groceries and 3.7% Inflation Wiping Out 22%-Bracket Gains on 4.70% Treasuries - Yahoo Finance",
-            "title_ko": "Kevin Warsh의 Fed, 백악관 요구 무시하고 금리 4.25% 인상. 몇 시간 후 11월 CPI, 식료품 상승 및 3.7% 인플레이션으로 4.70% 국채 22% 수익률 상쇄",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGxoYTQzVmJHSUVFVjlvM1Z1T05qcF9wREVJZWNUdEQ3Nm5xT0ZWaEVtcDE2RTVnVFZPSmtYcFp1LWFHRW1iU1o2TDFoZkp4MzFHLXpKdDI3a0cyVUhQT29CbmpaOXItaXBpSlphaVNqRVExVm9tdDY3eVlEOC12TERXaldxeXNTUnluN2pucGx6MF9raXdVSA?oc=5",
-            "published_at": "2026-12-11 01:36:19 KST"
-          },
-          {
-            "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-            "title_ko": "Fed, 금리 너무 많이 올렸나? AI 부채 및 위험 신용 균열이 말해준다",
-            "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-            "published_at": "2026-12-11 06:39:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "AI",
-        "reason": "AI 기술 발전 및 관련 기업들의 움직임에 대한 뉴스가 꾸준히 보도되었습니다 (총 3건).",
-        "us_news_refs": [
-          1,
-          6,
-          8,
-          9,
-          36,
-          37,
-          38,
-          39,
-          40,
-          49
-        ],
-        "related_news": [
-          {
-            "title": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes - WSJ",
-            "title_ko": "CPI 데이터로 Fed 금리 인상 확정 후 주식 시장 하락",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5",
-            "published_at": "2026-12-11 06:56:00 KST"
-          },
-          {
-            "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
-            "title_ko": "Nvidia 지원 Nscale, 자금난으로 Anthropic 데이터센터 작업 중단",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-            "published_at": "2026-12-11 05:10:31 KST"
-          },
-          {
-            "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low - Yahoo Finance",
-            "title_ko": "Nvidia 하락에 월스트리트 1.5조 달러 증발",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
-            "published_at": "2026-12-11 03:52:26 KST"
-          },
-          {
-            "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans - WIRED",
-            "title_ko": "AI만이 '뉴럴리스'를 이해할 수 있다. 이는 인간에게 문제",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1S3JEM1Y4cENKS3VLandERVZUeFQ5NkFIWEVmeHpZSmxsbzJvanJrZVllZHJCX2FySUIxY1RKamxacTZ0NUgwOVJjNXgzbThEWnduOThDc3lhOGVmWEVzRmh2SlFjTzZReDVmZ0JqZGJmQWJxcHp5bDlhZ3YxQQ?oc=5",
-            "published_at": "2026-12-11 03:38:00 KST"
-          },
-          {
-            "title": "Fed warns AI cyberattacks are risk to financial system as states take unemployment systems offline - Fox News",
-            "title_ko": "Fed, AI 사이버 공격 금융 시스템 위험 경고, 주정부 실업 시스템 오프라인",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODdjT29adk5rcmEtQ3VzdXFVXzhJUGJFSzc5RmRxRkhRY29mX0VQLTdFeGUwZy1qOUpQb3JBUkpqd28wZzJic082OVpvdldFTWZfN1FaVEdaMUlxbWd5dmplYVhyZDRlRnJ0NnR3cUwyQ1NqS1NFM0VRSGlZUTVHR1RBSWRGdmtTS1Uw?oc=5",
-            "published_at": "2026-12-11 06:47:13 KST"
-          }
-        ]
-      },
-      {
-        "name": "Auto Industry",
-        "reason": "자동차 산업 관련 소식들이 언급되며 시장의 주목을 받았습니다 (총 3건).",
-        "us_news_refs": [
-          4,
-          14,
-          42,
-          45,
-          62
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "Michigan auto industry under pressure from China, Southern states - CNBC",
-            "title_ko": "미시간 자동차 산업, 중국 및 남부 주 압박에 직면",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2MWFreEp2a0RoYW9OcTNHVU0ybVpOR2NidnhkTEdPalAwQmd0dkVlQVpuVEhtRVB4SGkzTDBUX25TR2ZiQlVZRzVFS0NDSmt4RTlWZGRZbmU0a2hxQnBobDdMWnBJNDR3MjF6NzJTY1dUaGpnNE5pNEJ0d9IBgAFBVV95cUxQbUxiNk41ZFlkaDhoTEdWZy1qR3ctNThaMjZicWRZUUZ4NGRvMXJHak5iNEppLUdjZGZ1Qk1XSzZYY2hYbjZFQlBwYUJwMzl1S3VjX0wxSU5FUHZqdDJLVUwtR0RWV1VURVVERU9rUkI2VkFDdXVyc0x3ZUF4aXpURg?oc=5",
-            "published_at": "2026-12-11 06:00:01 KST"
-          },
-          {
-            "title": "Striking Maserati Tridente Concept Previews The Brand's V8-Powered Future - Jalopnik",
-            "title_ko": "클래식 마세라티 트리덴테 콘셉트, V8 엔진 미래 예고",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZVl3T0czbFN3X29kMVlVaHBUWlhsdS01X0ZsY0hLeTlfWWMyeFdRdnVSQVdqUW16dXZEaVlkSHIwX2dpNzJZWm9GaGxqZWN2amFQMmwxeE5DREswN1Q0clFaTUJxenpYVm1zRGZDMUlVREZKMlpsd3J6eTJKU0dhVnctWVRPV0xCOE9MNlVB?oc=5",
-            "published_at": "2026-12-11 02:52:44 KST"
-          },
-          {
-            "title": "Michigan auto industry under pressure from China, Southern states",
-            "title_ko": "미시간 자동차 산업, 중국 및 남부 주 압박에 직면",
-            "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-            "published_at": "2026-12-11 06:00:01 KST"
-          },
-          {
-            "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-            "title_ko": "Stellantis의 마세라티 턴어라운드 계획, 중국 제휴, 신제품, 두바이 섬 포함",
-            "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-            "published_at": "2026-12-11 05:17:50 KST"
+            "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices - WSJ",
+            "title_ko": "11월 인플레이션 3.7%, 가스 가격 하락 영향",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycFRUVk1PY3p2MmVldUxFWXo4dllDOUhCVW9meXFYSm0waFpuNlVUb3M4RzFjanJVZ0pieUdkYjc4RnUyWHdpSmVQVklUc3NtaktRem43aWIxQlh6UVBXVEZHN1p3VFFsdVh4TEo0Vy1pejN1djZOZFExTQ?oc=5",
+            "published_at": "2026-12-11 06:21:00 KST"
           }
         ]
       }
@@ -139,79 +140,103 @@
     "top3_stocks": [
       {
         "name": "Nvidia",
-        "reason": "AI 칩 수요와 데이터 센터 관련 뉴스가 지속적으로 언급되며 주목받고 있습니다 (총 10건).",
+        "reason": "AI 칩 수요 강세 및 관련 기술 발전으로 지속적인 주목을 받고 있음 (총 11건)",
         "us_news_refs": [
-          1,
-          2,
-          6,
           8,
-          11,
-          22,
-          38,
+          9,
+          10,
+          26,
+          33,
           39,
           40,
-          69
+          42,
+          43,
+          47,
+          50
         ],
         "related_news": [
           {
-            "title": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes - WSJ",
-            "title_ko": "CPI 데이터로 Fed 금리 인상 확정 후 주식 시장 하락",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5",
-            "published_at": "2026-12-11 06:56:00 KST"
+            "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade? - The Motley Fool",
+            "title_ko": "Nvidia 주식 1만 달러 투자, 10년 후 10만 달러 될까?",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTDhhTGhOcS1oWG9DMHVsWmwwNm5jSHR3eWo5eThNUnBBRExnNE1kd2pEUDJ2ZmRwako2R21Kd0JqR21BNVNiNEQ5MmlDOXJiUHVXclBKclJYYTE3c0ZOQ3NjM1NSdXFwejlkbU5ucEt2bktJXzhfUVlENEUtVWhWd3lrNDZtOHlmZEtZSHp2Z0J5dXhvaktVQm91VjNoaUlUMkpGeUl6LTFBMks1ZjV5VFYwN2hUeEg4cWtmVFE1WWZDNGZuTmxYc0JFcw?oc=5",
+            "published_at": "2026-12-11 15:07:02 KST"
           },
           {
-            "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling - The New York Times",
-            "title_ko": "Jensen Huang, Nvidia 칩 사업 밀수 방지 개편 약속",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5",
-            "published_at": "2026-12-11 06:53:02 KST"
+            "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
+            "title_ko": "주식 폭락, 채권 랠리, AI 우려 고조",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5",
+            "published_at": "2026-12-11 14:58:00 KST"
           },
           {
-            "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
-            "title_ko": "Nvidia 지원 Nscale, 자금난으로 Anthropic 데이터센터 작업 중단",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-            "published_at": "2026-12-11 05:10:31 KST"
+            "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion - Axios",
+            "title_ko": "젠슨 황, Nvidia 칩 전용 계획 공개",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5",
+            "published_at": "2026-12-11 14:41:45 KST"
           },
           {
-            "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low - Yahoo Finance",
-            "title_ko": "Nvidia 하락에 월스트리트 1.5조 달러 증발",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
-            "published_at": "2026-12-11 03:52:26 KST"
+            "title": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Sugges - Benzinga",
+            "title_ko": "Nvidia 연계 Megaspeed, 중국 사업가 활동 무관 주장",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVjFLelZQdnVqOHlqLUd2NlhiZEVhV0djN0thYVBIMGtuWWJSSXhIelVPVVN2SlJybWJVTkZ1aHhTbHlQRzlDMjVsZkZIWFh6SXBvZnBzUDBoekpnRTFKOEhJb1J6ekRLN0hvMV9OYUxKVUJOYnJmdTFfZ004SlFkb2pjSV9Ob1Y5?oc=5",
+            "published_at": "2026-12-11 11:07:10 KST"
           },
           {
-            "title": "NVIDIA Stocks Move Lower 0.53% as Delayed 10-Q Discloses SEC, DOJ and Commerce Probes - Yahoo Finance",
-            "title_ko": "NVIDIA 주식, SEC, DOJ, 상무부 조사 공개 후 0.53% 하락",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mREYzMjQtSHg0Vlp0dkdWYVlDYlpIQnJLRV81SDNZaHBkNzhPakVNQzZRdTFTejhTa283MTlnazh0MzNUSjJGdTlvREpZNENxWEV5RnpaQWpDS1JRQ2JpMmdwU25hb1BBa0tsejdYVVZ1aXVDd1UwRWlLS0Q?oc=5",
-            "published_at": "2026-12-11 03:10:00 KST"
+            "title": "Europe seeks to halt global US controls on AI hardware - Financial Times",
+            "title_ko": "유럽, AI 하드웨어에 대한 미국 통제 중단 모색",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZk9aTi1tQ0RRcHR6WjNyRUFLYjZJRWc3ZFBxZmtUTWFRbnE0dThVMHNicVVxVS1Fd0txcWxIZFgyY0ZXRXpWLU1hbWcyS3djdm1Xdmk2Z2JKcWlfQ09Rd1pzb05hUmk3QmhQcTdSN3hMVzkzemFzSlNwTFFEMGxGZXVGYUw?oc=5",
+            "published_at": "2026-12-11 09:20:29 KST"
           }
         ]
       },
       {
         "name": "Anthropic",
-        "reason": "AI 분야의 주요 기업으로, 관련 기술 및 투자 소식이 언급되었습니다 (총 3건).",
+        "reason": "AI 기술 발전 및 경쟁 구도 속에서 주목받는 기업 (총 2건)",
         "us_news_refs": [
-          6,
-          38,
-          49
+          2,
+          42,
+          50
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
-            "title_ko": "Nvidia 지원 Nscale, 자금난으로 Anthropic 데이터센터 작업 중단",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-            "published_at": "2026-12-11 05:10:31 KST"
+            "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
+            "title_ko": "Anthropic, AI 위험 평가 높여, CEO는 기술 리더 비판",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+            "published_at": "2026-12-11 19:26:04 KST"
           },
           {
-            "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-            "title_ko": "Nvidia 지원 Nscale, 데이터센터 건설 중단으로 446억 달러 AI 거래 위태로워져",
-            "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-            "published_at": "2026-12-11 06:28:00 KST"
+            "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries - Yahoo Finance",
+            "title_ko": "Nvidia 주식, 연준 매파적 태도, 자금 우려에 5% 하락",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5",
+            "published_at": "2026-12-11 06:11:35 KST"
           },
           {
-            "title": "Time's Person of the Year 2026 is Dario Amodei, the co-founder and CEO of AI company Anthropic - Yahoo",
-            "title_ko": "Time 올해의 인물 2026, AI 기업 Anthropic 공동 창립자 겸 CEO Dario Amodei",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXoxaGg5anQwRlc0Um5GT0xSOC1kSE9QUnlWeHhTa0ZxMHc1alZoX1l1NTFlbFMzdmZEcld1TzQ5ZWVBWDgzc1RvLWItdTZQVm1DenZXVE02WmFHX1NJTHBTQks3b19fU3IwVGhNT0JjYldMdy1sUE1WbVlHdV92NUxmVHBEdjlDNnNTVkZ5VFFJYnJHMDBfcG5NLTFJd3lzamZHSDQ2S3lWSWlrdmJ3V1RPS1RiQnNIMGxlVmFwTjRJWEJHX2FTUVl3ZmpTTVNwZXlMMGk3NHJQVkpDV2c?oc=5",
-            "published_at": "2026-12-11 00:11:37 KST"
+            "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ - The Guardian",
+            "title_ko": "타임지, Anthropic CEO 다리오 아모데이 '올해의 인물' 선정",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlqbFFQay1VSVY4eWtuY1NNdlZNVkFnV2o2YXpjR2Z2cldXeXFMOWM0RENUbnlXSW55ekZsOXNGX3phOXZWY0ZGZlEydzlPeGNiTkpZM1B2MDNSVk45V3JDajhqR1lYRzZPTnlwRWdWcDZLOWRyanQ5QTRRVTFGSkNzV0FvQXlLR0ZfSEdMMVFKTFBLNFVIZ043QmhFZw?oc=5",
+            "published_at": "2026-12-11 02:42:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Costco",
+        "reason": "소비 관련 지표 및 기업 실적 발표와 연관되어 언급됨 (총 2건)",
+        "us_news_refs": [
+          4,
+          31
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+            "title_ko": "월마트, Apple, Costco 투자자, 경기 침체 함정 경고",
+            "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+            "published_at": "2026-12-11 18:32:00 KST"
+          },
+          {
+            "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs - CNBC",
+            "title_ko": "Costco CEO, 기술 장애 속 패닉 구매로 매출 증가",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcDRuOEYtOTlWNjRnczRLZHZTVmRjTk5vb2poUXhzRS1EWFZJeDc2aFFXbkV1cE1NNVpTeTZiWGJudXpsSUJrdFIzbDRZTE44ZHFIMy1PQ1BDNFg0Y21uSmhpcmtnQ2MxTkp4aDZEMnFnNzBYaVp2ZkhWRDRnZVFwMFk5QjNnQUVleVc2dkdfQlduRTVaNER1MXMwcnY5TWcwQlA3aEdnY2s4VHZNbDIyZmM4Z05XMFVRSk1mc0N1R0Fnb0t5YWxlRjF30gHPAUFVX3lxTE5jNXBUbnNkRWFGbHY3clJmcHdfai1zZWdtaldNcXM3d0wyYnFWV1NqNEpldlk5bFpOUGJySGdCc29iQ0RLejRwZTBIanlJZDdVV3M3cVBuQXg5czNyeTQtZnZhQXVVTjY0MDlvZTdWVU9ERHFEbm9tcWF0NFZ6SFBnZWtITlQ4QnNUcWNSUENnX3RjU2RRUGtuUUpYVHpjYTNJZEFyX2RlUW5oWGdpWHJjczdGYzV3d3hIQ3hVTWU2ZU1kalpXTEhMeGtSNGtsSQ?oc=5",
+            "published_at": "2026-12-11 09:56:00 KST"
           }
         ]
       }
@@ -228,80 +253,175 @@
     "top3_sectors": [
       {
         "name": "AI",
-        "reason": "AI 기술에 대한 관심이 지속되며 관련 뉴스들이 꾸준히 언급되었습니다 (총 5건).",
+        "reason": "AI 기술 발전 및 관련 투자에 대한 관심이 지속되고 있음 (총 4건)",
         "kr_news_refs": [
+          3,
+          5,
           15,
-          16,
-          38,
-          55,
-          69
+          23,
+          30,
+          31,
+          32,
+          42,
+          45,
+          75
         ],
-        "_weak_signal": true,
         "related_news": [
           {
-            "title": "AI는 국경을 모른다…경쟁법은? [BKL 공정거래리포트]",
+            "title": "기술유출 신종 위협에 민 관 공동 대응 - 산업통상부",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12231017",
-            "published_at": "2026-12-11 07:00:00 KST"
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByYXh1SDhVNmpZZ3Y5ekdBNHBIMVg2X1JxQU9hUUY5X3BEUXI0RllOT1BLWHJMR2lOaDhzenY5QlpwWjJ5WGx4NmhZdXF6cGRBT1hpTFkzbG1uMVhNTmcwVVp2MlJLX1g4UkdzZURB?oc=5",
+            "published_at": "2026-12-11 18:33:04 KST"
           },
           {
-            "title": "서초구, 생명보험사회공헌재단과 'AI 마음건강 상담서비스' 맞손",
+            "title": "신라면세점, AI 에이전트 제한 조치…\"선제적 차단\" - 연합뉴스TV",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261211013400004",
-            "published_at": "2026-12-11 06:59:05 KST"
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hZlFxRXFHTFRPc29jSXlwV3BoLXZuRGtBZlRzc3Rpb2tFUXV5bTJ0bFhGSllZR2l0YkFlaE9jZ1lOeEVoTUUwUGVCWlpEcDh1TUxpWEFRRF9vNUg2QzdnLUhYQ1JrVlE?oc=5",
+            "published_at": "2026-12-11 18:01:00 KST"
           },
           {
-            "title": "[속보] 뉴욕증시, 고물가·긴축 우려에 일제히 약 3% 급락",
+            "title": "60조원 수주에도 공사 중단, 돈줄 마른 AI 데이터센터…산업 전반 ‘경고등’ - 경향신문",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/world/12231566",
-            "published_at": "2026-12-11 06:07:56 KST"
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yc0dXcnlaTExQc18xT3V3REF3REJzWFlSRHgtNmJvaFBnY0hOS3VNVGFJT2tObFBKeTlPZkp0T0dqaVNYTmhacWZGOVNRVk5MWUlvSmg5ODdyQQ?oc=5",
+            "published_at": "2026-12-11 15:33:00 KST"
           },
           {
-            "title": "100만명 방문 앞둔 서울청년센터…AI 사전상담 운영",
+            "title": "“화장품 만드는 회사 맞아?”…전 직원이 AI ‘열공’ 중인 뷰티셀렉션",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261210188000004",
-            "published_at": "2026-12-11 06:00:04 KST"
+            "url": "https://www.mk.co.kr/news/business/12232321",
+            "published_at": "2026-12-11 19:57:07 KST"
           },
           {
-            "title": "엔비디아, 해외 데이터센터 AI칩 공급 개편…소유권 갖고 통제",
+            "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261211006900091",
-            "published_at": "2026-12-11 05:51:43 KST"
+            "url": "https://www.mk.co.kr/news/world/12232318",
+            "published_at": "2026-12-11 19:31:25 KST"
           }
         ]
       },
       {
-        "name": "Finance",
-        "reason": "금융 시장 관련 뉴스가 언급되며 시장의 관심을 받았습니다 (총 3건).",
+        "name": "Energy",
+        "reason": "에너지 시장 동향 및 가격 변동성에 대한 분석이 이루어지고 있음 (총 3건)",
         "kr_news_refs": [
-          6,
-          11,
-          18
+          1,
+          4,
+          86,
+          87,
+          91
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "입시전문가 5인에게 듣는다…강남인강 '대입 정시전략' 무료공개",
+            "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원 - 대한민국 정책브리핑",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261211014300004",
-            "published_at": "2026-12-11 07:07:38 KST"
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnJPTGZ3dy0xcXh3SndBU08zR3J4U3QzMWcyczVQVzFvYkRncjhuYXB6ck14ckNCYlhONk9iTzBNZHJjeGlrQkdWdVhVZVlFckIzbzYtbHVXeGFzSVJGS3FtX0dlM0pFR2RYeS1NMmNDQV9hR0VlUWMybnVscnpCeUh1RDlVc213Z0E?oc=5",
+            "published_at": "2026-12-11 19:41:15 KST"
           },
           {
-            "title": "반백살에 9급 합격한 공무원의 하루…대전대덕구 유튜브 117만뷰",
+            "title": "(참고자료)산업부 장관, 한국자원경제학회 ‘에너지산업대상’ 수상 - 산업통상부",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261210086300063",
-            "published_at": "2026-12-11 07:00:04 KST"
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfWS1Ca1MwVjlyNHIyWk1ERmd5VmJxQkg4ZFhXSTFtV0xDa1F5bDhOa3N6TWRZb25EQTQ3V3Z6Q2wzNllSUTZCSzNTVkt5ckQ5T09WRm5FbUctc3RXTHJHaXhzekxtTUpNclAxdGhn?oc=5",
+            "published_at": "2026-12-11 18:23:01 KST"
           },
           {
-            "title": "출근길 ‘빙판’ 조심…곳곳에 비·눈, 짙은 안개까지",
+            "title": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12231612",
-            "published_at": "2026-12-11 06:52:24 KST"
+            "url": "https://www.mk.co.kr/news/economy/12232284",
+            "published_at": "2026-12-11 18:04:42 KST"
+          },
+          {
+            "title": "5개월만에 석유최고가격 인하… 휘발유 1724원·경유 1713원",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12232282",
+            "published_at": "2026-12-11 18:02:51 KST"
+          },
+          {
+            "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211137100003",
+            "published_at": "2026-12-11 18:00:02 KST"
           }
         ]
       }
     ],
-    "top3_stocks": [],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 및 반도체 산업의 핵심 기업으로서 한국 시장에서도 주목받고 있음 (총 2건)",
+        "kr_news_refs": [
+          11,
+          20,
+          26
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "젠슨 황 연봉 1달러로 삭감…2500억원 주식 보상 권리도 몰수 - 한겨레",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVU0JaMmZ3aXNtbUNFd2tUTkliMGZhaThLTXRlR1BUQk5JWlpnbjdDTEhHTXF1eHVtcFFiVC1kdGdvZmtmLUNyd3JzbnVEbnZwUU1jNElMM3hRUWNmb2VWVE56bjBCUEswQ1dYUEs0Yw?oc=5",
+            "published_at": "2026-12-11 16:09:00 KST"
+          },
+          {
+            "title": "‘개발비 3900억원’ 반도체 이송 기술 유출 혐의...前 로펌 대표 등 3명 재판행 - 조선일보",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM3QtOTFZNVVoWm1IMGNvVXlQT0xEVTctbVFxN09nWkYtQ3ZFM1p0S3pxWWowWS14YkJpdmlONkltaDg5dWJ5Mzh4eG5WMWtUdW8wX1g0cWhoRnJ3RlhsQmxGeExGRUROQjg5OTMtNldxVUpjZ1dBYXlKVmJLUTM4dTZOYWhyWEU?oc=5",
+            "published_at": "2026-12-11 14:18:00 KST"
+          },
+          {
+            "title": "교황 \"성직자 학대 침묵 안 돼\"…신고 당부",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211174400109",
+            "published_at": "2026-12-11 19:51:37 KST"
+          }
+        ]
+      },
+      {
+        "name": "한진칼",
+        "reason": "기업 지배구조 및 경영권 관련 이슈로 시장의 관심을 받고 있음 (총 2건)",
+        "kr_news_refs": [
+          2,
+          66
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "조원태, 호반 제치고 다시 한진칼 최대주주…0.36%p 앞서 - KBS 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xajJ3RUZmQlJQd01NYUUxZjJOQzBhc0xQLUhwcDNIZGZOM1RXbDVhMGUzeEtQLXFMNXZsN3hpc285bnlZMDdCZG56SlVrU1VYWU5xbmthUFM3V1U?oc=5",
+            "published_at": "2026-12-11 19:07:00 KST"
+          },
+          {
+            "title": "조원태, 호반 제치고 다시 한진칼 최대주주…0.36%p 앞서",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211163900003",
+            "published_at": "2026-12-11 18:19:51 KST"
+          }
+        ]
+      },
+      {
+        "name": "한국투자금융지주",
+        "reason": "금융 시장 동향 및 투자 전략과 관련하여 언급되고 있음 (총 2건)",
+        "kr_news_refs": [
+          19,
+          29
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "한투, 숙원사업 보험사 품는다…김남구 2년 구애 끝에 결실 - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zWDhhY21ROXVGbmhJRldjMHlEa3YxTC1nWlo4OFpHdnY0VnRxdFUxREFtZEplSkRqdXNZU0NkZ1llR3RKdWlZYUtFZ2F4R3hpLUFUN0gyTWVtaEJicU1La1BDZnctM1hWOW1VamZwbXo?oc=5",
+            "published_at": "2026-12-11 14:45:00 KST"
+          },
+          {
+            "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211109652008",
+            "published_at": "2026-12-11 19:38:26 KST"
+          }
+        ]
+      }
+    ],
     "outlook": {
       "sectors": [],
       "stocks": []
@@ -315,67 +435,72 @@
       {
         "name": "반도체",
         "freq": 3,
-        "summary": "마이크론의 급등이 국내 증시 수급에 영향을 미치며 삼성전자, SK하이닉스의 추가 상승 근거가 제시되었습니다. 다만, 반도체가 더 이상 주도주가 아니라는 의견도 존재합니다.",
+        "summary": "반도체 섹터가 과거 주도주였으나, 이제는 주도주가 아니라는 의견이 제시되었습니다. 다른 섹터로의 이동 및 기회 포착에 대한 언급이 있었습니다.",
         "refs": [
-          4,
-          5,
-          8
+          1,
+          7
         ],
-        "reason": "마이크론의 급등이 국내 증시 수급에 영향을 미치며 삼성전자, SK하이닉스의 추가 상승 근거가 제시되었습니다. 다만, 반도체가 더 이상 주도주가 아니라는 의견도 존재합니다.",
+        "reason": "반도체 섹터가 과거 주도주였으나, 이제는 주도주가 아니라는 의견이 제시되었습니다. 다른 섹터로의 이동 및 기회 포착에 대한 언급이 있었습니다.",
         "related_videos": [
           {
-            "title": "마이크론 11% 급등에 달라지는 국내증시 수급…삼전닉스의 추가 상승을 기대하는 근거ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=GiJl8Ks4hMA",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-10 21:00:36 KST"
+            "title": "'상승 각도' 가파른 주식은 따로 있습니다. 반도체만 보고 있으면 기회 놓칩니다 | 박세익, 백찬규 | 주식프리미어리그",
+            "url": "https://www.youtube.com/watch?v=g4qHfGim7Jg",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-11 20:00:30 KST"
           },
           {
             "title": "반도체는 이제 주도주가 아니다, 당장 '이 주식으로' 갈아타세요 (슈퍼개미 이정윤 세무사)",
             "url": "https://www.youtube.com/watch?v=DCi3cL6tofY",
             "channel_name": "김작가 TV",
             "published_at": "2026-12-10 21:00:25 KST"
-          },
-          {
-            "title": "삼성전자 1월 엄청난 일 터진다, 27년까지 정말 무섭게 오른다 (손정우 대표)",
-            "url": "https://www.youtube.com/watch?v=hs0yi3LFBCw",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-10 19:00:03 KST"
-          }
-        ]
-      },
-      {
-        "name": "로봇",
-        "freq": 1,
-        "summary": "삼성전자가 로봇 분야에 대규모 투자를 진행하며 관련 주식이 내년까지 높은 상승세를 보일 것이라는 전망이 나왔습니다.",
-        "refs": [
-          6
-        ],
-        "reason": "삼성전자가 로봇 분야에 대규모 투자를 진행하며 관련 주식이 내년까지 높은 상승세를 보일 것이라는 전망이 나왔습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "삼성전자 로봇에 돈 쏟아붓는다, '이 주식' 내년까지 무섭게 오른다 (손정우 대표)",
-            "url": "https://www.youtube.com/watch?v=kiwG83eTm0g",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-10 20:30:24 KST"
           }
         ]
       },
       {
         "name": "AI",
-        "freq": 1,
-        "summary": "최강 AI 비서 메타 '뮤즈'의 상륙 소식이 언급되었습니다.",
+        "freq": 2,
+        "summary": "AI 자금난 우려가 코스피 하락에 영향을 미쳤다는 분석이 있었습니다. 또한, AI 관련 신용 불안이 시장에 영향을 미친다는 언급이 있었습니다.",
         "refs": [
-          2
+          3,
+          4
         ],
-        "reason": "최강 AI 비서 메타 '뮤즈'의 상륙 소식이 언급되었습니다.",
-        "_weak_signal": true,
+        "reason": "AI 자금난 우려가 코스피 하락에 영향을 미쳤다는 분석이 있었습니다. 또한, AI 관련 신용 불안이 시장에 영향을 미친다는 언급이 있었습니다.",
         "related_videos": [
           {
-            "title": "이스라엘 네타냐후 실각…'참모총장 출신' 아이젠코트 연정 통과 | 최강 AI 비서 메타 '뮤즈' 상륙 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
-            "url": "https://www.youtube.com/watch?v=Q0nkeKC8zi4",
+            "title": "[26.12.11 오후 방송 전체보기] 다시 찾아온 코스피 매도 사이드카, AI 자금난 우려 영향…다음주 고비 넘길 전략은?",
+            "url": "https://www.youtube.com/watch?v=1m0oC7Qaf0Y",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-11 05:30:01 KST"
+            "published_at": "2026-12-11 19:14:01 KST"
+          },
+          {
+            "title": "AI 신용 불안에 무너진 코스피…내년 상반기 7,500선 전망을 유지하는 근거ㅣ홍선애, 이경민 대신증권 FICC 리서치 부장 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=M1gKVlUqAyY",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-11 18:09:14 KST"
+          }
+        ]
+      },
+      {
+        "name": "성장주",
+        "freq": 2,
+        "summary": "2027년 돈이 먼저 흘러갈 곳으로 상승 각도가 가파른 주식이 언급되었습니다. 또한, 2027년 주도주가 바뀔 것이며 특정 주식을 모아가면 큰 돈을 벌 수 있다는 의견이 있었습니다.",
+        "refs": [
+          1,
+          5
+        ],
+        "reason": "2027년 돈이 먼저 흘러갈 곳으로 상승 각도가 가파른 주식이 언급되었습니다. 또한, 2027년 주도주가 바뀔 것이며 특정 주식을 모아가면 큰 돈을 벌 수 있다는 의견이 있었습니다.",
+        "related_videos": [
+          {
+            "title": "'상승 각도' 가파른 주식은 따로 있습니다. 반도체만 보고 있으면 기회 놓칩니다 | 박세익, 백찬규 | 주식프리미어리그",
+            "url": "https://www.youtube.com/watch?v=g4qHfGim7Jg",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-11 20:00:30 KST"
+          },
+          {
+            "title": "2027년 주도주 완전히 바뀐다, '이 주식' 모아가면 큰돈 번다 (슈퍼개미 이정윤 세무사)",
+            "url": "https://www.youtube.com/watch?v=atEihnaPMBA",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-11 17:15:12 KST"
           }
         ]
       }
@@ -383,75 +508,19 @@
     "top3_stocks": [
       {
         "name": "삼성전자",
-        "freq": 4,
-        "summary": "삼성전자의 대규모 주식 발견, 마이크론 급등에 따른 수급 개선 기대, 로봇 사업 투자 집중, 그리고 2027년까지의 높은 상승 전망이 언급되었습니다.",
+        "freq": 1,
+        "summary": "삼성전자 248만주 발견에 대한 내용이 언급되었습니다.",
         "refs": [
-          3,
-          4,
-          6,
-          8
+          6
         ],
-        "reason": "삼성전자의 대규모 주식 발견, 마이크론 급등에 따른 수급 개선 기대, 로봇 사업 투자 집중, 그리고 2027년까지의 높은 상승 전망이 언급되었습니다.",
+        "reason": "삼성전자 248만주 발견에 대한 내용이 언급되었습니다.",
+        "_weak_signal": true,
         "related_videos": [
           {
             "title": "삼성전자 248만주 발견",
             "url": "https://www.youtube.com/watch?v=tX2guu7odzA",
             "channel_name": "슈카월드",
             "published_at": "2026-12-10 21:56:53 KST"
-          },
-          {
-            "title": "마이크론 11% 급등에 달라지는 국내증시 수급…삼전닉스의 추가 상승을 기대하는 근거ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=GiJl8Ks4hMA",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-10 21:00:36 KST"
-          },
-          {
-            "title": "삼성전자 로봇에 돈 쏟아붓는다, '이 주식' 내년까지 무섭게 오른다 (손정우 대표)",
-            "url": "https://www.youtube.com/watch?v=kiwG83eTm0g",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-10 20:30:24 KST"
-          },
-          {
-            "title": "삼성전자 1월 엄청난 일 터진다, 27년까지 정말 무섭게 오른다 (손정우 대표)",
-            "url": "https://www.youtube.com/watch?v=hs0yi3LFBCw",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-10 19:00:03 KST"
-          }
-        ]
-      },
-      {
-        "name": "SK하이닉스",
-        "freq": 1,
-        "summary": "마이크론의 11% 급등이 국내 증시 수급에 영향을 미치며 SK하이닉스의 추가 상승을 기대하는 근거가 제시되었습니다.",
-        "refs": [
-          4
-        ],
-        "reason": "마이크론의 11% 급등이 국내 증시 수급에 영향을 미치며 SK하이닉스의 추가 상승을 기대하는 근거가 제시되었습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "마이크론 11% 급등에 달라지는 국내증시 수급…삼전닉스의 추가 상승을 기대하는 근거ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=GiJl8Ks4hMA",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-10 21:00:36 KST"
-          }
-        ]
-      },
-      {
-        "name": "Nvidia",
-        "freq": 1,
-        "summary": "마이크론의 급등과 관련하여 언급되었으며, 이는 국내 증시 수급에 영향을 미치는 요인으로 분석되었습니다.",
-        "refs": [
-          4
-        ],
-        "reason": "마이크론의 급등과 관련하여 언급되었으며, 이는 국내 증시 수급에 영향을 미치는 요인으로 분석되었습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "마이크론 11% 급등에 달라지는 국내증시 수급…삼전닉스의 추가 상승을 기대하는 근거ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=GiJl8Ks4hMA",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-10 21:00:36 KST"
           }
         ]
       }
@@ -470,89 +539,109 @@
           "freq": 2
         },
         {
-          "name": "IBM",
+          "name": "Costco",
           "freq": 2
         },
         {
-          "name": "Maserati",
+          "name": "Megaspeed",
           "freq": 2
         },
         {
-          "name": "Nestlé",
-          "freq": 2
+          "name": "Apple",
+          "freq": 1
         },
         {
-          "name": "Birkenstock",
-          "freq": 2
+          "name": "Walmart",
+          "freq": 1
+        },
+        {
+          "name": "In-N-Out Burger",
+          "freq": 1
+        },
+        {
+          "name": "Brinker Int’l",
+          "freq": 1
+        },
+        {
+          "name": "Humana",
+          "freq": 1
+        },
+        {
+          "name": "WhiteHawk Minerals",
+          "freq": 1
         },
         {
           "name": "Tesla",
           "freq": 1
         },
         {
-          "name": "JBS",
+          "name": "Kroger",
           "freq": 1
         },
         {
-          "name": "National Beef",
+          "name": "Roblox",
           "freq": 1
         },
         {
-          "name": "Cahill Gordon",
+          "name": "AppLovin",
           "freq": 1
         },
         {
-          "name": "Hogan Lovells",
-          "freq": 1
-        },
-        {
-          "name": "Vanda",
-          "freq": 1
-        },
-        {
-          "name": "Bausch Health",
-          "freq": 1
-        },
-        {
-          "name": "Caterpillar",
-          "freq": 1
-        },
-        {
-          "name": "Skydance",
+          "name": "Principal Financial",
           "freq": 1
         }
       ],
       "sectors": [
         {
           "name": "AI",
-          "freq": 3
+          "freq": 5
         },
         {
           "name": "Interest Rates",
-          "freq": 7
+          "freq": 3
         },
         {
           "name": "Cybersecurity",
           "freq": 2
         },
         {
-          "name": "Auto Industry",
+          "name": "Inflation",
           "freq": 3
         },
         {
-          "name": "Data Centers",
-          "freq": 3
-        },
-        {
-          "name": "Cyberattacks",
-          "freq": 3
-        },
-        {
-          "name": "Biotechnology",
+          "name": "Chips",
           "freq": 2
         },
         {
+          "name": "Banking",
+          "freq": 2
+        },
+        {
+          "name": "Data Centers",
+          "freq": 2
+        },
+        {
+          "name": "Hemp",
+          "freq": 1
+        },
+        {
+          "name": "Oil",
+          "freq": 1
+        },
+        {
+          "name": "Neoclouds",
+          "freq": 1
+        },
+        {
           "name": "Quantum Computing",
+          "freq": 1
+        },
+        {
+          "name": "EVs",
+          "freq": 1
+        },
+        {
+          "name": "Marijuana Banking",
           "freq": 1
         },
         {
@@ -560,27 +649,7 @@
           "freq": 1
         },
         {
-          "name": "Banking",
-          "freq": 1
-        },
-        {
-          "name": "Retail",
-          "freq": 1
-        },
-        {
-          "name": "Law Firms",
-          "freq": 1
-        },
-        {
-          "name": "Hemp Industry",
-          "freq": 1
-        },
-        {
-          "name": "GLP-1 Drugs",
-          "freq": 1
-        },
-        {
-          "name": "Film Production",
+          "name": "Automotive",
           "freq": 1
         }
       ]
@@ -588,7 +657,51 @@
     "kr": {
       "stocks": [
         {
-          "name": "삼성전자",
+          "name": "Nvidia",
+          "freq": 2
+        },
+        {
+          "name": "한진칼",
+          "freq": 2
+        },
+        {
+          "name": "한국투자금융지주",
+          "freq": 2
+        },
+        {
+          "name": "대한항공",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차",
+          "freq": 1
+        },
+        {
+          "name": "CU",
+          "freq": 1
+        },
+        {
+          "name": "BGF리테일",
+          "freq": 1
+        },
+        {
+          "name": "콜대원",
+          "freq": 1
+        },
+        {
+          "name": "대원제약",
+          "freq": 1
+        },
+        {
+          "name": "금호타이어",
+          "freq": 1
+        },
+        {
+          "name": "HLB제약",
+          "freq": 1
+        },
+        {
+          "name": "동아제약",
           "freq": 1
         },
         {
@@ -596,77 +709,73 @@
           "freq": 1
         },
         {
-          "name": "셀틱",
+          "name": "삼성전자",
           "freq": 1
         },
         {
-          "name": "강원랜드",
-          "freq": 1
-        },
-        {
-          "name": "한화갤러리아",
+          "name": "세메스",
           "freq": 1
         }
       ],
       "sectors": [
         {
           "name": "AI",
-          "freq": 2
-        },
-        {
-          "name": "Finance",
-          "freq": 2
-        },
-        {
-          "name": "Automotive",
-          "freq": 2
+          "freq": 4
         },
         {
           "name": "반도체",
           "freq": 1
         },
         {
-          "name": "International Relations",
+          "name": "Energy",
+          "freq": 3
+        },
+        {
+          "name": "개인정보 유출",
+          "freq": 3
+        },
+        {
+          "name": "기술유출",
           "freq": 2
         },
         {
-          "name": "Aviation",
+          "name": "데이터센터",
+          "freq": 2
+        },
+        {
+          "name": "보험",
+          "freq": 2
+        },
+        {
+          "name": "원자력",
           "freq": 1
         },
         {
-          "name": "Real Estate",
+          "name": "금",
           "freq": 1
         },
         {
-          "name": "Logistics",
+          "name": "디지털 광고",
           "freq": 1
         },
         {
-          "name": "Biotechnology",
+          "name": "메모리 반도체",
           "freq": 1
         },
         {
-          "name": "방산",
+          "name": "고정밀 지도",
           "freq": 1
         },
         {
-          "name": "Energy",
+          "name": "가상자산",
           "freq": 1
         },
         {
-          "name": "Hemp",
+          "name": "정비사업",
           "freq": 1
         },
         {
-          "name": "Design",
-          "freq": 1
-        },
-        {
-          "name": "Public Safety",
-          "freq": 1
-        },
-        {
-          "name": "Winter Preparedness",
+          "name": "중국차",
           "freq": 1
         }
       ]
