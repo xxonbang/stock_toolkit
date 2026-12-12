@@ -1,0 +1,694 @@
+{
+  "generated_at": "2026-12-12 20:01 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [],
+    "top3_stocks": [
+      {
+        "name": "Principal Financial",
+        "reason": "실적 발표와 관련된 뉴스가 2건 보도되어 주목받았습니다 (총 2건).",
+        "us_news_refs": [
+          11,
+          21
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+            "title_ko": "Principal Financial 주가 급락, 월스트리트, 수천 명 직원 401(k) 계획 접근 불가 사이버 사고 인지",
+            "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+            "published_at": "2026-12-12 07:23:00 KST"
+          },
+          {
+            "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+            "title_ko": "Principal 장애: American Express, McCormick, 401(k) 제공업체로 인한 지속적 혼란 경고",
+            "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+            "published_at": "2026-12-12 06:41:41 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 25
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "프로농구",
+        "reason": "정관장, 소노 등 프로농구 관련 기업들의 소식이 다수 보도되었습니다 (총 5건).",
+        "kr_news_refs": [
+          9,
+          11,
+          14,
+          52,
+          64
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "프로농구 정관장, 유소년 연고지명 선수 임주완·나현준 선발",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212044300007",
+            "published_at": "2026-12-12 18:49:03 KST"
+          },
+          {
+            "title": "프로농구 선두 정관장, 소노 꺾고 3연승…5명 두 자릿수 득점(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212039251007",
+            "published_at": "2026-12-12 18:40:02 KST"
+          },
+          {
+            "title": "[프로농구 중간순위] 12일",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212043900007",
+            "published_at": "2026-12-12 18:28:25 KST"
+          },
+          {
+            "title": "프로농구 정관장, 소노 꺾고 3연승…5명이 두 자릿수 득점",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212039200007",
+            "published_at": "2026-12-12 16:40:54 KST"
+          },
+          {
+            "title": "[프로농구 안양전적] 정관장 81-76 소노",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212038200007",
+            "published_at": "2026-12-12 16:15:26 KST"
+          }
+        ]
+      },
+      {
+        "name": "프로축구",
+        "reason": "광주FC, 서울 이랜드 등 프로축구 관련 팀들의 소식이 주목받았습니다 (총 5건).",
+        "kr_news_refs": [
+          6,
+          8,
+          28,
+          50,
+          54
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "'승격 눈앞서 또 눈물' 서울E 김도균 감독 \"더 발전해야\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212045900007",
+            "published_at": "2026-12-12 19:28:26 KST"
+          },
+          {
+            "title": "'K리그1 잔류 결승골'…친정 울리고 광주 구한 아이데일",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212044500007",
+            "published_at": "2026-12-12 18:59:48 KST"
+          },
+          {
+            "title": "극적 잔류 광주 초보감독 이정규 \"정말 힘들었다…아직도 죄송\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212042500007",
+            "published_at": "2026-12-12 18:01:26 KST"
+          },
+          {
+            "title": "광주, 창단 첫 승격 노린 서울E에 2-1 극적 역전승…K리그1 잔류",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212039300007",
+            "published_at": "2026-12-12 16:43:35 KST"
+          },
+          {
+            "title": "[프로축구 승강PO 광주전적] 광주 2-1 서울E",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212039400007",
+            "published_at": "2026-12-12 16:37:42 KST"
+          }
+        ]
+      },
+      {
+        "name": "여자농구",
+        "reason": "우리은행, 하나은행 등 여자농구 관련 소식이 다수 보도되었습니다 (총 5건).",
+        "kr_news_refs": [
+          21,
+          24,
+          67,
+          70,
+          89
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "김단비 여자농구 역대 최다 득점 2위…우리은행, 하나은행 제압(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212037951007",
+            "published_at": "2026-12-12 18:14:14 KST"
+          },
+          {
+            "title": "[여자농구 중간순위] 12일",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212042800007",
+            "published_at": "2026-12-12 18:06:09 KST"
+          },
+          {
+            "title": "여자농구 우리은행, 김단비·강이슬 앞세워 하나은행 제압",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212037900007",
+            "published_at": "2026-12-12 16:09:15 KST"
+          },
+          {
+            "title": "[여자농구 부천전적] 우리은행 63-54 하나은행",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212037500007",
+            "published_at": "2026-12-12 15:54:14 KST"
+          },
+          {
+            "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212033451030",
+            "published_at": "2026-12-12 14:55:10 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "정관장",
+        "reason": "프로농구 관련 소식과 함께 정관장에 대한 뉴스가 3건 보도되었습니다 (총 3건).",
+        "kr_news_refs": [
+          9,
+          11,
+          52,
+          64
+        ],
+        "related_news": [
+          {
+            "title": "프로농구 정관장, 유소년 연고지명 선수 임주완·나현준 선발",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212044300007",
+            "published_at": "2026-12-12 18:49:03 KST"
+          },
+          {
+            "title": "프로농구 선두 정관장, 소노 꺾고 3연승…5명 두 자릿수 득점(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212039251007",
+            "published_at": "2026-12-12 18:40:02 KST"
+          },
+          {
+            "title": "프로농구 정관장, 소노 꺾고 3연승…5명이 두 자릿수 득점",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212039200007",
+            "published_at": "2026-12-12 16:40:54 KST"
+          },
+          {
+            "title": "[프로농구 안양전적] 정관장 81-76 소노",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212038200007",
+            "published_at": "2026-12-12 16:15:26 KST"
+          }
+        ]
+      },
+      {
+        "name": "광주FC",
+        "reason": "프로축구 시즌 관련 소식으로 광주FC에 대한 뉴스가 3건 보도되었습니다 (총 3건).",
+        "kr_news_refs": [
+          8,
+          28,
+          50,
+          54
+        ],
+        "related_news": [
+          {
+            "title": "'K리그1 잔류 결승골'…친정 울리고 광주 구한 아이데일",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212044500007",
+            "published_at": "2026-12-12 18:59:48 KST"
+          },
+          {
+            "title": "극적 잔류 광주 초보감독 이정규 \"정말 힘들었다…아직도 죄송\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212042500007",
+            "published_at": "2026-12-12 18:01:26 KST"
+          },
+          {
+            "title": "광주, 창단 첫 승격 노린 서울E에 2-1 극적 역전승…K리그1 잔류",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212039300007",
+            "published_at": "2026-12-12 16:43:35 KST"
+          },
+          {
+            "title": "[프로축구 승강PO 광주전적] 광주 2-1 서울E",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212039400007",
+            "published_at": "2026-12-12 16:37:42 KST"
+          }
+        ]
+      },
+      {
+        "name": "풀무원",
+        "reason": "개인정보 유출 이슈와 연관된 풀무원에 대한 뉴스가 3건 보도되었습니다 (총 3건).",
+        "kr_news_refs": [
+          47,
+          63,
+          89,
+          92
+        ],
+        "related_news": [
+          {
+            "title": "“택배 받으려 적어둔 현관 비번까지 털렸다”…당장 관리사무소 달려가야 하는 이유",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/it/12232679",
+            "published_at": "2026-12-12 16:54:39 KST"
+          },
+          {
+            "title": "[속보] 풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12232673",
+            "published_at": "2026-12-12 16:16:22 KST"
+          },
+          {
+            "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212033451030",
+            "published_at": "2026-12-12 14:55:10 KST"
+          },
+          {
+            "title": "공동현관 비밀번호까지 털렸다…풀무원, 개인정보 유출 사고",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12232632",
+            "published_at": "2026-12-12 14:49:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "부동산",
+        "freq": 3,
+        "summary": "서울 아파트 월세 급등 및 2027년 전월세 대란 가능성이 언급되었습니다. 또한, 주택 구매 시 고려해야 할 사항으로 구축 vs 신축에 대한 분석이 제시되었습니다.",
+        "refs": [
+          1,
+          5,
+          9
+        ],
+        "reason": "서울 아파트 월세 급등 및 2027년 전월세 대란 가능성이 언급되었습니다. 또한, 주택 구매 시 고려해야 할 사항으로 구축 vs 신축에 대한 분석이 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "서울 아파트 월세 15% 폭등했다, 2027년 전월세 대란 시작된다 (고미연 대표)",
+            "url": "https://www.youtube.com/watch?v=bVSqWvGNkrg",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-12 19:30:36 KST"
+          },
+          {
+            "title": "지금 집 사려고 하는 분들, 이것만 기억하세요 | 김학렬 소장 [주말인터뷰]",
+            "url": "https://www.youtube.com/watch?v=no0mlD-_7oE",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 13:00:31 KST"
+          },
+          {
+            "title": "'생존매수' 열풍의 결과 급등한 지역들",
+            "url": "https://www.youtube.com/watch?v=VSQ0z7HI9cs",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-10 19:02:10 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 3,
+        "summary": "삼성전자와 SK하이닉스 관련 투자자들의 주의가 요구되며, 반도체 고점론에 대한 전문가의 진단이 포함되었습니다. AI 기술 발전과 연관된 반도체 산업의 중요성이 시사되었습니다.",
+        "refs": [
+          2,
+          6,
+          8
+        ],
+        "reason": "삼성전자와 SK하이닉스 관련 투자자들의 주의가 요구되며, 반도체 고점론에 대한 전문가의 진단이 포함되었습니다. AI 기술 발전과 연관된 반도체 산업의 중요성이 시사되었습니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 물린 분들 꼭 보세요, 곧 엄청난 폭탄 발표 터진다 (이창훈 단장 풀버전)",
+            "url": "https://www.youtube.com/watch?v=Kj_JCnpKoSs",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-12 18:30:39 KST"
+          },
+          {
+            "title": "흔들리는 삼전닉스, 반도체 고점론에 대한 전문가의 진단 | 노근창 세미콘리서치랩 대표  [김장열의 칩썰]",
+            "url": "https://www.youtube.com/watch?v=e4nYDMrF8dg",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 11:00:24 KST"
+          },
+          {
+            "title": "삼성전자 248만주 발견",
+            "url": "https://www.youtube.com/watch?v=tX2guu7odzA",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-10 21:56:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "freq": 1,
+        "summary": "인간의 생각까지 읽는 AI의 놀라운 진화에 대한 내용이 다루어졌습니다. AI 기술 발전과 관련된 숨은 수혜주에 대한 언급이 있었습니다.",
+        "refs": [
+          4,
+          10
+        ],
+        "reason": "인간의 생각까지 읽는 AI의 놀라운 진화에 대한 내용이 다루어졌습니다. AI 기술 발전과 관련된 숨은 수혜주에 대한 언급이 있었습니다.",
+        "related_videos": [
+          {
+            "title": "이제 사람의 생각까지 읽는다? 인간을 복제하는 AI의 놀라운 진화 | 최인수 엠브레인 대표 [주말인터뷰]",
+            "url": "https://www.youtube.com/watch?v=wdVTyZHi0Zc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 15:00:21 KST"
+          },
+          {
+            "title": "빌게이츠가 쇼크 시점까지 찍었다? 섬뜩한 경고의 숨은 수혜주들",
+            "url": "https://www.youtube.com/watch?v=P_W08C0kiOc",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-08 20:31:12 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 3,
+        "summary": "삼성전자 관련 투자자들의 주의가 요구되며, '물린 분들 꼭 보세요'라는 경고와 함께 '엄청난 폭탄 발표' 가능성이 언급되었습니다. 또한, 248만 주 발견에 대한 내용이 있었습니다.",
+        "refs": [
+          2,
+          6,
+          8
+        ],
+        "reason": "삼성전자 관련 투자자들의 주의가 요구되며, '물린 분들 꼭 보세요'라는 경고와 함께 '엄청난 폭탄 발표' 가능성이 언급되었습니다. 또한, 248만 주 발견에 대한 내용이 있었습니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 물린 분들 꼭 보세요, 곧 엄청난 폭탄 발표 터진다 (이창훈 단장 풀버전)",
+            "url": "https://www.youtube.com/watch?v=Kj_JCnpKoSs",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-12 18:30:39 KST"
+          },
+          {
+            "title": "흔들리는 삼전닉스, 반도체 고점론에 대한 전문가의 진단 | 노근창 세미콘리서치랩 대표  [김장열의 칩썰]",
+            "url": "https://www.youtube.com/watch?v=e4nYDMrF8dg",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 11:00:24 KST"
+          },
+          {
+            "title": "삼성전자 248만주 발견",
+            "url": "https://www.youtube.com/watch?v=tX2guu7odzA",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-10 21:56:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 2,
+        "summary": "SK하이닉스 관련 투자자들의 주의가 요구되며, '물린 분들 꼭 보세요'라는 경고와 함께 '엄청난 폭탄 발표' 가능성이 언급되었습니다. 반도체 고점론과 관련하여 언급되었습니다.",
+        "refs": [
+          2,
+          6
+        ],
+        "reason": "SK하이닉스 관련 투자자들의 주의가 요구되며, '물린 분들 꼭 보세요'라는 경고와 함께 '엄청난 폭탄 발표' 가능성이 언급되었습니다. 반도체 고점론과 관련하여 언급되었습니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 물린 분들 꼭 보세요, 곧 엄청난 폭탄 발표 터진다 (이창훈 단장 풀버전)",
+            "url": "https://www.youtube.com/watch?v=Kj_JCnpKoSs",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-12 18:30:39 KST"
+          },
+          {
+            "title": "흔들리는 삼전닉스, 반도체 고점론에 대한 전문가의 진단 | 노근창 세미콘리서치랩 대표  [김장열의 칩썰]",
+            "url": "https://www.youtube.com/watch?v=e4nYDMrF8dg",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 11:00:24 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Principal Financial",
+          "freq": 2
+        },
+        {
+          "name": "OpenAI",
+          "freq": 1
+        },
+        {
+          "name": "Netflix",
+          "freq": 1
+        },
+        {
+          "name": "Meta Platforms",
+          "freq": 1
+        },
+        {
+          "name": "Broadcom",
+          "freq": 1
+        },
+        {
+          "name": "Coinbase",
+          "freq": 1
+        },
+        {
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "Eli Lilly",
+          "freq": 1
+        },
+        {
+          "name": "Stellantis",
+          "freq": 1
+        },
+        {
+          "name": "Extreme Networks",
+          "freq": 1
+        },
+        {
+          "name": "Galaxy Gaming",
+          "freq": 1
+        },
+        {
+          "name": "Health Catalyst",
+          "freq": 1
+        },
+        {
+          "name": "Honest Company",
+          "freq": 1
+        },
+        {
+          "name": "Grove Collaborative",
+          "freq": 1
+        },
+        {
+          "name": "Nissan",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Cybersecurity",
+          "freq": 2
+        },
+        {
+          "name": "Automotive",
+          "freq": 2
+        },
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "Sports Broadcasting",
+          "freq": 1
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "Biotechnology",
+          "freq": 1
+        },
+        {
+          "name": "Telecommunications",
+          "freq": 1
+        },
+        {
+          "name": "Gaming",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare Technology",
+          "freq": 1
+        },
+        {
+          "name": "Consumer Goods",
+          "freq": 1
+        },
+        {
+          "name": "E-commerce",
+          "freq": 1
+        },
+        {
+          "name": "Last-mile delivery",
+          "freq": 1
+        },
+        {
+          "name": "Hemp Products",
+          "freq": 1
+        },
+        {
+          "name": "Financial Services",
+          "freq": 1
+        },
+        {
+          "name": "Retirement Planning",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "정관장",
+          "freq": 3
+        },
+        {
+          "name": "광주FC",
+          "freq": 3
+        },
+        {
+          "name": "풀무원",
+          "freq": 3
+        },
+        {
+          "name": "서울 이랜드",
+          "freq": 2
+        },
+        {
+          "name": "삼성화재",
+          "freq": 2
+        },
+        {
+          "name": "우리은행",
+          "freq": 2
+        },
+        {
+          "name": "하나은행",
+          "freq": 2
+        },
+        {
+          "name": "소노",
+          "freq": 2
+        },
+        {
+          "name": "SKT",
+          "freq": 1
+        },
+        {
+          "name": "KT",
+          "freq": 1
+        },
+        {
+          "name": "Kakao",
+          "freq": 1
+        },
+        {
+          "name": "한국마사회",
+          "freq": 1
+        },
+        {
+          "name": "DB",
+          "freq": 1
+        },
+        {
+          "name": "삼성",
+          "freq": 1
+        },
+        {
+          "name": "제주항공",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "프로농구",
+          "freq": 5
+        },
+        {
+          "name": "프로축구",
+          "freq": 5
+        },
+        {
+          "name": "여자농구",
+          "freq": 5
+        },
+        {
+          "name": "프로배구",
+          "freq": 3
+        },
+        {
+          "name": "개인정보 유출",
+          "freq": 3
+        },
+        {
+          "name": "여행",
+          "freq": 3
+        },
+        {
+          "name": "교육",
+          "freq": 3
+        },
+        {
+          "name": "보안",
+          "freq": 2
+        },
+        {
+          "name": "의약품",
+          "freq": 2
+        },
+        {
+          "name": "항공",
+          "freq": 2
+        },
+        {
+          "name": "엔터테인먼트",
+          "freq": 2
+        },
+        {
+          "name": "문화",
+          "freq": 2
+        },
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "금융",
+          "freq": 1
+        },
+        {
+          "name": "IT",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
