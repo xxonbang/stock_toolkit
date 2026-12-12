@@ -1,0 +1,858 @@
+{
+  "generated_at": "2026-12-13 07:31 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "Cybersecurity",
+        "reason": "사이버 보안 관련 뉴스가 다수 보도되며 주목받고 있습니다. (총 5건)",
+        "us_news_refs": [
+          1,
+          2,
+          19,
+          32,
+          41,
+          42
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "‘Unusual’ cyber activity disrupts health insurance marketplaces in multiple states - NBC News",
+            "title_ko": "주요 주 건강 보험 시장, '이례적' 사이버 활동으로 중단",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnRaV0hyUmlSNTVVMWZxVHNQZUtxSWhQYjFwTG1mZFI2N3FYUjJTRjItZEJpRi1IaUU3am10SGYyWjM0cG9iUDFCN29XOFhSajZObUdib0Y5UG5OQXNRZy1OdTIydjJ1cFA2b3NBQ0NuYXBQRWU5VEg3QVNkeGVSOGpOMGpKazNfbUZuUEx4SzdTRkUwMzFYMktsU19COHZvSHZkVV9FejNRT1dsZDhROGZLVmZTc3p3V05V?oc=5",
+            "published_at": "2026-12-13 05:32:00 KST"
+          },
+          {
+            "title": "'Don't scan that QR code': Beware of quishing scams, officials warn - USA Today",
+            "title_ko": "QR 코드 스캔 금지: 피싱 사기 주의보",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3lIOUNKVXJST1J2eHlKUEpTVW9iOHIyZmtSTjZoY3RMTzJ1X1dmZDJKQ1pNRUYtaUVrdDlBUTdOTTNaa1AwOTN2bHRWYk9BNHd0RGRseVpOYXZYMXNya2hRSk5OX2pqNUdILVNYWklac0VDZ3JaNmxCdDVfczFDdnVNc1liZmRqVlVKVVpaRmx0S2Y1eHNha2xvT1RSWDhVcUpiUWE2RQ?oc=5",
+            "published_at": "2026-12-13 04:22:00 KST"
+          },
+          {
+            "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - PBS",
+            "title_ko": "트럼프, AI 공격에 연방 사이버 보안 검토 지시",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFg3SjRvV0ZhSGRZeXF2M3pBWEkzUk9HRzI5Z1NMTzBoSmdyenR1a282U2hGdXUwd2NiYjNIUlZxUGU4cDk5c3VYdGRCNkhFc0U5WkJRVmwtbXMxSVlvNUFKb2RvWkhPcGJOcUF0dEJKZUxHdEx6Qmd0cUliTl9IWUpPeDliRmg2SmZjVG5uX1o2cmxhWjdZUFlGRGFuVHJwN0J3dXM4dDFjVlBaTVQybw?oc=5",
+            "published_at": "2026-12-13 01:10:30 KST"
+          },
+          {
+            "title": "AI-fueled chaos marches into everyday life - Axios",
+            "title_ko": "AI 기반 혼란, 일상생활로 진격",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2R0UxczczajNLT0tEZlFQNXRQMkNHNWZINEJLV3FtdjJYQVpYLVhRaDJldFZnQ083S1A0bmxhWVN5cXVnRnkxNmxlSXNIcDh2UjZMdXhtSk5abi1kS2JZMzFDLUNQUnZXUGlB?oc=5",
+            "published_at": "2026-12-12 20:32:45 KST"
+          },
+          {
+            "title": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts - Business Insider",
+            "title_ko": "'끔찍하다': Principal 퇴직 계좌 잠금 사이버 사고에 고객 분노",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSVBEWXV1NGdHUmhvWXcxQlhSbFdTeE9KWUNhTE1VZ3RjelhiMlNJbFIwWnJVMGtJOUhLNlJRUTBZYmtwejljcGN4UnpKZWZlUVQxQkk1N0dzNUJtWFEycVVZbDNlOFBTaDYzRUxLaU9YZkRuWmIyV1hMOTlGa282S1RTRHFMVjdmeERSUjdPZ25vVVc5bFR6V2ZuOWxOYTFWRm0teDVCeTB5QU0wd2c?oc=5",
+            "published_at": "2026-12-12 10:35:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전 및 관련 기업에 대한 뉴스가 꾸준히 언급되고 있습니다. (총 3건)",
+        "us_news_refs": [
+          6,
+          19,
+          20,
+          23,
+          24,
+          25,
+          26,
+          32,
+          38,
+          42
+        ],
+        "related_news": [
+          {
+            "title": "OpenAI reportedly sees major revenue slowdown - TechCrunch",
+            "title_ko": "OpenAI, 주요 수익 둔화 보고",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+            "published_at": "2026-12-13 02:27:55 KST"
+          },
+          {
+            "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - PBS",
+            "title_ko": "트럼프, AI 공격에 연방 사이버 보안 검토 지시",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFg3SjRvV0ZhSGRZeXF2M3pBWEkzUk9HRzI5Z1NMTzBoSmdyenR1a282U2hGdXUwd2NiYjNIUlZxUGU4cDk5c3VYdGRCNkhFc0U5WkJRVmwtbXMxSVlvNUFKb2RvWkhPcGJOcUF0dEJKZUxHdEx6Qmd0cUliTl9IWUpPeDliRmg2SmZjVG5uX1o2cmxhWjdZUFlGRGFuVHJwN0J3dXM4dDFjVlBaTVQybw?oc=5",
+            "published_at": "2026-12-13 01:10:30 KST"
+          },
+          {
+            "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool",
+            "title_ko": "Nvidia 주식 매수할까? Jensen Huang 의회 증언 후",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNE5qc0FrYkpPNE9BT05QVVRaUWQ5TmVEYkhYNGJBaXhLZWpROTAzWHZKelF0SVBYRkcwQ0FKSXpVcTRGWndmalRLZkdDUkNDd254bnl4Vy0tTW5OdEE2b21DRDg0c2RBMUtpSUlJaG1ucU1xU1dRSFI5WVNKcGtJOG44Sk9jbDZ1ZUZGOFJVQl9GYi1sTXFfX3gtbV9sd0hVSzU4NmN1cVNjSkk?oc=5",
+            "published_at": "2026-12-13 00:21:01 KST"
+          },
+          {
+            "title": "AI Security Risks Have Created a ‘Closing Window of Peril’ - WIRED",
+            "title_ko": "AI 보안 위험, '위험의 창이 닫히고 있다'",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPajFKeGJiVzdjc2RJQl9vdFRCTWFwTVRNWnplbWw1QWJMU28tVFNkTmNXeU50d2IxOGE5QjJUUlZ4dzBhdEpCVms5UzMzOHlTcURVdjJrTzJrZzNLYno3V05ORDRfM1lFSk51a0dtSDU5ZE83WUM3VE9Lend6akVBLU9hSQ?oc=5",
+            "published_at": "2026-12-12 22:00:00 KST"
+          },
+          {
+            "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" - CBS News",
+            "title_ko": "Anthropic Dario Amodei: 'Claude가 사람들의 주체성을 빼앗거나 지시하도록 훈련해선 안 된다'",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5",
+            "published_at": "2026-12-12 21:49:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Data Centers",
+        "reason": "데이터 센터 관련 투자가 증가하고 있다는 소식이 보도되었습니다. (총 3건)",
+        "us_news_refs": [
+          30,
+          39,
+          48
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Data centers are eyesores. Better design could help more than just their looks - NPR",
+            "title_ko": "데이터 센터는 흉물. 더 나은 디자인이 외관 이상으로 도움될 수 있다",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTU3aC12Ri1YN2tsQWpkcXVVTXAxYmtCT3NiLVBtam1DM0xPZXVwNXN3bEhvbEF1bjV3LXNEV21IUDBIQS16UEEzM3podloxS0hNUkxMUmphQy1RdExUWG5PYzZFTXZRSFc1eGFWS3I0Rk1ITXJYb3lEc1JscE5iQUJuSTZDZw?oc=5",
+            "published_at": "2026-12-12 21:00:00 KST"
+          },
+          {
+            "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link - WSJ",
+            "title_ko": "SoftBank, 앨리스 황 연루 가능성으로 데이터 센터 스타트업 매각",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs?oc=5",
+            "published_at": "2026-12-12 13:39:00 KST"
+          },
+          {
+            "title": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom - Forbes",
+            "title_ko": "일론 머스크, 비트코인 가격 급등 유발할 수 있는 '부채 위기' 경고",
+            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
+            "published_at": "2026-12-12 06:38:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세 및 반도체 섹터의 주목도가 높아짐에 따라 관련 뉴스가 보도되었습니다. (총 2건)",
+        "us_news_refs": [
+          2,
+          20,
+          25,
+          26,
+          39,
+          44
+        ],
+        "related_news": [
+          {
+            "title": "'Don't scan that QR code': Beware of quishing scams, officials warn - USA Today",
+            "title_ko": "QR 코드 스캔 금지: 피싱 사기 주의보",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3lIOUNKVXJST1J2eHlKUEpTVW9iOHIyZmtSTjZoY3RMTzJ1X1dmZDJKQ1pNRUYtaUVrdDlBUTdOTTNaa1AwOTN2bHRWYk9BNHd0RGRseVpOYXZYMXNya2hRSk5OX2pqNUdILVNYWklac0VDZ3JaNmxCdDVfczFDdnVNc1liZmRqVlVKVVpaRmx0S2Y1eHNha2xvT1RSWDhVcUpiUWE2RQ?oc=5",
+            "published_at": "2026-12-13 04:22:00 KST"
+          },
+          {
+            "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool",
+            "title_ko": "Nvidia 주식 매수할까? Jensen Huang 의회 증언 후",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNE5qc0FrYkpPNE9BT05QVVRaUWQ5TmVEYkhYNGJBaXhLZWpROTAzWHZKelF0SVBYRkcwQ0FKSXpVcTRGWndmalRLZkdDUkNDd254bnl4Vy0tTW5OdEE2b21DRDg0c2RBMUtpSUlJaG1ucU1xU1dRSFI5WVNKcGtJOG44Sk9jbDZ1ZUZGOFJVQl9GYi1sTXFfX3gtbV9sd0hVSzU4NmN1cVNjSkk?oc=5",
+            "published_at": "2026-12-13 00:21:01 KST"
+          },
+          {
+            "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters",
+            "title_ko": "Nvidia, 칩 판매 대신 임대. 노후 하드웨어 위험 감수",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
+            "published_at": "2026-12-12 21:33:20 KST"
+          },
+          {
+            "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
+            "title_ko": "앨리스 '보스 황', 공식 퇴사 후에도 수개월간 Megaspeed 연계 중국 기업 운영. 결과는 좋지 않았다.",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
+            "published_at": "2026-12-12 21:31:14 KST"
+          },
+          {
+            "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link - WSJ",
+            "title_ko": "SoftBank, 앨리스 황 연루 가능성으로 데이터 센터 스타트업 매각",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkc1cTNBWWo5aHk5U2g1Z2pmVGhVWXppRjJFczJXNVRBNVc3d2tUSTBkaGFXQ2hkeDk4T2lpTklyTm1tTzdkQ295NHd6dDNHTjNBR2pHUWFrMU5PdjhhN1NfdEJ4QVlocU9KaTBSV0JVbEdJdTNVVzVBWDd1ZEc2YU1ERExpYWwwRjhDbFFGZ2xsWmRaTm1LWU5CM1BVTGs?oc=5",
+            "published_at": "2026-12-12 13:39:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "reason": "AI 기술 발전 및 관련 기업에 대한 뉴스가 꾸준히 언급되고 있습니다. (총 4건)",
+        "us_news_refs": [
+          6,
+          11,
+          38
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "OpenAI reportedly sees major revenue slowdown - TechCrunch",
+            "title_ko": "OpenAI, 주요 수익 둔화 보고",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+            "published_at": "2026-12-13 02:27:55 KST"
+          },
+          {
+            "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+            "title_ko": "러시아 증시, 거래 마감 시 하락; MOEX 러시아 지수 변동 없음",
+            "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691",
+            "published_at": "2026-12-13 06:20:03 KST"
+          },
+          {
+            "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters",
+            "title_ko": "OpenAI, Anthropic과 경쟁 위해 GPT-6.3 Astra 공개",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+            "published_at": "2026-12-12 17:59:46 KST"
+          }
+        ]
+      },
+      {
+        "name": "PepsiCo",
+        "reason": "소비재 기업의 실적 발표 및 전망에 대한 뉴스가 보도되었습니다. (총 3건)",
+        "us_news_refs": [
+          13,
+          14,
+          17
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "PepsiCo weighs CEO succession and strategic overhaul as stock, US sales lag - WSJ",
+            "title_ko": "PepsiCo, CEO 승계 및 전략 개편 검토. 주가, 미국 판매 부진",
+            "url": "https://www.investing.com/news/stock-market-news/pepsico-weighs-ceo-succession-and-strategic-overhaul-as-stock-us-sales-lag--wsj-5083687",
+            "published_at": "2026-12-13 06:13:43 KST"
+          },
+          {
+            "title": "PepsiCo board considers replacements for CEO Laguarta, WSJ reports",
+            "title_ko": "PepsiCo 이사회, CEO Laguarta 후임 고려 (WSJ)",
+            "url": "https://www.investing.com/news/stock-market-news/pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports-5083675",
+            "published_at": "2026-12-13 06:06:20 KST"
+          },
+          {
+            "title": "Exclusive | PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta - WSJ",
+            "title_ko": "독점 | PepsiCo 이사회, CEO Ramon Laguarta 후임 고려 (WSJ)",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemJDNEJrd3VMa0VrWnF6LUJIakxkLVB3Y2ZWa2FZX3ktY3BteGx1RGtVenVUS2ZqMUJXWS1qNVE0Q1J3bjZUZXk5WVNKTVQwRl9Ob1ZvNFhHU2RBaGd6RExaOVdJRUdtVEtWSUhDRFBveFF3S2VVU3NCRGJIRVlsSG9saVJndGt5M3RxSHQ4R3ZOZzM4TVZSbHEwbFRlY2ZoTVU0RE9yS3Q?oc=5",
+            "published_at": "2026-12-13 04:55:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "항공",
+        "reason": "대한항공과 아시아나항공의 합병 관련 뉴스가 집중적으로 보도되었습니다. (총 4건)",
+        "kr_news_refs": [
+          94,
+          95,
+          96,
+          97
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[통합 대한항공 D-4] ⑤ 아시아나 매각부터 합병까지 주요 일지",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211146100003",
+            "published_at": "2026-12-13 05:55:09 KST"
+          },
+          {
+            "title": "[통합 대한항공 D-4] ④ 아시아나 마일리지 10년간 그대로 사용",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211145600003",
+            "published_at": "2026-12-13 05:55:07 KST"
+          },
+          {
+            "title": "[통합 대한항공 D-4] ③ '색동날개' 아시아나 38년 역사 마침표",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211172400003",
+            "published_at": "2026-12-13 05:55:06 KST"
+          },
+          {
+            "title": "[통합 대한항공 D-4] ② 통합비용만 9천억원…과제 산넘어 산",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211168300003",
+            "published_at": "2026-12-13 05:55:03 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "reason": "국내 반도체 기업들의 실적 및 기술 동향에 대한 뉴스가 보도되었습니다. (총 2건)",
+        "kr_news_refs": [
+          2,
+          16,
+          76
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "앨리스 황 퇴사 뒤에도 \"사장님\"…엔비디아칩 中유통 정황 - 마켓인",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2ZXRkZGFkWndFc0NhTkp2T2RNNTZIbXlIdjhzdEhfTXdId3dkcUlKNlR0TUFfWG5ZRUdjV1NVVXhXYlBCd3JaQ09CVXlCeEdpRFVRdWF3dzdJZ0c3N1ZkUE9IYk1iSFpUM2k1RU1UcmNtZzA?oc=5",
+            "published_at": "2026-12-13 01:51:38 KST"
+          },
+          {
+            "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212046500002",
+            "published_at": "2026-12-13 07:05:01 KST"
+          },
+          {
+            "title": "삼전닉스 시총 비중, 7개월 만에 최저…반도체 회복 언제?",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212023700008",
+            "published_at": "2026-12-13 06:05:02 KST"
+          }
+        ]
+      },
+      {
+        "name": "금융",
+        "reason": "금융권의 금리 변동 및 정책 관련 뉴스가 언급되었습니다. (총 3건)",
+        "kr_news_refs": [
+          39,
+          43,
+          64
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212047800002",
+            "published_at": "2026-12-13 06:37:00 KST"
+          },
+          {
+            "title": "“VR기기 쓰고 피싱 조직 잡아볼까”…신나게 놀았는데 금융지식이 ‘쑥’",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12232741",
+            "published_at": "2026-12-13 06:31:05 KST"
+          },
+          {
+            "title": "의무공개매수제 손질 속도 내는데…금융입법은 제동",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212044400002",
+            "published_at": "2026-12-13 06:13:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "대한항공",
+        "reason": "아시아나항공과의 합병 관련 뉴스가 집중적으로 보도되었습니다. (총 4건)",
+        "kr_news_refs": [
+          94,
+          95,
+          97,
+          98
+        ],
+        "related_news": [
+          {
+            "title": "[통합 대한항공 D-4] ⑤ 아시아나 매각부터 합병까지 주요 일지",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211146100003",
+            "published_at": "2026-12-13 05:55:09 KST"
+          },
+          {
+            "title": "[통합 대한항공 D-4] ④ 아시아나 마일리지 10년간 그대로 사용",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211145600003",
+            "published_at": "2026-12-13 05:55:07 KST"
+          },
+          {
+            "title": "[통합 대한항공 D-4] ② 통합비용만 9천억원…과제 산넘어 산",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211168300003",
+            "published_at": "2026-12-13 05:55:03 KST"
+          },
+          {
+            "title": "[통합 대한항공 D-4] ① 매출 23조 '메가 캐리어' 17일 뜬다",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211174100003",
+            "published_at": "2026-12-13 05:55:01 KST"
+          }
+        ]
+      },
+      {
+        "name": "아시아나항공",
+        "reason": "대한항공과의 합병 관련 뉴스가 집중적으로 보도되었습니다. (총 4건)",
+        "kr_news_refs": [
+          94,
+          95,
+          96,
+          97
+        ],
+        "related_news": [
+          {
+            "title": "[통합 대한항공 D-4] ⑤ 아시아나 매각부터 합병까지 주요 일지",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211146100003",
+            "published_at": "2026-12-13 05:55:09 KST"
+          },
+          {
+            "title": "[통합 대한항공 D-4] ④ 아시아나 마일리지 10년간 그대로 사용",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211145600003",
+            "published_at": "2026-12-13 05:55:07 KST"
+          },
+          {
+            "title": "[통합 대한항공 D-4] ③ '색동날개' 아시아나 38년 역사 마침표",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211172400003",
+            "published_at": "2026-12-13 05:55:06 KST"
+          },
+          {
+            "title": "[통합 대한항공 D-4] ② 통합비용만 9천억원…과제 산넘어 산",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211168300003",
+            "published_at": "2026-12-13 05:55:03 KST"
+          }
+        ]
+      },
+      {
+        "name": "삼성전자",
+        "reason": "국내 반도체 기업들의 실적 및 기술 동향에 대한 뉴스가 보도되었습니다. (총 2건)",
+        "kr_news_refs": [
+          21,
+          76,
+          85
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "'네카라쿠배' 지고 '삼전닉스' 뜬다…직장인 이직 선호 역전",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211134300017",
+            "published_at": "2026-12-13 07:00:17 KST"
+          },
+          {
+            "title": "삼전닉스 시총 비중, 7개월 만에 최저…반도체 회복 언제?",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261212023700008",
+            "published_at": "2026-12-13 06:05:02 KST"
+          },
+          {
+            "title": "삼성 갤럭시, 대한민국 100대 브랜드 16년 연속 1위",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261211048400003",
+            "published_at": "2026-12-13 06:00:07 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 3,
+        "summary": "AI 기술의 발전과 인간 복제 가능성에 대한 논의가 이루어졌습니다. AI가 자율주행, 로봇 등 다양한 분야와 결합되어 시가총액 1위 기업이 될 가능성이 언급되었습니다.",
+        "refs": [
+          2,
+          5,
+          10
+        ],
+        "reason": "AI 기술의 발전과 인간 복제 가능성에 대한 논의가 이루어졌습니다. AI가 자율주행, 로봇 등 다양한 분야와 결합되어 시가총액 1위 기업이 될 가능성이 언급되었습니다.",
+        "related_videos": [
+          {
+            "title": "AI, 자율주행, 로봇 전부 다 가진 '이 주식', 결국 시가총액 1위 됩니다 (강정수 박사)",
+            "url": "https://www.youtube.com/watch?v=qiDs1MTTMT8",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-12 20:30:14 KST"
+          },
+          {
+            "title": "이제 사람의 생각까지 읽는다? 인간을 복제하는 AI의 놀라운 진화 | 최인수 엠브레인 대표 [주말인터뷰]",
+            "url": "https://www.youtube.com/watch?v=wdVTyZHi0Zc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 15:00:21 KST"
+          },
+          {
+            "title": "빌게이츠가 쇼크 시점까지 찍었다? 섬뜩한 경고의 숨은 수혜주들",
+            "url": "https://www.youtube.com/watch?v=P_W08C0kiOc",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-08 20:31:12 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 3,
+        "summary": "삼성전자와 SK하이닉스 등 반도체 관련 종목에 대한 분석이 이루어졌습니다. 반도체 고점론에 대한 전문가 진단과 함께 관련 기업들의 폭탄 발표 가능성이 제기되었습니다.",
+        "refs": [
+          4,
+          7,
+          9
+        ],
+        "reason": "삼성전자와 SK하이닉스 등 반도체 관련 종목에 대한 분석이 이루어졌습니다. 반도체 고점론에 대한 전문가 진단과 함께 관련 기업들의 폭탄 발표 가능성이 제기되었습니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 물린 분들 꼭 보세요, 곧 엄청난 폭탄 발표 터진다 (이창훈 단장 풀버전)",
+            "url": "https://www.youtube.com/watch?v=Kj_JCnpKoSs",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-12 18:30:39 KST"
+          },
+          {
+            "title": "흔들리는 삼전닉스, 반도체 고점론에 대한 전문가의 진단 | 노근창 세미콘리서치랩 대표  [김장열의 칩썰]",
+            "url": "https://www.youtube.com/watch?v=e4nYDMrF8dg",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 11:00:24 KST"
+          },
+          {
+            "title": "삼성전자 248만주 발견",
+            "url": "https://www.youtube.com/watch?v=tX2guu7odzA",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-10 21:56:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "부동산",
+        "freq": 2,
+        "summary": "서울 아파트 월세 폭등과 2027년 전월세 대란 가능성이 제기되었습니다. 또한, 집 구매 시 고려해야 할 사항으로 구축과 신축에 대한 비교 분석이 제시되었습니다.",
+        "refs": [
+          3,
+          6
+        ],
+        "reason": "서울 아파트 월세 폭등과 2027년 전월세 대란 가능성이 제기되었습니다. 또한, 집 구매 시 고려해야 할 사항으로 구축과 신축에 대한 비교 분석이 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "서울 아파트 월세 15% 폭등했다, 2027년 전월세 대란 시작된다 (고미연 대표)",
+            "url": "https://www.youtube.com/watch?v=bVSqWvGNkrg",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-12 19:30:36 KST"
+          },
+          {
+            "title": "지금 집 사려고 하는 분들, 이것만 기억하세요 | 김학렬 소장 [주말인터뷰]",
+            "url": "https://www.youtube.com/watch?v=no0mlD-_7oE",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 13:00:31 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 3,
+        "summary": "삼성전자는 반도체 섹터 내에서 자주 언급되었습니다. 물린 투자자들을 위한 분석과 함께, 248만주의 대량 거래에 대한 내용이 포함되었습니다.",
+        "refs": [
+          4,
+          7,
+          9
+        ],
+        "reason": "삼성전자는 반도체 섹터 내에서 자주 언급되었습니다. 물린 투자자들을 위한 분석과 함께, 248만주의 대량 거래에 대한 내용이 포함되었습니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 물린 분들 꼭 보세요, 곧 엄청난 폭탄 발표 터진다 (이창훈 단장 풀버전)",
+            "url": "https://www.youtube.com/watch?v=Kj_JCnpKoSs",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-12 18:30:39 KST"
+          },
+          {
+            "title": "흔들리는 삼전닉스, 반도체 고점론에 대한 전문가의 진단 | 노근창 세미콘리서치랩 대표  [김장열의 칩썰]",
+            "url": "https://www.youtube.com/watch?v=e4nYDMrF8dg",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 11:00:24 KST"
+          },
+          {
+            "title": "삼성전자 248만주 발견",
+            "url": "https://www.youtube.com/watch?v=tX2guu7odzA",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-10 21:56:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 2,
+        "summary": "SK하이닉스는 삼성전자와 함께 반도체 관련 종목으로 언급되었습니다. 해당 종목에 물린 투자자들을 위한 분석과 함께, 폭탄 발표 가능성이 제기되었습니다.",
+        "refs": [
+          4,
+          7
+        ],
+        "reason": "SK하이닉스는 삼성전자와 함께 반도체 관련 종목으로 언급되었습니다. 해당 종목에 물린 투자자들을 위한 분석과 함께, 폭탄 발표 가능성이 제기되었습니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 물린 분들 꼭 보세요, 곧 엄청난 폭탄 발표 터진다 (이창훈 단장 풀버전)",
+            "url": "https://www.youtube.com/watch?v=Kj_JCnpKoSs",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-12 18:30:39 KST"
+          },
+          {
+            "title": "흔들리는 삼전닉스, 반도체 고점론에 대한 전문가의 진단 | 노근창 세미콘리서치랩 대표  [김장열의 칩썰]",
+            "url": "https://www.youtube.com/watch?v=e4nYDMrF8dg",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-12 11:00:24 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 2
+        },
+        {
+          "name": "OpenAI",
+          "freq": 4
+        },
+        {
+          "name": "PepsiCo",
+          "freq": 3
+        },
+        {
+          "name": "Costco",
+          "freq": 2
+        },
+        {
+          "name": "Rivian",
+          "freq": 2
+        },
+        {
+          "name": "Anthropic",
+          "freq": 1
+        },
+        {
+          "name": "Janus Henderson Investors",
+          "freq": 1
+        },
+        {
+          "name": "Primis Financial",
+          "freq": 1
+        },
+        {
+          "name": "Aura Minerals",
+          "freq": 1
+        },
+        {
+          "name": "Netflix",
+          "freq": 1
+        },
+        {
+          "name": "First Financial Bancorp",
+          "freq": 1
+        },
+        {
+          "name": "T. Rowe Price",
+          "freq": 1
+        },
+        {
+          "name": "Goldman Sachs",
+          "freq": 1
+        },
+        {
+          "name": "Amazon",
+          "freq": 1
+        },
+        {
+          "name": "Eli Lilly",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 3
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 5
+        },
+        {
+          "name": "Hemp",
+          "freq": 4
+        },
+        {
+          "name": "Health Insurance",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "Data Centers",
+          "freq": 3
+        },
+        {
+          "name": "Automotive",
+          "freq": 2
+        },
+        {
+          "name": "Retail",
+          "freq": 2
+        },
+        {
+          "name": "Banks",
+          "freq": 1
+        },
+        {
+          "name": "Streaming",
+          "freq": 1
+        },
+        {
+          "name": "Used Cars",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "Quantum Computing",
+          "freq": 1
+        },
+        {
+          "name": "Biotechnology",
+          "freq": 1
+        },
+        {
+          "name": "Mining",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "대한항공",
+          "freq": 4
+        },
+        {
+          "name": "아시아나항공",
+          "freq": 4
+        },
+        {
+          "name": "삼성전자",
+          "freq": 2
+        },
+        {
+          "name": "SK하이닉스",
+          "freq": 2
+        },
+        {
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차",
+          "freq": 1
+        },
+        {
+          "name": "기아",
+          "freq": 1
+        },
+        {
+          "name": "롯데마트",
+          "freq": 1
+        },
+        {
+          "name": "신세계백화점",
+          "freq": 1
+        },
+        {
+          "name": "IBK기업은행",
+          "freq": 1
+        },
+        {
+          "name": "케이뱅크",
+          "freq": 1
+        },
+        {
+          "name": "포스코그룹",
+          "freq": 1
+        },
+        {
+          "name": "NAVER",
+          "freq": 1
+        },
+        {
+          "name": "Kakao",
+          "freq": 1
+        },
+        {
+          "name": "오픈AI",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "항공",
+          "freq": 4
+        },
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "금융",
+          "freq": 3
+        },
+        {
+          "name": "부동산",
+          "freq": 2
+        },
+        {
+          "name": "유통",
+          "freq": 2
+        },
+        {
+          "name": "패션",
+          "freq": 2
+        },
+        {
+          "name": "의료",
+          "freq": 2
+        },
+        {
+          "name": "영화",
+          "freq": 1
+        },
+        {
+          "name": "IT",
+          "freq": 1
+        },
+        {
+          "name": "바이오",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        },
+        {
+          "name": "식품",
+          "freq": 1
+        },
+        {
+          "name": "건설",
+          "freq": 1
+        },
+        {
+          "name": "게임",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
