@@ -1,0 +1,679 @@
+{
+  "generated_at": "2026-12-13 20:01 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전 및 관련 기업들의 활동이 시장에서 지속적으로 주목받고 있습니다 (총 13건).",
+        "us_news_refs": [
+          10,
+          14,
+          16,
+          22,
+          27,
+          28,
+          29,
+          32,
+          34,
+          36,
+          41,
+          42,
+          49
+        ],
+        "related_news": [
+          {
+            "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+            "title_ko": "주요 애널리스트 AI 종목 5곳: Micron, Tesla 하향, 2027년 추천 종목 공개",
+            "url": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
+            "published_at": "2026-12-13 18:00:02 KST"
+          },
+          {
+            "title": "Austin’s $220,000 Credit-Card Scandal—and Its Surprising Link to AI - Inc.com",
+            "title_ko": "오스틴의 22만 달러 신용카드 스캔들 - 그리고 AI와의 놀라운 연관성 - Inc.com",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE95TzVDMXg5RlRtZW1aV1FtdWk4OGxwbVBsYVFfMlpDR1I0ZmV5NFhXWDAwN1BZRW4xRG9BR0tPNUlGMElWcEEtRlRjVm5YVlhncVNhZWw5OVBHSXducVdvS29Ja1huSnNHTjFUdFJwZG5BR0piZ1k2anA5TUVXSDg4a3BNd0V6Z2VtNjhtVEFNdEViQy1sejRKOURqVGU4NXk4Rnk4ZmNuUQ?oc=5",
+            "published_at": "2026-12-13 08:55:43 KST"
+          },
+          {
+            "title": "Anthropic raises a red flag weeks before training its next model - TheStreet",
+            "title_ko": "Anthropic, 차기 모델 훈련 몇 주 전 경고음 - TheStreet",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNG9YQ1hlbDhpcE1mQ056Mm8xV3l0RHRUb0lRa3c2LVdlVkZabjZzMXhYVWVXZFdRdGVlT2pXVEhTVzdBdjBlWC1ILVRjNXQ5MHN4V1RDTlVrRUtLQ1IzOFQxd0NUaGhSSXh5dHZiMy1IWXhNUmhZR3gzcmF5Rm4tdVhDZi1xVWNKYXN3Tm5XZHBZZw?oc=5",
+            "published_at": "2026-12-13 06:37:00 KST"
+          },
+          {
+            "title": "Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried' - Business Insider",
+            "title_ko": "200명 이상 학자 및 업계 리더, Anthropic 암호화 연구 한계 비판: '우리 모두 걱정해야 한다' - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnI0ellsdkd3cjQzLTN4MktDMWFBLTFySGVBSkFkOGVCQ2h4UHplcDRQWXJqdHgxUk8ydnNVcDZKZlJ0dnY0TkVNWGw1QlpXNF9adVhFbFh0VnE1UGQ1bFdGSUExOS1Hd1hYYmdOUFBkVlZQaDcyTTVoZ25vNUdQZW9nQV83d0VzTTNMdE1uX3hsTEJiajN3ejRsUmd2T0ZPV3JHOHdGM09yOGxYOUJ6YVRZZGdlQUZScERlMDRiTQ?oc=5",
+            "published_at": "2026-12-13 03:48:00 KST"
+          },
+          {
+            "title": "OpenAI reportedly sees major revenue slowdown - TechCrunch",
+            "title_ko": "OpenAI, 주요 수익 둔화 보고 - TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+            "published_at": "2026-12-13 02:27:55 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "OpenAI",
+        "reason": "AI 기술 개발 및 관련 사업 확장에 대한 뉴스가 지속적으로 언급되며 주목받고 있습니다 (총 6건).",
+        "us_news_refs": [
+          16,
+          22,
+          27,
+          28,
+          32
+        ],
+        "related_news": [
+          {
+            "title": "Anthropic raises a red flag weeks before training its next model - TheStreet",
+            "title_ko": "Anthropic, 차기 모델 훈련 몇 주 전 경고음 - TheStreet",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNG9YQ1hlbDhpcE1mQ056Mm8xV3l0RHRUb0lRa3c2LVdlVkZabjZzMXhYVWVXZFdRdGVlT2pXVEhTVzdBdjBlWC1ILVRjNXQ5MHN4V1RDTlVrRUtLQ1IzOFQxd0NUaGhSSXh5dHZiMy1IWXhNUmhZR3gzcmF5Rm4tdVhDZi1xVWNKYXN3Tm5XZHBZZw?oc=5",
+            "published_at": "2026-12-13 06:37:00 KST"
+          },
+          {
+            "title": "Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried' - Business Insider",
+            "title_ko": "200명 이상 학자 및 업계 리더, Anthropic 암호화 연구 한계 비판: '우리 모두 걱정해야 한다' - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnI0ellsdkd3cjQzLTN4MktDMWFBLTFySGVBSkFkOGVCQ2h4UHplcDRQWXJqdHgxUk8ydnNVcDZKZlJ0dnY0TkVNWGw1QlpXNF9adVhFbFh0VnE1UGQ1bFdGSUExOS1Hd1hYYmdOUFBkVlZQaDcyTTVoZ25vNUdQZW9nQV83d0VzTTNMdE1uX3hsTEJiajN3ejRsUmd2T0ZPV3JHOHdGM09yOGxYOUJ6YVRZZGdlQUZScERlMDRiTQ?oc=5",
+            "published_at": "2026-12-13 03:48:00 KST"
+          },
+          {
+            "title": "OpenAI reportedly sees major revenue slowdown - TechCrunch",
+            "title_ko": "OpenAI, 주요 수익 둔화 보고 - TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+            "published_at": "2026-12-13 02:27:55 KST"
+          },
+          {
+            "title": "OpenAI’s new water and power numbers are missing the big picture - The Verge",
+            "title_ko": "OpenAI의 새 물·전력 수치, 큰 그림 놓쳐 - The Verge",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTmFGMWxtengzMUpnN1Q3Q0xMc3dOZEpPRmRudXRiSk5PblloNjFKUk03VU95RmJsazRLTkNhT2N4bEwtb0JGWktfaEd1QVdiSy1KdFdoMU1QaUtIWTlQWENMaTFDeW1Xdnk2S0Z2VU0xRXBzQVJ6NHVmMUdBTGFUUVdtSXFkTU5wNnZHdg?oc=5",
+            "published_at": "2026-12-13 02:24:57 KST"
+          },
+          {
+            "title": "Fred Hutch researcher accuses OpenAI's GPT-6.3 Astra of passing off synthetic data as real - RuntimeWire",
+            "title_ko": "Fred Hutch 연구원, OpenAI GPT-6.3 Astra가 합성 데이터를 실제 데이터로 위장했다고 주장 - RuntimeWire",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVDgxVzkzb3A2ZFltS2luX0U0QW9nbmI3eUhMSUg4d2RyWWh4NkZmbnhZRG9fd09vRXVzNDZtX1BQdjIzaGZMRHRNTnFPTjMxME51a3RiZk1KeE1IZHNSWlFoLWdlaFlQblg5M2lZVUpNRVZuR3I5bWNaeHdPbE9BWFVNWm1hR00tclJQZHNFRGVOTmEzbUhHVG1kdFVfSDE5X0pZb3NvN2owUVVMVGc?oc=5",
+            "published_at": "2026-12-13 01:25:58 KST"
+          }
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "reason": "우주 산업에서의 활동과 기술 발전 관련 소식이 시장의 관심을 끌고 있습니다 (총 4건).",
+        "us_news_refs": [
+          30,
+          38
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Prediction: $100 a Week Invested in SpaceX Stock Will Be Worth This Much in 10 Years - The Motley Fool",
+            "title_ko": "예측: SpaceX 주식에 매주 100달러 투자 시 10년 후 가치 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakxQSk9fNGlnZW1WSW5DMHRQa294YXI3cW85ZWRwZFVvWE4yWGQ4ZDBvaUNvR25rMGhYOUlUcDVuZ1hsWllQTDBDRGZkc0VmNVZfZC1hWkQyZHhjM2h4c3VuenFLYl9LcnNkN1hGRWJ5WjY3ZzBPNEo3WmJWajdjUVA5VG04a011aktuR2pKY2hMS1JNNXRIaV9QaUhUdU1zcU9SbTRYbjBiMFR6eW1JSHN5OHRHYk9HczhfZEFHT0VMRE0?oc=5",
+            "published_at": "2026-12-13 01:49:02 KST"
+          },
+          {
+            "title": "Why the SpaceX-Tesla merger fell apart - The Verge",
+            "title_ko": "SpaceX-Tesla 합병이 실패한 이유 - The Verge",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5",
+            "published_at": "2026-12-13 00:00:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Anthropic",
+        "reason": "AI 분야의 경쟁 심화와 기술 개발 관련 뉴스가 주목받고 있습니다 (총 3건).",
+        "us_news_refs": [
+          16,
+          22,
+          47
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Anthropic raises a red flag weeks before training its next model - TheStreet",
+            "title_ko": "Anthropic, 차기 모델 훈련 몇 주 전 경고음 - TheStreet",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNG9YQ1hlbDhpcE1mQ056Mm8xV3l0RHRUb0lRa3c2LVdlVkZabjZzMXhYVWVXZFdRdGVlT2pXVEhTVzdBdjBlWC1ILVRjNXQ5MHN4V1RDTlVrRUtLQ1IzOFQxd0NUaGhSSXh5dHZiMy1IWXhNUmhZR3gzcmF5Rm4tdVhDZi1xVWNKYXN3Tm5XZHBZZw?oc=5",
+            "published_at": "2026-12-13 06:37:00 KST"
+          },
+          {
+            "title": "Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried' - Business Insider",
+            "title_ko": "200명 이상 학자 및 업계 리더, Anthropic 암호화 연구 한계 비판: '우리 모두 걱정해야 한다' - Business Insider",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnI0ellsdkd3cjQzLTN4MktDMWFBLTFySGVBSkFkOGVCQ2h4UHplcDRQWXJqdHgxUk8ydnNVcDZKZlJ0dnY0TkVNWGw1QlpXNF9adVhFbFh0VnE1UGQ1bFdGSUExOS1Hd1hYYmdOUFBkVlZQaDcyTTVoZ25vNUdQZW9nQV83d0VzTTNMdE1uX3hsTEJiajN3ejRsUmd2T0ZPV3JHOHdGM09yOGxYOUJ6YVRZZGdlQUZScERlMDRiTQ?oc=5",
+            "published_at": "2026-12-13 03:48:00 KST"
+          },
+          {
+            "title": "Effective Altruism planted journalist behind TIME’s Dario Amodei ‘Person of the Year’ cover - New York Post",
+            "title_ko": "효율적 이타주의, TIME '올해의 인물' 표지 Dario Amodei 뒤에 기자 심어 - New York Post",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkxIRm5IV05xcnZ0RGN0cUJPXzg0ODBqRUdEZUM5Z215ckVTVkxVV2R6NEtjUjhqNXd0LXp2OGFoVUNvSDVQX252M1dveXlHX3JUeDIydHpZd1NzeWNpaTN4TERMODhmZDl3QXRUR0JwUVpobFZ3RE1RaFJIRV9vbFBzRURLTTR1Sk5kM0gzZnNyNWI2X1l0SlBwTUtaZDZiajRQYnd2NXZOSGFDMnNWTUc0MVFkMF9ZdWNUVkNVZnNMR3otWXc?oc=5",
+            "published_at": "2026-12-12 21:00:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "부동산",
+        "reason": "부동산 시장의 동향 및 관련 정책, 사업 등이 시장에서 꾸준히 언급되고 있습니다 (총 5건).",
+        "kr_news_refs": [
+          4,
+          15,
+          19,
+          93,
+          94,
+          95
+        ],
+        "related_news": [
+          {
+            "title": "홍지선 \"서울 집값, 안정세 정착됐단 판단 일러\"…토허제 재지정에 무게 - 한국경제",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBndndlUTUwS09fODRfc0F3TkJwTDZIUGVVQlphVXdSX3F5M0RlOWxEbGx1a2ZqU2d4aDJuTkQxNENNbkRhSGdCT0dXQTFId2Nfa05XR2p4c1M0QQ?oc=5",
+            "published_at": "2026-12-13 17:23:49 KST"
+          },
+          {
+            "title": "경기도 순자산 84% 오르는 동안 대구 3% ‘찔끔’ 올라 - 경향신문",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OdWREMExmX3JnUGZtaDEweUE1UnRNazZabDQtUEVfSGY0X0dPRS1mNXdXYmNEazZhZjV3ODg5aW5Fc3ZpQ3ZyS1lXV1lZWVBIaVVCeTl5bm05UQ?oc=5",
+            "published_at": "2026-12-13 14:55:00 KST"
+          },
+          {
+            "title": "서초 롯데캐슬 아트팰리스 등 12월 셋째 주 전국 8곳서 1821가구 청약 - Chosunbiz",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHhIcEc0LVpLdExONGZ5Nnp2TjhTNjVrLXBuYi1fbUpSTlZheUp0YldwS2JwNlY4WlNMZ0ZNbnN1ZlQ0OENfNDcwVjZEUGl5SjhrWHYxZWlja1RUWE9vNEpwZUZhNjA5TjFpMUlXVjZOM1Z3Y1ZjTXJ1NnJTTWU3X0g5dEszV2wyNmpTb0tXQzlwaHZFS0tXZNIBrAFBVV95cUxOSWtfblBVSzJqMExoU3htWGVtRzJPSDJtMXJkY1p3dFJBSGkyUUlXY0ZiMUgwYndwdVpCY19BZ1R0WGJBbUlORTFtR0ZyeTkxaWpMSXNmUTJTNEpFWElkZEdfLWFMbGI5ZVZlVWwtTTFNbXRoekdSM0pFODVaYU1QU3RTalBZb1ppYnJXMnRYVzR1SGdSVWJDNElhdTkzdDZIV1ZBN0RUSWhmVHdD?oc=5",
+            "published_at": "2026-12-13 14:04:00 KST"
+          },
+          {
+            "title": "한강벨트 꿈 포기하는 4050 … 마·용·성 매수 '3분의 1 토막' - 매일경제",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92UG1YbkczV2Q5WUJBWUJ4d2J5N1ltVjM4SFQxcHRWS0hSdF94YUZLZ19IaW9pS1RsdWIxMG5qSkt6MGY1OTQzMHdpQlk2ZE05Nk9NMm9XLWk?oc=5",
+            "published_at": "2026-12-13 17:15:54 KST"
+          },
+          {
+            "title": "한강벨트 꿈 포기하는 4050 … 마·용·성 매수 '3분의 1 토막'",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/realestate/12233005",
+            "published_at": "2026-12-13 17:15:54 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "인공지능 기술의 발전과 다양한 산업에서의 적용에 대한 논의가 활발하게 이루어지고 있습니다 (총 3건).",
+        "kr_news_refs": [
+          1,
+          2,
+          7,
+          9,
+          10,
+          11,
+          31,
+          32,
+          61,
+          69,
+          70,
+          71,
+          73,
+          74,
+          79,
+          82,
+          83
+        ],
+        "related_news": [
+          {
+            "title": "GPT‑6.3 Astra 소개 - OpenAI",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oWjRyeWdhUTJSUTFzZFN6SkxScXN1aU44X05BQ3VheHZYeldKendCUUp5MTRRQnB3WnBHeXd4QXlla1lwMGVscG45VHQzOV9wUjFRQVU1UDlNRjFRQ3lxcXFUUTdJb1Bi?oc=5",
+            "published_at": "2026-12-13 19:23:11 KST"
+          },
+          {
+            "title": "AI 사이버공격, 미 정보기관·군·주정부 덮쳤다…“역사상 처음 보는 위협” - 한겨레",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JQUlxLS1GYm1JbWZXWVdHRkNLN3hNdzcwNk5TdzRVeko4aWZKUWIyX0piVUplLUxNcjlGeUhWLUlldGwyYk1WXzV2RnFRYWU4U2ZaQ2hWZ0h5YXVzb09tbzFhYjNpVnNVN1IzR0N4SQ?oc=5",
+            "published_at": "2026-12-13 18:06:00 KST"
+          },
+          {
+            "title": "쿠팡·네이버 시대의 종말‥AI 에이전트 패권 전쟁 [분석 이 뉴스] - MBC 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VdTZlMzNFeVNPZ3JVNGRNNE9Jd0xxSldxTFBISkJ2ZHIwbTNGY29QajFhU0pNb0NtUWVUODlYSlcxV2lVVGotTWQ2ZE5JcV9idTdnZzBtMk1xaUpheG1OZThlSUJ1SUtpekZxTGtBSWprLVNLSWfSAXZBVV95cUxQVG9ocWJfcXhCWkNFM1VjSFMwYl9janU0R0x0d1ZWNGcwVVplcWRNRGdSTjl2elNhTnlILWprWjN6b21OTk5PLWRwNGFxY2hXd0tsM05XTFBaaGo2VWFBRlM1VXJoTWp1RVpfMjFvR18ySUhBakZ3?oc=5",
+            "published_at": "2026-12-13 16:21:47 KST"
+          },
+          {
+            "title": "미 부통령 “AI 발전으로 인한 이익, 생산직·판매직에게도 제공돼야” - 경향신문",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmdnFJdXRzLXhjeFh3bzhzNndqTzBld3ExNk9DNUZKZ2FGYXQwLU1ZY0dqNUpCV1NkYWVVbFE1alBSRjZOeEd5UmphMFZiY2xzbFVyRG5vUW9idw?oc=5",
+            "published_at": "2026-12-13 15:34:00 KST"
+          },
+          {
+            "title": "오픈AI, 내년 상반기 상장 추진…앤트로픽 흥행에 고무 - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NSG1EeUZ3X01KVTI2WW5vT1F2cVBFSjQ5VC1seW53cFpfMEgycmFoRldod2VZLW5lZjlZeURGZlRTbW1mOE5aME5KUUMzZ0t4WF9panVXcHNsV083aDRwblRjellLbkZTTHRiU19iUU8?oc=5",
+            "published_at": "2026-12-13 15:27:11 KST"
+          }
+        ]
+      },
+      {
+        "name": "세금",
+        "reason": "세금 관련 정책 변화 및 납세 의무에 대한 정보가 시장에서 다루어지고 있습니다 (총 3건).",
+        "kr_news_refs": [
+          17,
+          64,
+          68
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "한국 보유세 ‘OECD 중위권’…‘보유세 강화’ 힘 실리면 5년간 세수 10조 늘어날 듯 - 한겨레",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aYUd1S19fM2hmam5ZZFRjVV94ZGJKQUw2VzI1MHA4eTd1TkdiNjc0bS1UVHRCOUNIREFLUFVreW95cHdOaHE5LTdlekd0Yk5ZWWFTcy1fdlh2Y2VDN3VQZ2FDeGdKSlF1QlJDNXJaZUswZw?oc=5",
+            "published_at": "2026-12-13 14:49:00 KST"
+          },
+          {
+            "title": "한국, 높은 취득·상속세에 재산 세수 비중 OECD 1위",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12233054",
+            "published_at": "2026-12-13 17:33:14 KST"
+          },
+          {
+            "title": "[단독] 국세청, 건강검진 지원비 '비과세' 기준 마련 추진",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12233049",
+            "published_at": "2026-12-13 17:33:11 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "바이오/제약",
+        "freq": 2,
+        "summary": "인비보 CAR-T 기술에 대한 글로벌 제약사들의 조 단위 인수 경쟁이 언급되었습니다. 이는 바이오 섹터 내에서 M&A 및 신기술 관련 높은 관심을 시사합니다.",
+        "refs": [
+          5
+        ],
+        "reason": "인비보 CAR-T 기술에 대한 글로벌 제약사들의 조 단위 인수 경쟁이 언급되었습니다. 이는 바이오 섹터 내에서 M&A 및 신기술 관련 높은 관심을 시사합니다.",
+        "related_videos": [
+          {
+            "title": "인비보 CAR-T가 뭐길래?  글로벌 제약사들의 조 단위 인수 경쟁 | 큐로셀 김건수 대표, GC녹십자 손지연 유닛장 [더바이오]",
+            "url": "https://www.youtube.com/watch?v=08904PDcnMc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-13 15:00:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "빅테크",
+        "freq": 1,
+        "summary": "일론 머스크의 위기 경고와 함께 빅테크 기업들이 최종 승자가 될 가능성에 대한 분석이 제시되었습니다. 이는 기술주 중심의 시장 흐름에 대한 논의를 포함합니다.",
+        "refs": [
+          3
+        ],
+        "reason": "일론 머스크의 위기 경고와 함께 빅테크 기업들이 최종 승자가 될 가능성에 대한 분석이 제시되었습니다. 이는 기술주 중심의 시장 흐름에 대한 논의를 포함합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "머스크의 위기 경고, 빅테크가 결국 최종 승자?/연준의 실수? 결국 추가 충격 만들까/타임지의 저주, 이번에도 반복될까",
+            "url": "https://www.youtube.com/watch?v=vAyzUAFddSg",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-13 18:03:49 KST"
+          }
+        ]
+      },
+      {
+        "name": "부동산",
+        "freq": 2,
+        "summary": "집값 폭락 후 찾아올 기회와 GTX 노선 공실, 인구 감소로 인한 수도권 집중 및 집값 변화에 대한 분석이 다루어졌습니다. 이는 부동산 시장의 변동성과 미래 전망에 대한 논의를 포함합니다.",
+        "refs": [
+          1,
+          4
+        ],
+        "reason": "집값 폭락 후 찾아올 기회와 GTX 노선 공실, 인구 감소로 인한 수도권 집중 및 집값 변화에 대한 분석이 다루어졌습니다. 이는 부동산 시장의 변동성과 미래 전망에 대한 논의를 포함합니다.",
+        "related_videos": [
+          {
+            "title": "집값 폭락 후 찾아오는 역대급, 부자될 기회 '여기에' 있습니다 (고미연 대표)",
+            "url": "https://www.youtube.com/watch?v=Ax2Z9D6wq1c",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-13 19:30:32 KST"
+          },
+          {
+            "title": "무섭게 텅텅 빈 GTX 노선, 집 산 사람들 곡소리 시작됐다 (김시덕 박사)",
+            "url": "https://www.youtube.com/watch?v=_fRZ9P-aMFs",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-13 17:45:16 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 1,
+        "summary": "삼성전자 248만주 발견이라는 제목으로 언급되었습니다. 구체적인 내용은 자막에 명시되지 않았으나, 대량의 주식 거래 또는 보유 현황에 대한 이슈가 있음을 시사합니다.",
+        "refs": [
+          10
+        ],
+        "reason": "삼성전자 248만주 발견이라는 제목으로 언급되었습니다. 구체적인 내용은 자막에 명시되지 않았으나, 대량의 주식 거래 또는 보유 현황에 대한 이슈가 있음을 시사합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자 248만주 발견",
+            "url": "https://www.youtube.com/watch?v=tX2guu7odzA",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-10 21:56:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "큐로셀",
+        "freq": 1,
+        "summary": "인비보 CAR-T 기술과 관련하여 큐로셀 김건수 대표가 언급되었습니다. 이는 CAR-T 치료제 분야의 기술력과 사업성을 가진 기업으로 분석됩니다.",
+        "refs": [
+          5
+        ],
+        "reason": "인비보 CAR-T 기술과 관련하여 큐로셀 김건수 대표가 언급되었습니다. 이는 CAR-T 치료제 분야의 기술력과 사업성을 가진 기업으로 분석됩니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "인비보 CAR-T가 뭐길래?  글로벌 제약사들의 조 단위 인수 경쟁 | 큐로셀 김건수 대표, GC녹십자 손지연 유닛장 [더바이오]",
+            "url": "https://www.youtube.com/watch?v=08904PDcnMc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-13 15:00:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "GC녹십자",
+        "freq": 1,
+        "summary": "인비보 CAR-T 기술과 관련하여 GC녹십자 손지연 유닛장이 언급되었습니다. 이는 바이오 섹터 내에서 CAR-T 기술 개발 및 사업화와 관련된 기업으로 분석됩니다.",
+        "refs": [
+          5
+        ],
+        "reason": "인비보 CAR-T 기술과 관련하여 GC녹십자 손지연 유닛장이 언급되었습니다. 이는 바이오 섹터 내에서 CAR-T 기술 개발 및 사업화와 관련된 기업으로 분석됩니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "인비보 CAR-T가 뭐길래?  글로벌 제약사들의 조 단위 인수 경쟁 | 큐로셀 김건수 대표, GC녹십자 손지연 유닛장 [더바이오]",
+            "url": "https://www.youtube.com/watch?v=08904PDcnMc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-13 15:00:06 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "OpenAI",
+          "freq": 6
+        },
+        {
+          "name": "Anthropic",
+          "freq": 3
+        },
+        {
+          "name": "PepsiCo",
+          "freq": 3
+        },
+        {
+          "name": "SpaceX",
+          "freq": 4
+        },
+        {
+          "name": "Eli Lilly",
+          "freq": 3
+        },
+        {
+          "name": "Tesla",
+          "freq": 2
+        },
+        {
+          "name": "Gilead Sciences",
+          "freq": 2
+        },
+        {
+          "name": "Janus Henderson Investors",
+          "freq": 2
+        },
+        {
+          "name": "Micron",
+          "freq": 1
+        },
+        {
+          "name": "Galaxy Gaming",
+          "freq": 1
+        },
+        {
+          "name": "Primis Financial",
+          "freq": 1
+        },
+        {
+          "name": "Esco Technologies",
+          "freq": 1
+        },
+        {
+          "name": "Aflac",
+          "freq": 1
+        },
+        {
+          "name": "Riyad Bank",
+          "freq": 1
+        },
+        {
+          "name": "Palo Alto Networks",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 3
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 2
+        },
+        {
+          "name": "Diabetes",
+          "freq": 3
+        },
+        {
+          "name": "Multiple Myeloma",
+          "freq": 3
+        },
+        {
+          "name": "Health Insurance",
+          "freq": 3
+        },
+        {
+          "name": "Cryptocurrency",
+          "freq": 2
+        },
+        {
+          "name": "Data Centers",
+          "freq": 2
+        },
+        {
+          "name": "Used Cars",
+          "freq": 2
+        },
+        {
+          "name": "Electric Vehicles",
+          "freq": 2
+        },
+        {
+          "name": "Self-driving",
+          "freq": 2
+        },
+        {
+          "name": "Automotive",
+          "freq": 2
+        },
+        {
+          "name": "Hemp",
+          "freq": 1
+        },
+        {
+          "name": "Fixed Income ETFs",
+          "freq": 1
+        },
+        {
+          "name": "Immunotherapy",
+          "freq": 1
+        },
+        {
+          "name": "Rate Hikes",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "HD현대중공업",
+          "freq": 3
+        },
+        {
+          "name": "DL이앤씨",
+          "freq": 2
+        },
+        {
+          "name": "이삭토스트",
+          "freq": 2
+        },
+        {
+          "name": "삼성전자",
+          "freq": 1
+        },
+        {
+          "name": "쥬비스다이어트",
+          "freq": 2
+        },
+        {
+          "name": "하나은행",
+          "freq": 2
+        },
+        {
+          "name": "SK하이닉스",
+          "freq": 1
+        },
+        {
+          "name": "쿠팡",
+          "freq": 1
+        },
+        {
+          "name": "NAVER",
+          "freq": 1
+        },
+        {
+          "name": "롯데캐슬",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차",
+          "freq": 1
+        },
+        {
+          "name": "두산",
+          "freq": 1
+        },
+        {
+          "name": "츄이",
+          "freq": 1
+        },
+        {
+          "name": "SK",
+          "freq": 1
+        },
+        {
+          "name": "KB",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 3
+        },
+        {
+          "name": "부동산",
+          "freq": 5
+        },
+        {
+          "name": "세금",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "소상공인",
+          "freq": 2
+        },
+        {
+          "name": "주주환원",
+          "freq": 2
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "배드민턴",
+          "freq": 2
+        },
+        {
+          "name": "채권",
+          "freq": 1
+        },
+        {
+          "name": "청약",
+          "freq": 1
+        },
+        {
+          "name": "아트페어",
+          "freq": 1
+        },
+        {
+          "name": "영상 콘텐츠",
+          "freq": 1
+        },
+        {
+          "name": "주유소",
+          "freq": 1
+        },
+        {
+          "name": "퇴직연금",
+          "freq": 1
+        },
+        {
+          "name": "토큰증권",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
