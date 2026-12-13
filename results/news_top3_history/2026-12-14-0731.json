@@ -1,0 +1,495 @@
+{
+  "generated_at": "2026-12-14 07:31 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "AI Chips",
+        "reason": "AI 칩 수요 강세와 관련 기업들의 실적 모멘텀이 주가에 반영되었습니다 (총 7건)",
+        "us_news_refs": [
+          11,
+          40,
+          45
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China - WSJ",
+            "title_ko": "Nvidia AI 칩, 중국 진입 막는 1밀리초 테스트",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5",
+            "published_at": "2026-12-14 02:00:00 KST"
+          },
+          {
+            "title": "Bill Gates Takes Aim at Trump's Corporate Interventions: 'Very Unusual' for a Republican Government - Benzinga",
+            "title_ko": "빌 게이츠, 트럼프 기업 개입 비판: 공화당 정부에 ‘매우 이례적’",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbWc0VnVwVmYzRzRMaEppTUlQUlQ3SWJxdnJKTjJnR3VqQ3FmSW4xamUxTW8xanhaQVRhWG9VRlViVERRU1lWZ3hqTU1yalBhUkJnT0poV0tFaU5JZWxYMFlQT0JkaklqYmpSMWFCVnlhWlZNSmtFTC1hbnU0ajJNWFVHTVNtemNDcjRCMkhuR2JwbmYwdlRLU0FsRi01aHdZMzZYR3BEREc0NXpraTNSTG8ta0tRdWF3c1JtZXFaclpJaEROMmdsMk5BdTgtMHdrcnJwOHBlYU9xTEFudkpOQTNybw?oc=5",
+            "published_at": "2026-12-13 18:05:27 KST"
+          },
+          {
+            "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest - The New York Times",
+            "title_ko": "샌프란시스코, 젠슨 황 닮은꼴 대회 개최",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZUZTJiLTFWUm1yMEhkLVdTNEczbDBYdjZyTno1NktmUnFPQmlOS0hDbTZMdWxkYzQtb3dtX0toRVBqM2IwNElpLTVDMV9PdTNWbWkxd3h5VExuOVBOWnd3TVhOc3dxa3ZkN1ZiU0hJcWo5c2NPclZVUVpQeWloeXdieFgxRWthc0s5d25GVGcweUtmaG5vTU1MZWY?oc=5",
+            "published_at": "2026-12-13 08:50:57 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전과 관련 기업들의 투자 확대가 시장의 주목을 받고 있습니다 (총 6건)",
+        "us_news_refs": [
+          6,
+          38,
+          39,
+          42,
+          43,
+          47
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Microsoft President Calls on Congress to Move Faster on AI Rules - Yahoo Finance",
+            "title_ko": "Microsoft 사장, AI 규제 신속 처리 촉구",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRKV2ZEN3g5cm04TE0xZHVSR3VBMGdsSFJxWlFybmJFTW5rYjlENlhhSXNCVTB6ck5aYzlJRzc3SnZuMzJpaWtLMEVCdW5ua3RzUG9YZjBXWGhUS0Mtb29QSzVjYVRYbl9HRE0wdnVDRVRwV2EtUm9HeG1jRnNqb2VnNlY2YVZESndJdURVVXYwZUJYSmFyamFnOVQ2ZmQ5bDZielV3?oc=5",
+            "published_at": "2026-12-14 03:25:35 KST"
+          },
+          {
+            "title": "Anthropic's Dario Amodei Rips Into His Peers, Saying They Lack a Real Understanding of the Tech They're Building - Futurism",
+            "title_ko": "Anthropic CEO Amodei, 동료들 비판, 기술 이해 부족 지적",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVkNPOTE3cHFZUUM5MTZfdDJ0a2J1VUJ0UFgtdHlxTGZFSThnR3dkTk0wbjYxR3BtZUhzTjl3WnFzLUIxdGxuV0VfVFl3ZlNCbnhuZGFmMEVuTmZnaXNZUk1hTXlHQldHSW5hZDZVMTFvUV9RVWV3cmVkVTlzQnRMS1ZTTHZiSmFINnRpM1pNSQ?oc=5",
+            "published_at": "2026-12-13 20:51:00 KST"
+          },
+          {
+            "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week - Yahoo Finance",
+            "title_ko": "AI 인프라 거래, Lutnick 의회 출석 앞두고 2가지 반박 예상",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbk42UlJmMHRMQm5nMTlCSWRvMTNQdXhEdmZSbnh0cWhxTWZVRUJaUmNzdUZYRlNGblBRMVVHWFFHdlAzeUdXWGR4TnpqeG9rVmNKT1pHa0VUTmtwNWxmeHlYbHN2aWJmVXBBVXNzY3dyZjg3ZUlyam9QWl90WG1lQVNnWFNNYjBlMDItNlhLM1cyZ1Y0NHBURFVsZ0ZnaXdaek1Ca1ZPcE8wVEE5OHF5eUZxNFlzd3dyZ3VtckFNS0FlMVBfOEpsd2pwZ3dQdFd0RHF3N1Z4ZUdBM0J5SElKdk4ydmxPUlNka2hKbENPZkEzVHdi?oc=5",
+            "published_at": "2026-12-13 20:00:00 KST"
+          },
+          {
+            "title": "Cyberattacks are ravaging the world. And AI is just getting started - CNN",
+            "title_ko": "사이버 공격 세계 강타. AI는 이제 막 시작",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKQWNkOWI3MXVOSVVTN0lmYnQ2eV9tTHAwRU1pRHJLcjlEYVNsWk55dkN4SDBWX3psRUZpVzVaaXRiOVVqMzBTZU5FS2hqM1RjT1J0OEExd1psOE1KRmdhOHA3dzdPSTEyNTc5Nk9QUVp3ZF82Z2c?oc=5",
+            "published_at": "2026-12-13 14:50:10 KST"
+          },
+          {
+            "title": "AI Bust Threat Gets Xi’s Attention as China Faces Off Against US - Bloomberg",
+            "title_ko": "AI 거품 위협, 시진핑 주석 관심 끌어, 중국, 미국과 대립",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzNGZ0NyVlpES01pQnpldktkRktHNzR1Tk5QWHduYVgwdXZrUU42LVg1YWxYRFFJdnVfYnlYZXlJVFZSaVZkdjM3UzRmZnQ2RFEwQlFHWGlBNGRPODdEMEJIT2xjdmFnMDU3SXRHUElieTl0SGVQckJybmFFMUtuMjhfdzhYbGE0T2dEcmc5a3FYU19hQU1GM1FVXzRYNUhWQlI0UGNBY2sydWFodmo1NTVEWllmdw?oc=5",
+            "published_at": "2026-12-13 14:00:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세와 관련 기업들의 실적 모멘텀이 주가에 반영되었습니다 (총 2건)",
+        "us_news_refs": [
+          10,
+          11,
+          40,
+          45
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Nvidia investors may be walking into a dangerous trap - Yahoo Finance",
+            "title_ko": "Nvidia 투자자, 위험한 함정 빠질 수도",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
+            "published_at": "2026-12-14 02:00:00 KST"
+          },
+          {
+            "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China - WSJ",
+            "title_ko": "Nvidia AI 칩, 중국 진입 막는 1밀리초 테스트",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5",
+            "published_at": "2026-12-14 02:00:00 KST"
+          },
+          {
+            "title": "Bill Gates Takes Aim at Trump's Corporate Interventions: 'Very Unusual' for a Republican Government - Benzinga",
+            "title_ko": "빌 게이츠, 트럼프 기업 개입 비판: 공화당 정부에 ‘매우 이례적’",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbWc0VnVwVmYzRzRMaEppTUlQUlQ3SWJxdnJKTjJnR3VqQ3FmSW4xamUxTW8xanhaQVRhWG9VRlViVERRU1lWZ3hqTU1yalBhUkJnT0poV0tFaU5JZWxYMFlQT0JkaklqYmpSMWFCVnlhWlZNSmtFTC1hbnU0ajJNWFVHTVNtemNDcjRCMkhuR2JwbmYwdlRLU0FsRi01aHdZMzZYR3BEREc0NXpraTNSTG8ta0tRdWF3c1JtZXFaclpJaEROMmdsMk5BdTgtMHdrcnJwOHBlYU9xTEFudkpOQTNybw?oc=5",
+            "published_at": "2026-12-13 18:05:27 KST"
+          },
+          {
+            "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest - The New York Times",
+            "title_ko": "샌프란시스코, 젠슨 황 닮은꼴 대회 개최",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZUZTJiLTFWUm1yMEhkLVdTNEczbDBYdjZyTno1NktmUnFPQmlOS0hDbTZMdWxkYzQtb3dtX0toRVBqM2IwNElpLTVDMV9PdTNWbWkxd3h5VExuOVBOWnd3TVhOc3dxa3ZkN1ZiU0hJcWo5c2NPclZVUVpQeWloeXdieFgxRWthc0s5d25GVGcweUtmaG5vTU1MZWY?oc=5",
+            "published_at": "2026-12-13 08:50:57 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [],
+    "top3_stocks": [],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "반도체",
+        "freq": 3,
+        "summary": "삼성전자가 국내 AI 반도체 기업 리벨리온에 3000억 원 규모의 지분 투자를 진행했다는 내용이 언급되었습니다. 이는 국내 AI 반도체 산업의 성장에 대한 기대감을 반영하는 것으로 해석됩니다.",
+        "refs": [
+          2,
+          9
+        ],
+        "reason": "삼성전자가 국내 AI 반도체 기업 리벨리온에 3000억 원 규모의 지분 투자를 진행했다는 내용이 언급되었습니다. 이는 국내 AI 반도체 산업의 성장에 대한 기대감을 반영하는 것으로 해석됩니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자, 국내 AI 반도체 기업 리벨리온에 3000억 지분 투자 | 부산 데이터센터 증설 가로막힌 MS, 일본행 검토 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=Ox0Wwy--0AA",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-14 05:27:17 KST"
+          },
+          {
+            "title": "삼성전자 248만주 발견",
+            "url": "https://www.youtube.com/watch?v=tX2guu7odzA",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-10 21:56:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "삼성전자의 국내 AI 반도체 기업 투자 소식과 함께, 빌 게이츠의 경고와 관련된 수혜주에 대한 언급이 있었습니다. 이는 AI 기술 발전과 관련된 투자 기회에 대한 관심을 시사합니다.",
+        "refs": [
+          2,
+          10
+        ],
+        "reason": "삼성전자의 국내 AI 반도체 기업 투자 소식과 함께, 빌 게이츠의 경고와 관련된 수혜주에 대한 언급이 있었습니다. 이는 AI 기술 발전과 관련된 투자 기회에 대한 관심을 시사합니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자, 국내 AI 반도체 기업 리벨리온에 3000억 지분 투자 | 부산 데이터센터 증설 가로막힌 MS, 일본행 검토 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=Ox0Wwy--0AA",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-14 05:27:17 KST"
+          },
+          {
+            "title": "빌게이츠가 쇼크 시점까지 찍었다? 섬뜩한 경고의 숨은 수혜주들",
+            "url": "https://www.youtube.com/watch?v=P_W08C0kiOc",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-08 20:31:12 KST"
+          }
+        ]
+      },
+      {
+        "name": "제약/바이오",
+        "freq": 1,
+        "summary": "글로벌 제약사들이 인비보 CAR-T 기술을 보유한 기업 인수에 조 단위 경쟁을 벌이고 있다는 내용이 다루어졌습니다. 이는 CAR-T 치료제 분야의 높은 성장 가능성과 기술력을 보여줍니다.",
+        "refs": [
+          6
+        ],
+        "reason": "글로벌 제약사들이 인비보 CAR-T 기술을 보유한 기업 인수에 조 단위 경쟁을 벌이고 있다는 내용이 다루어졌습니다. 이는 CAR-T 치료제 분야의 높은 성장 가능성과 기술력을 보여줍니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "인비보 CAR-T가 뭐길래?  글로벌 제약사들의 조 단위 인수 경쟁 | 큐로셀 김건수 대표, GC녹십자 손지연 유닛장 [더바이오]",
+            "url": "https://www.youtube.com/watch?v=08904PDcnMc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-13 15:00:06 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 3,
+        "summary": "삼성전자가 국내 AI 반도체 기업 리벨리온에 3000억 원 규모의 지분 투자를 단행했다는 소식이 전해졌습니다. 또한, 삼성전자와 관련된 248만 주의 발견에 대한 언급도 있었습니다.",
+        "refs": [
+          2,
+          9
+        ],
+        "reason": "삼성전자가 국내 AI 반도체 기업 리벨리온에 3000억 원 규모의 지분 투자를 단행했다는 소식이 전해졌습니다. 또한, 삼성전자와 관련된 248만 주의 발견에 대한 언급도 있었습니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자, 국내 AI 반도체 기업 리벨리온에 3000억 지분 투자 | 부산 데이터센터 증설 가로막힌 MS, 일본행 검토 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=Ox0Wwy--0AA",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-14 05:27:17 KST"
+          },
+          {
+            "title": "삼성전자 248만주 발견",
+            "url": "https://www.youtube.com/watch?v=tX2guu7odzA",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-10 21:56:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "MS",
+        "freq": 1,
+        "summary": "마이크로소프트(MS)가 부산 데이터센터 증설에 어려움을 겪고 있으며, 일본으로의 이전 검토를 하고 있다는 내용이 언급되었습니다. 이는 MS의 데이터센터 투자 전략 변화를 시사합니다.",
+        "refs": [
+          2
+        ],
+        "reason": "마이크로소프트(MS)가 부산 데이터센터 증설에 어려움을 겪고 있으며, 일본으로의 이전 검토를 하고 있다는 내용이 언급되었습니다. 이는 MS의 데이터센터 투자 전략 변화를 시사합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자, 국내 AI 반도체 기업 리벨리온에 3000억 지분 투자 | 부산 데이터센터 증설 가로막힌 MS, 일본행 검토 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=Ox0Wwy--0AA",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-14 05:27:17 KST"
+          }
+        ]
+      },
+      {
+        "name": "리벨리온",
+        "freq": 1,
+        "summary": "삼성전자가 국내 AI 반도체 기업인 리벨리온에 3000억 원 규모의 지분 투자를 진행했다는 내용이 언급되었습니다. 이는 리벨리온의 기술력과 성장 잠재력에 대한 시장의 평가를 반영합니다.",
+        "refs": [
+          2
+        ],
+        "reason": "삼성전자가 국내 AI 반도체 기업인 리벨리온에 3000억 원 규모의 지분 투자를 진행했다는 내용이 언급되었습니다. 이는 리벨리온의 기술력과 성장 잠재력에 대한 시장의 평가를 반영합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자, 국내 AI 반도체 기업 리벨리온에 3000억 지분 투자 | 부산 데이터센터 증설 가로막힌 MS, 일본행 검토 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=Ox0Wwy--0AA",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-14 05:27:17 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 2
+        },
+        {
+          "name": "Nutribullet",
+          "freq": 4
+        },
+        {
+          "name": "Rivian",
+          "freq": 4
+        },
+        {
+          "name": "AstraZeneca",
+          "freq": 3
+        },
+        {
+          "name": "Rhythm",
+          "freq": 3
+        },
+        {
+          "name": "Cybercab",
+          "freq": 3
+        },
+        {
+          "name": "Exxon",
+          "freq": 3
+        },
+        {
+          "name": "PepsiCo",
+          "freq": 2
+        },
+        {
+          "name": "Microsoft",
+          "freq": 2
+        },
+        {
+          "name": "Boeing",
+          "freq": 2
+        },
+        {
+          "name": "Anthropic",
+          "freq": 1
+        },
+        {
+          "name": "BP",
+          "freq": 1
+        },
+        {
+          "name": "American Airlines",
+          "freq": 1
+        },
+        {
+          "name": "Oracle",
+          "freq": 1
+        },
+        {
+          "name": "Micron",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI Chips",
+          "freq": 7
+        },
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "Home Appliances",
+          "freq": 4
+        },
+        {
+          "name": "Autonomous Driving",
+          "freq": 4
+        },
+        {
+          "name": "바이오",
+          "freq": 3
+        },
+        {
+          "name": "Obesity Drugs",
+          "freq": 3
+        },
+        {
+          "name": "Transportation Infrastructure",
+          "freq": 3
+        },
+        {
+          "name": "Credit Cards",
+          "freq": 3
+        },
+        {
+          "name": "LNG",
+          "freq": 3
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 2
+        },
+        {
+          "name": "Beverages",
+          "freq": 3
+        },
+        {
+          "name": "Aviation",
+          "freq": 2
+        },
+        {
+          "name": "AI Infrastructure",
+          "freq": 2
+        },
+        {
+          "name": "Healthcare",
+          "freq": 2
+        },
+        {
+          "name": "Data Labeling",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "freq": 1
+        },
+        {
+          "name": "태광산업",
+          "freq": 1
+        },
+        {
+          "name": "케이조선",
+          "freq": 1
+        },
+        {
+          "name": "유수홀딩스",
+          "freq": 1
+        },
+        {
+          "name": "한국카본",
+          "freq": 1
+        },
+        {
+          "name": "리벨리온",
+          "freq": 1
+        },
+        {
+          "name": "Palantir",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "가상자산",
+          "freq": 2
+        },
+        {
+          "name": "디지털 치료기기",
+          "freq": 2
+        },
+        {
+          "name": "부동산",
+          "freq": 1
+        },
+        {
+          "name": "주택 임대차",
+          "freq": 1
+        },
+        {
+          "name": "담합 기업 퇴출",
+          "freq": 1
+        },
+        {
+          "name": "공정거래",
+          "freq": 1
+        },
+        {
+          "name": "금리 인상",
+          "freq": 1
+        },
+        {
+          "name": "K팝",
+          "freq": 1
+        },
+        {
+          "name": "HBM",
+          "freq": 1
+        },
+        {
+          "name": "파운드리",
+          "freq": 1
+        },
+        {
+          "name": "AI 인프라",
+          "freq": 1
+        },
+        {
+          "name": "리츠",
+          "freq": 1
+        },
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "보안",
+          "freq": 1
+        },
+        {
+          "name": "정년 연장",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
