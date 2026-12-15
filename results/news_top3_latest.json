@@ -1,371 +1,46 @@
 {
-  "generated_at": "2026-12-15 07:31 KST",
+  "generated_at": "2026-12-15 20:01 KST",
   "phase": 2,
   "us": {
-    "top3_sectors": [
-      {
-        "name": "반도체",
-        "reason": "AI 칩 수요 강세와 관련 기업들의 실적 모멘텀이 지속되며 주목받고 있습니다 (총 7건)",
-        "us_news_refs": [
-          5,
-          17,
-          34,
-          35,
-          43,
-          81
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "Wall Street falls with chip stocks; AI concerns linger - Reuters",
-            "title_ko": "월스트리트, 칩 주식 하락, AI 우려 지속",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-            "published_at": "2026-12-15 06:01:31 KST"
-          },
-          {
-            "title": "Why Are Micron Technology Analysts Slashing Price Targets Ahead of Q1 Earnings? - Benzinga",
-            "title_ko": "Micron Technology, 1분기 실적 발표 전 분석가 목표가 하향 이유는?",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQ2Y5SS1keHBFRENaNzUyNXY3UHlCeVVzcE1vVklPQ2dNanNwOGhwbGdNNkxoV1NhaWdyWDVWYnBaYUFjZHEzdjhyNEpEdHRxbmVFWTlWVERxZndsQm16RGRQTWUyekFqcTVHNG1vNnl3STloT2ljWldGSmVoZGltNUNVMGptWUNoNElrZ2lrS1hjb2RHbmpyWW1aaDlJNVNROTdqdUZYY0Utd0lBell3dmJ1ZmgzUG45bVN2MWpoTXdXVHgzUlpYVjdzT0VveG9ockxMaENmQkNsT2ljYmNiT21KbW56Q2RS?oc=5",
-            "published_at": "2026-12-15 01:38:11 KST"
-          },
-          {
-            "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-            "title_ko": "Nvidia, 신규 클라우드 자금 조달 어려움으로 '높은 위험' 가능성",
-            "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-            "published_at": "2026-12-15 06:25:00 KST"
-          },
-          {
-            "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-            "title_ko": "상원의원, Nvidia AI 칩 중국 및 동남아시아 판매 즉각 중단 촉구",
-            "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
-            "published_at": "2026-12-15 06:23:00 KST"
-          },
-          {
-            "title": "Europe's birds are featured on redesigned euro banknotes instead of Beethoven and Cervantes - AP News",
-            "title_ko": "유로 지폐 디자인 변경, 베토벤 대신 유럽 새 등장",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3ctVXlMM3RLYnE3ZDZ1UFRJZlExQVlmcFpOWEFZWXBFVnJpMzYtOFR5aVdsVkFHU3NPTDdCaDhVcC16ekRfcGZxNTRJUVRvVXdicFhNdDhWNXdOckJMS25yN21WeHZ6RHI5LThGMExIOUJBUnN6Vm1fQkNpRlhrTDI2VjVJcWtDYThoeVoxb05uUV9CYXlTUXJ6SQ?oc=5",
-            "published_at": "2026-12-15 03:27:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "AI",
-        "reason": "AI 기술 발전과 관련 기업들의 실적 발표가 이어지며 시장의 높은 관심을 받고 있습니다 (총 3건)",
-        "us_news_refs": [
-          5,
-          7,
-          8,
-          10,
-          14,
-          15,
-          26,
-          33,
-          34,
-          35,
-          41,
-          43,
-          49
-        ],
-        "related_news": [
-          {
-            "title": "Wall Street falls with chip stocks; AI concerns linger - Reuters",
-            "title_ko": "월스트리트, 칩 주식 하락, AI 우려 지속",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-            "published_at": "2026-12-15 06:01:31 KST"
-          },
-          {
-            "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows - Reuters",
-            "title_ko": "미국 우주, 에너지, 특허 기관, 새로운 AI 해킹 파동에 타격",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
-            "published_at": "2026-12-15 04:29:57 KST"
-          },
-          {
-            "title": "Dario Amodei says Anthropic AI models safe to release despite risks - Fox News",
-            "title_ko": "다리오 아모데이, Anthropic AI 모델 위험에도 출시 안전",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OOU1jeVRkS09DWldjQkxMVFRTaXAySW9rUTRTZEltME9qaXBsR3VtM0xVTWtxVGpqS3hsZU1lbDZNd1NvYTRsaHZZbWdab0Jrc0VZTGEwdkVPTUZuR1piMEpVN3VvYmROODkyMk84Q25ma0lwdXAtd3R2T09LRFk?oc=5",
-            "published_at": "2026-12-15 04:05:29 KST"
-          },
-          {
-            "title": "Anthropic Stock Gains From New Buy Ratings - Barron's",
-            "title_ko": "Anthropic 주식, 신규 매수 등급으로 상승",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85eFM3NHM4WkxlLXBoZDNHYXpNczl2TDVYVUdxZVVRTFN3WlhkVWhPN2Fia2NGeFlfbURiUUlGNnBOT1lsZC1lNGtBbnppWTVVVEd4LVpHUTVEN2RTTlMxYVRtUlBZLXFiU0tHejk5NGdUakU?oc=5",
-            "published_at": "2026-12-15 03:48:00 KST"
-          },
-          {
-            "title": "Google Takes on Meta’s Muse With Gemini Agent - WIRED",
-            "title_ko": "Google, Gemini Agent로 Meta의 Muse에 도전",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HOEpjZFZQekZoeGdLZ1MzNy02MnZJak8xMEFpM1Q4LXB3VUR0Ymg1Z1VaN0xmYzFUM3pKbmRaU2o1bWRTaDFicy15UXRYQ1pEa2t2YWlnZS1MY0R0NjR5OHJtMktmV3RqdTYwWHpsNEg4RUhvLXBWdklhOFRZdw?oc=5",
-            "published_at": "2026-12-15 02:01:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "클라우드",
-        "reason": "데이터센터 투자 확대와 AI 서비스 성장에 따른 클라우드 인프라 수요 증가가 부각되고 있습니다 (총 3건)",
-        "us_news_refs": [
-          15,
-          25,
-          33
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue - CNBC",
-            "title_ko": "Oracle 주가, 실적 호조 및 클라우드 매출 80% 급증에 상승",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05Rld5OVdoTWpGRXZ6YjAtYXpFWXc3VndSbV9nb1pkWEdMNGl2ZnlCQnBranVwRS15TlBIWW92dVAyMkd3S254MTdZX0d2SGM1LTZ6aUpBbG8ybUxCSl9fQVg3TzRQVElvXzZ2VGZqaVpYc1hXZnJyRnBiMmjSAYIBQVVfeXFMTWpaLWJMcjNQUlhycFpSWi1DdzBWNFdGOExVaV9Jc0M0NGVLTzh6MWthWjItdzFBMXlLd0pNYWIxdmFibEdqb3hyZFYwRkphSXpYakc0QmUwVnBMZ2R1WlFycFU4cGdseGtGT0ItZWhyLVNCbHcwR3lERDZtNnJFV3M0Zw?oc=5",
-            "published_at": "2026-12-15 02:00:01 KST"
-          },
-          {
-            "title": "Oracle’s contracted backlog falls despite $42 billion in new deals",
-            "title_ko": "Oracle, 신규 계약 420억 달러에도 수주 잔고 감소",
-            "url": "https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878",
-            "published_at": "2026-12-15 07:07:03 KST"
-          },
-          {
-            "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-            "title_ko": "Oracle 주가, 실적 호조 및 신규 클라우드 계약에 급등",
-            "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-            "published_at": "2026-12-15 06:30:00 KST"
-          }
-        ]
-      }
-    ],
-    "top3_stocks": [
-      {
-        "name": "Boeing",
-        "reason": "항공우주 산업의 중요성과 함께 관련 규제 및 생산 이슈가 시장의 주목을 받고 있습니다 (총 5건)",
-        "us_news_refs": [
-          9,
-          31,
-          42,
-          47
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "Boeing to cut more than 800 workers in Washington state - CNBC",
-            "title_ko": "Boeing, 워싱턴주 800명 이상 감원",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWdSMldKZXVxak5HczRUdm1tYUx2c19Xd3lrTDY4c1JHZlByTkxnLW9FWEtmMlAzR2ZEcnZCcm5vUG1ia0VSSUNwTWhzQkp5NE5oNkdGbWMyM0Zuc2FORUNvOFFOSnhnZEoyS3hzdTRlLVVxVGdRU2RUbTZTNGM3d2FvajlDVTRqUUZRczM5MUFDdjZGWFNB0gGcAUFVX3lxTE1XaU8yMWttb19OS0JiMHY3dU5OUWNIUkp1SldVekdsODFqY1Fxei1rdUpvZ1BlZ19JSlN1SXpmelN4VnB2MV9Mb05LSWxxOEJNRDktR1VqOTdtbXpOa2tibjhxOUY2U0FfUmZlcG8wWFE0eDlEMk5nSFI1eGpqSjdIQ09iZ0tZMGYxbDRrdVZwbjRGOUVmT0pfbUZfQQ?oc=5",
-            "published_at": "2026-12-15 03:51:14 KST"
-          },
-          {
-            "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
-            "title_ko": "Boeing 턴어라운드, 엔진 수리 난항으로 현금 흐름 악화",
-            "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
-            "published_at": "2026-12-15 06:39:00 KST"
-          },
-          {
-            "title": "Boeing to cut more than 800 workers in Washington state",
-            "title_ko": "Boeing, 워싱턴주 800명 이상 감원",
-            "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-            "published_at": "2026-12-15 04:25:52 KST"
-          },
-          {
-            "title": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing - WSJ",
-            "title_ko": "Boeing 777X, GE9X 엔진 수리 테스트 실패로 또 차질",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFVhazJ1WnlOTXhXblZVdmFrVWJVN3NkV1Qtd3VvTEFwTFdpSE1udjBMZ1BfMjdLdTJrbDd0MTlwX19LV2YwdlZaYm1YRlBPQTR0dm5ZZWRMU2VWekJJdmxFZC0wVG9NNzBacGJTdGdMTFBHcmowdGtYVGVRUUZBWDdweEMtdEJzMU01el9mTkg2dWs0TTdMVVIxbmhBVjRKQ29ac2FqTVpvUUFmSFpod20zWQ?oc=5",
-            "published_at": "2026-12-15 01:18:51 KST"
-          }
-        ]
-      },
-      {
-        "name": "Oracle",
-        "reason": "클라우드 서비스 확장 및 AI 관련 투자 소식이 주가에 긍정적인 영향을 미치며 주목받고 있습니다 (총 4건)",
-        "us_news_refs": [
-          2,
-          5,
-          15,
-          25,
-          33
-        ],
-        "related_news": [
-          {
-            "title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus - Yahoo Finance",
-            "title_ko": "다우, S&P 500, 나스닥 하락, 기술주 약세, Oracle 실적 주목",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUUV0M2x2aEdiNnhVdGFXeGRvXzhyYndMcW5uVDI5NTJVdlU1NWxwOUdmaTR5SVZtcFZUeG95WVFldlVYSGNJOXBDeTdaVU5uX1plYXVKcEc1N1pPVVczRGh6OWdSdFpKRl84SFFFVXlyY1h5NmFobDRoYmhpbkFsZ0Y3RldyaFByQnhMWk00MWNvbkR3N2dULWlNVjZna2x5a3BqQUkwX1R4WkNrSl9MaEh5MXg4aG9QUUE?oc=5",
-            "published_at": "2026-12-15 06:23:38 KST"
-          },
-          {
-            "title": "Wall Street falls with chip stocks; AI concerns linger - Reuters",
-            "title_ko": "월스트리트, 칩 주식 하락, AI 우려 지속",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-            "published_at": "2026-12-15 06:01:31 KST"
-          },
-          {
-            "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue - CNBC",
-            "title_ko": "Oracle 주가, 실적 호조 및 클라우드 매출 80% 급증에 상승",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05Rld5OVdoTWpGRXZ6YjAtYXpFWXc3VndSbV9nb1pkWEdMNGl2ZnlCQnBranVwRS15TlBIWW92dVAyMkd3S254MTdZX0d2SGM1LTZ6aUpBbG8ybUxCSl9fQVg3TzRQVElvXzZ2VGZqaVpYc1hXZnJyRnBiMmjSAYIBQVVfeXFMTWpaLWJMcjNQUlhycFpSWi1DdzBWNFdGOExVaV9Jc0M0NGVLTzh6MWthWjItdzFBMXlLd0pNYWIxdmFibEdqb3hyZFYwRkphSXpYakc0QmUwVnBMZ2R1WlFycFU4cGdseGtGT0ItZWhyLVNCbHcwR3lERDZtNnJFV3M0Zw?oc=5",
-            "published_at": "2026-12-15 02:00:01 KST"
-          },
-          {
-            "title": "Oracle’s contracted backlog falls despite $42 billion in new deals",
-            "title_ko": "Oracle, 신규 계약 420억 달러에도 수주 잔고 감소",
-            "url": "https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878",
-            "published_at": "2026-12-15 07:07:03 KST"
-          },
-          {
-            "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-            "title_ko": "Oracle 주가, 실적 호조 및 신규 클라우드 계약에 급등",
-            "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-            "published_at": "2026-12-15 06:30:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "Nvidia",
-        "reason": "AI 칩 수요 증가와 빅테크 기업들의 투자 확대가 지속적으로 주가 상승 동력으로 작용하고 있습니다 (총 2건)",
-        "us_news_refs": [
-          3,
-          5,
-          6,
-          34,
-          35,
-          43
-        ],
-        "related_news": [
-          {
-            "title": "Jensen Huang pulls out of Trump’s G20 gathering - Politico",
-            "title_ko": "젠슨 황, 트럼프 G20 회의 불참",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWRnSG5TYThRYjgzc2pyZW9DTkpkOTl1Yy1yTER3OWlrdnRxQ3RMNDhkYXB0YjZTMllzN0hoV0RUcFJmV1hNX1hXbXJDVUhBaTNKZ3pDZURCeGVtMkdMNzZ4VGxiLVRVdXpZYkxsNGNNQUpsMDd6TWJrMjZjY2k2dFF2cGxNaHZDLXpqc29jZmItTWtjWFMwZktTSGJNdU9KUG9QM0dtT1dLSnhZbGRmaTB2X05CM0U?oc=5",
-            "published_at": "2026-12-15 06:09:00 KST"
-          },
-          {
-            "title": "Wall Street falls with chip stocks; AI concerns linger - Reuters",
-            "title_ko": "월스트리트, 칩 주식 하락, AI 우려 지속",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-            "published_at": "2026-12-15 06:01:31 KST"
-          },
-          {
-            "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now? - Investor's Business Daily",
-            "title_ko": "Nvidia 주가 2026년 30% 하락 속 신저가, 지금 매수할까?",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5",
-            "published_at": "2026-12-15 04:52:00 KST"
-          },
-          {
-            "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-            "title_ko": "Nvidia, 신규 클라우드 자금 조달 어려움으로 '높은 위험' 가능성",
-            "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-            "published_at": "2026-12-15 06:25:00 KST"
-          },
-          {
-            "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-            "title_ko": "상원의원, Nvidia AI 칩 중국 및 동남아시아 판매 즉각 중단 촉구",
-            "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
-            "published_at": "2026-12-15 06:23:00 KST"
-          }
-        ]
-      }
-    ],
+    "top3_sectors": [],
+    "top3_stocks": [],
     "outlook": {
       "sectors": [],
       "stocks": []
     },
     "collected": {
-      "news": 50
+      "news": 24
     }
   },
   "kr": {
     "top3_sectors": [
       {
-        "name": "반도체",
-        "reason": "AI 반도체 수요 증가와 HBM 기술 경쟁 심화가 국내 반도체 기업들의 실적 개선 기대감을 높이고 있습니다 (총 6건)",
+        "name": "조선업",
+        "reason": "조선업 관련 수주 및 사업 소식이 지속적으로 보도되었습니다 (총 3건)",
         "kr_news_refs": [
-          1,
-          3,
-          7,
-          16,
-          28,
-          43,
-          47,
-          54,
-          81
+          85,
+          86,
+          94
         ],
+        "_weak_signal": true,
         "related_news": [
           {
-            "title": "오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보) - 연합인포맥스",
+            "title": "조선업 고용 회복에도 … 청년은 돌아오지 않았다",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wMC1rWF9JMDBGVW1qcEh5SERhRlU2cmh3emFuS2Y2T1BiaTU5VlhFNXNHLWZ5N2pXcVo5S0pMM2xEdF9iUU9yR2x2d2lURFk2ams5LUZTZUVuQ0tVX3gxNWh6czUxdVptUU11YWtmZE4?oc=5",
-            "published_at": "2026-12-15 06:48:33 KST"
+            "url": "https://www.mk.co.kr/news/society/12234959",
+            "published_at": "2026-12-15 17:56:17 KST"
           },
           {
-            "title": "[뉴욕증시] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락 - 연합인포맥스",
+            "title": "조선 구조조정 10년의 그늘 … 일감 늘었지만 골목 비고 우울 깊어져",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NY29FczZ5Q3VtMTd5OXpScUVqd01fMDdPem5WbS16d3RvR1VORkhrN1lSc05DdDlLY0hGUXdoN3E5SXVPMHl6dTNQYXdIbk5XelVSTThmR08zcmEyM1h6SmhiR1J4Y0lKVlVoRWhGYkg?oc=5",
-            "published_at": "2026-12-15 06:23:23 KST"
+            "url": "https://www.mk.co.kr/news/economy/12234960",
+            "published_at": "2026-12-15 17:56:17 KST"
           },
           {
-            "title": "\"세계 경제 225조 증발, 한국·대만 최대 타격\"…AI 거품 충격 시나리오 - 머니투데이",
+            "title": "조선업 무너진 도시, 이혼·우울증 급증",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNcVZYdEl4V2hHMkRNNFpia3FPWkJsZ1VpT2ZIak9IZFl0dHVFRlNTb19TSXF1dFFHQ1dGcHhnZjByMkpSZVo3eTZQLWNYRnhLc2JtbDczUzQtc1hzeVZNMjJLYWdxRlF10gFuQVVfeXFMTjZIUTEzZUxYazlkWUlXZEoyS0FyUVVobzJMbXBtNHNjWkc3Zko3aWtqLTNkQ1pBcGZXbjh3QTZweWpTQVJaUVY3QzNsN0dKQmM0WjVUUXd6dTlZa1RESW9XNlY5UVJaZ0F6bkhHUVE?oc=5",
-            "published_at": "2026-12-15 04:47:03 KST"
-          },
-          {
-            "title": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"<닛케이>",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261215014900073",
-            "published_at": "2026-12-15 07:10:32 KST"
-          },
-          {
-            "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 15일)",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12233894",
-            "published_at": "2026-12-15 07:00:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "AI",
-        "reason": "글로벌 AI 시장 성장과 함께 국내 기업들의 AI 기술 개발 및 서비스 확장에 대한 관심이 높아지고 있습니다 (총 4건)",
-        "kr_news_refs": [
-          1,
-          3,
-          6,
-          7,
-          8,
-          17,
-          24,
-          43,
-          44,
-          46,
-          47,
-          49,
-          51,
-          61,
-          62,
-          69,
-          70,
-          72
-        ],
-        "related_news": [
-          {
-            "title": "오라클, 데이터센터 호조에 실적 예상 상회…시간외서 주가 급등(상보) - 연합인포맥스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wMC1rWF9JMDBGVW1qcEh5SERhRlU2cmh3emFuS2Y2T1BiaTU5VlhFNXNHLWZ5N2pXcVo5S0pMM2xEdF9iUU9yR2x2d2lURFk2ams5LUZTZUVuQ0tVX3gxNWh6czUxdVptUU11YWtmZE4?oc=5",
-            "published_at": "2026-12-15 06:48:33 KST"
-          },
-          {
-            "title": "[뉴욕증시] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락 - 연합인포맥스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NY29FczZ5Q3VtMTd5OXpScUVqd01fMDdPem5WbS16d3RvR1VORkhrN1lSc05DdDlLY0hGUXdoN3E5SXVPMHl6dTNQYXdIbk5XelVSTThmR08zcmEyM1h6SmhiR1J4Y0lKVlVoRWhGYkg?oc=5",
-            "published_at": "2026-12-15 06:23:23 KST"
-          },
-          {
-            "title": "NASA·美에너지부 등 80여곳 무더기 AI해킹‥\"MS 취약점 악용\" - MBC 뉴스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0S1gxMXJiVWtsbjBkb043NXU2SGxNNHNUU3JHZ0pzRzh0ZmZUUTItR2dWSUFmSGdtaVl2c1pkOUlPY2s3S0dyTDBRa2NJUFRrcGhxcmZxb0Q2LXM0eUp2dG9jZm9zTGJFdXV2cVdHWlBrYUNwT0HSAXZBVV95cUxNQVJ6eWVyQlNJWVV6LVFxeWVOZmVxOUpHdGc2bENHV0Myc2RZdkQzOVdzaGpYYzNsdnVMdGZMQjNPQnVxZ0U3TGZmSUt1LXI1YkFqQXBFcHFCTUFRVWpqUmR4dEJRbUdUNzlCc3R6QlNheDlmbTN3?oc=5",
-            "published_at": "2026-12-15 06:09:26 KST"
-          },
-          {
-            "title": "\"세계 경제 225조 증발, 한국·대만 최대 타격\"…AI 거품 충격 시나리오 - 머니투데이",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNcVZYdEl4V2hHMkRNNFpia3FPWkJsZ1VpT2ZIak9IZFl0dHVFRlNTb19TSXF1dFFHQ1dGcHhnZjByMkpSZVo3eTZQLWNYRnhLc2JtbDczUzQtc1hzeVZNMjJLYWdxRlF10gFuQVVfeXFMTjZIUTEzZUxYazlkWUlXZEoyS0FyUVVobzJMbXBtNHNjWkc3Zko3aWtqLTNkQ1pBcGZXbjh3QTZweWpTQVJaUVY3QzNsN0dKQmM0WjVUUXd6dTlZa1RESW9XNlY5UVJaZ0F6bkhHUVE?oc=5",
-            "published_at": "2026-12-15 04:47:03 KST"
-          },
-          {
-            "title": "AI 위협 고조에도 미중 합의 마련 ‘요원’…G20서 합의 모색하는 중견국들 - KBS 뉴스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ka25wOTJ3ck8xVUVaQ2F3clQ3N2trZU1WbFEyOS00eDVjbzBQZ0hUV2dGUmEtMk4zcWdxbkhoTFNwcDA0cG9Ia0lhS2JlcTFRdnBiRTdkcUFwM0U?oc=5",
-            "published_at": "2026-12-15 04:03:00 KST"
+            "url": "https://www.mk.co.kr/news/economy/12234950",
+            "published_at": "2026-12-15 17:48:59 KST"
           }
         ]
       }
@@ -382,51 +57,58 @@
   "youtube": {
     "top3_sectors": [
       {
-        "name": "부동산",
+        "name": "반도체",
         "freq": 3,
-        "summary": "서울 및 경기도 지역의 부동산 시장 전망에 대한 부정적인 예측이 제시되었습니다. 일부 영상에서는 특정 지역의 아파트 매도를 권고하며 시장의 급격한 변화 가능성을 언급했습니다.",
+        "summary": "2028년 감익 우려이슈가 반영된 반도체 주가에 대한 논의가 있습니다. 2027년 재평가 가능성에 대한 근거가 제시되며, AI 수요와 연관된 반도체 섹터의 전망이 언급되었습니다.",
         "refs": [
+          3,
           5,
-          6,
-          8
+          7
         ],
-        "reason": "서울 및 경기도 지역의 부동산 시장 전망에 대한 부정적인 예측이 제시되었습니다. 일부 영상에서는 특정 지역의 아파트 매도를 권고하며 시장의 급격한 변화 가능성을 언급했습니다.",
+        "reason": "2028년 감익 우려이슈가 반영된 반도체 주가에 대한 논의가 있습니다. 2027년 재평가 가능성에 대한 근거가 제시되며, AI 수요와 연관된 반도체 섹터의 전망이 언급되었습니다.",
         "related_videos": [
           {
-            "title": "서울, 경기도 집값 충격적 전망, 곧 부동산 시장 쑥대밭 된다 (박원갑 박사)",
-            "url": "https://www.youtube.com/watch?v=40Zp3XGYR6I",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-14 20:00:24 KST"
+            "title": "[26.12.15 오후 방송 전체보기] 등 돌린 외국인에 시장 흘러내렸다...삼전닉스 하락세 지속, 오천피 회복 전략은?",
+            "url": "https://www.youtube.com/watch?v=aYj1RJd-0-o",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-15 19:12:55 KST"
           },
           {
-            "title": "한국 부동산 싹다 물갈이 된다, 서울, 경기도 아파트 '이곳' 사세요 (고미연 대표)",
-            "url": "https://www.youtube.com/watch?v=1UXvv3Gb2fE",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-14 18:30:35 KST"
+            "title": "2028년 감익 우려까지 반영한 반도체 주가…2027년 삼전닉스의 재평가를 기대하는 근거 | 홍선애, 김병연 NH투자증권 이사 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=KN7wS4Dw0x8",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-15 18:11:41 KST"
           },
           {
-            "title": "'이곳 아파트는' 당장 팔아라, 목숨마저 위험할 수 있습니다 (김시덕 박사)",
-            "url": "https://www.youtube.com/watch?v=cT3n-Uenzxw",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-14 17:30:19 KST"
+            "title": "[12월 15일 마감시황] 외국인 매도·금리 역전에 흔들린 코스피…연말 수급부터 내년 AI 수요까지ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=yZtl4cn2Q5o",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-15 17:21:11 KST"
           }
         ]
       },
       {
-        "name": "AI 반도체",
+        "name": "AI",
         "freq": 2,
-        "summary": "AI 반도체 관련 시장의 자금 흐름에 대한 우려가 제기되었습니다. AI 반도체 담보 대출 규모가 언급되었으며, 관련 기술의 약한 고리에 대한 분석이 포함되었습니다.",
+        "summary": "AI 투자 심리 위축에 대한 언급이 있습니다. 또한, AI 약한 고리 문제와 관련된 엔비디아의 자금줄 이슈가 제기되었으며, 내년 AI 수요에 대한 전망도 포함되었습니다.",
         "refs": [
-          2,
-          3
+          1,
+          7,
+          8
         ],
-        "reason": "AI 반도체 관련 시장의 자금 흐름에 대한 우려가 제기되었습니다. AI 반도체 담보 대출 규모가 언급되었으며, 관련 기술의 약한 고리에 대한 분석이 포함되었습니다.",
+        "reason": "AI 투자 심리 위축에 대한 언급이 있습니다. 또한, AI 약한 고리 문제와 관련된 엔비디아의 자금줄 이슈가 제기되었으며, 내년 AI 수요에 대한 전망도 포함되었습니다.",
         "related_videos": [
           {
-            "title": "트럼프 \"중국과 원유 정제 합의 희망\" vs 시진핑 \"보호주의 안 돼\" | AI 반도체 담보 대출 '300조 원' | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
-            "url": "https://www.youtube.com/watch?v=zQPppYydzjQ",
+            "title": "시원하게 뚫지 못하는 코스피 5,000... 확실하게 '공격 투자' 해도 될까? (박세익, 정의훈 | 주식프리미어리그)",
+            "url": "https://www.youtube.com/watch?v=aI6bA67IGb0",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-15 20:00:04 KST"
+          },
+          {
+            "title": "[12월 15일 마감시황] 외국인 매도·금리 역전에 흔들린 코스피…연말 수급부터 내년 AI 수요까지ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=yZtl4cn2Q5o",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-15 05:31:10 KST"
+            "published_at": "2026-12-15 17:21:11 KST"
           },
           {
             "title": "엔비디아 자금줄 뚝 끊긴다?  AI 약한고리 문제 결국 터질까",
@@ -437,33 +119,87 @@
         ]
       },
       {
-        "name": "클라우드",
-        "freq": 1,
-        "summary": "오라클의 클라우드 부문 호실적이 뉴욕 증시 기술주 상승에 영향을 미친 것으로 분석되었습니다. 이는 클라우드 서비스의 성장성과 수익성을 보여주는 사례로 언급되었습니다.",
+        "name": "부동산",
+        "freq": 2,
+        "summary": "30대 1주택자 대상 세금 호재로 10억~20억대 아파트 상승 가능성이 언급되었습니다. 또한, 서울 집값 하락세와 강남 불패 신화의 종료 가능성에 대한 분석이 포함되었습니다.",
         "refs": [
-          1
+          2,
+          4
         ],
-        "reason": "오라클의 클라우드 부문 호실적이 뉴욕 증시 기술주 상승에 영향을 미친 것으로 분석되었습니다. 이는 클라우드 서비스의 성장성과 수익성을 보여주는 사례로 언급되었습니다.",
-        "_weak_signal": true,
+        "reason": "30대 1주택자 대상 세금 호재로 10억~20억대 아파트 상승 가능성이 언급되었습니다. 또한, 서울 집값 하락세와 강남 불패 신화의 종료 가능성에 대한 분석이 포함되었습니다.",
         "related_videos": [
           {
-            "title": "뉴욕증시, 기술주 상승 출발 이후 차익 매물 출회…오라클, 클라우드 호실적 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=KLLPVCrGqTc",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-15 07:17:49 KST"
+            "title": "30대 1주택자 역대급 세금 호재, 10억~20억대 아파트가 뜹니다 (박원갑 박사)",
+            "url": "https://www.youtube.com/watch?v=ljqvvWP0TLg",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-15 19:30:25 KST"
+          },
+          {
+            "title": "95주 만에 서울 집값 꺾였어요, 강남 불패 2027년 끝났습니다 (박원갑 박사)",
+            "url": "https://www.youtube.com/watch?v=JSrwk4bM8nw",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-15 18:30:09 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "Nvidia",
-        "freq": 1,
-        "summary": "엔비디아의 자금줄이 끊길 수 있다는 가능성이 제기되었습니다. AI 시장에서의 엔비디아의 역할과 관련된 잠재적 위험 요인이 분석되었습니다.",
+        "name": "삼성전자",
+        "freq": 2,
+        "summary": "삼성전자와 SK하이닉스의 하락세 지속에 대한 언급이 있습니다. 2028년 감익 우려을 반영한 반도체 주가 분석에서 삼성전자의 2027년 재평가 근거가 제시되었습니다.",
         "refs": [
-          3
+          3,
+          5
         ],
-        "reason": "엔비디아의 자금줄이 끊길 수 있다는 가능성이 제기되었습니다. AI 시장에서의 엔비디아의 역할과 관련된 잠재적 위험 요인이 분석되었습니다.",
+        "reason": "삼성전자와 SK하이닉스의 하락세 지속에 대한 언급이 있습니다. 2028년 감익 우려을 반영한 반도체 주가 분석에서 삼성전자의 2027년 재평가 근거가 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "[26.12.15 오후 방송 전체보기] 등 돌린 외국인에 시장 흘러내렸다...삼전닉스 하락세 지속, 오천피 회복 전략은?",
+            "url": "https://www.youtube.com/watch?v=aYj1RJd-0-o",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-15 19:12:55 KST"
+          },
+          {
+            "title": "2028년 감익 우려까지 반영한 반도체 주가…2027년 삼전닉스의 재평가를 기대하는 근거 | 홍선애, 김병연 NH투자증권 이사 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=KN7wS4Dw0x8",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-15 18:11:41 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 2,
+        "summary": "삼성전자와 함께 SK하이닉스의 하락세 지속에 대한 언급이 있습니다. 반도체 섹터 분석에서 2028년 감익 우려와 2027년 재평가 가능성이 논의되었습니다.",
+        "refs": [
+          3,
+          5
+        ],
+        "reason": "삼성전자와 함께 SK하이닉스의 하락세 지속에 대한 언급이 있습니다. 반도체 섹터 분석에서 2028년 감익 우려와 2027년 재평가 가능성이 논의되었습니다.",
+        "related_videos": [
+          {
+            "title": "[26.12.15 오후 방송 전체보기] 등 돌린 외국인에 시장 흘러내렸다...삼전닉스 하락세 지속, 오천피 회복 전략은?",
+            "url": "https://www.youtube.com/watch?v=aYj1RJd-0-o",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-15 19:12:55 KST"
+          },
+          {
+            "title": "2028년 감익 우려까지 반영한 반도체 주가…2027년 삼전닉스의 재평가를 기대하는 근거 | 홍선애, 김병연 NH투자증권 이사 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=KN7wS4Dw0x8",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-15 18:11:41 KST"
+          }
+        ]
+      },
+      {
+        "name": "엔비디아",
+        "freq": 1,
+        "summary": "엔비디아의 자금줄이 끊길 수 있다는 가능성과 AI 약한 고리 문제 발생 여부에 대한 분석이 제기되었습니다.",
+        "refs": [
+          8
+        ],
+        "reason": "엔비디아의 자금줄이 끊길 수 있다는 가능성과 AI 약한 고리 문제 발생 여부에 대한 분석이 제기되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -471,42 +207,6 @@
             "url": "https://www.youtube.com/watch?v=j20BI5jMd7I",
             "channel_name": "소수몽키",
             "published_at": "2026-12-14 22:18:33 KST"
-          }
-        ]
-      },
-      {
-        "name": "Oracle",
-        "freq": 1,
-        "summary": "오라클의 클라우드 부문 호실적이 언급되었습니다. 이는 기술주 상승의 한 요인으로 작용했으며, 클라우드 서비스의 성과를 보여주는 사례로 제시되었습니다.",
-        "refs": [
-          1
-        ],
-        "reason": "오라클의 클라우드 부문 호실적이 언급되었습니다. 이는 기술주 상승의 한 요인으로 작용했으며, 클라우드 서비스의 성과를 보여주는 사례로 제시되었습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "뉴욕증시, 기술주 상승 출발 이후 차익 매물 출회…오라클, 클라우드 호실적 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=KLLPVCrGqTc",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-15 07:17:49 KST"
-          }
-        ]
-      },
-      {
-        "name": "Tesla",
-        "freq": 1,
-        "summary": "일론 머스크와 테슬라의 스페이스X 합병 실패 발표가 언급되었습니다. 합병의 배경과 실패 원인에 대한 분석이 포함되었습니다.",
-        "refs": [
-          7
-        ],
-        "reason": "일론 머스크와 테슬라의 스페이스X 합병 실패 발표가 언급되었습니다. 합병의 배경과 실패 원인에 대한 분석이 포함되었습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "머스크가 K-주식시장에서 배워야 하는 것",
-            "url": "https://www.youtube.com/watch?v=8v6IGo-qLr8",
-            "channel_name": "슈카월드",
-            "published_at": "2026-12-14 18:23:13 KST"
           }
         ]
       }
@@ -517,109 +217,57 @@
     "us": {
       "stocks": [
         {
-          "name": "Oracle",
-          "freq": 4
+          "name": "Zimmer Biomet",
+          "freq": 1
+        },
+        {
+          "name": "VEON",
+          "freq": 1
+        },
+        {
+          "name": "RWS",
+          "freq": 1
+        },
+        {
+          "name": "Tesla",
+          "freq": 1
         },
         {
           "name": "Nvidia",
-          "freq": 2
+          "freq": 1
         },
         {
-          "name": "Boeing",
-          "freq": 5
+          "name": "GGL Resources",
+          "freq": 1
         },
         {
-          "name": "Anthropic",
+          "name": "Walmart",
+          "freq": 1
+        },
+        {
+          "name": "ASM",
+          "freq": 1
+        },
+        {
+          "name": "Oracle",
           "freq": 1
         },
         {
           "name": "Stellantis",
-          "freq": 3
-        },
-        {
-          "name": "Micron Technology",
-          "freq": 2
-        },
-        {
-          "name": "Bristol-Myers Squibb",
-          "freq": 2
-        },
-        {
-          "name": "Trump Media",
           "freq": 1
         },
         {
-          "name": "Kalshi",
-          "freq": 1
-        },
-        {
-          "name": "Alphabet",
-          "freq": 1
-        },
-        {
-          "name": "Meta",
-          "freq": 1
-        },
-        {
-          "name": "JPMorgan",
-          "freq": 1
-        },
-        {
-          "name": "Apple",
-          "freq": 1
-        },
-        {
-          "name": "Chipotle",
-          "freq": 1
-        },
-        {
-          "name": "Relay Therapeutics",
+          "name": "Boeing",
           "freq": 1
         }
       ],
       "sectors": [
         {
           "name": "AI",
-          "freq": 3
-        },
-        {
-          "name": "반도체",
-          "freq": 7
-        },
-        {
-          "name": "클라우드",
-          "freq": 3
-        },
-        {
-          "name": "사이버 보안",
-          "freq": 3
-        },
-        {
-          "name": "항공우주",
-          "freq": 3
-        },
-        {
-          "name": "자동차",
-          "freq": 2
-        },
-        {
-          "name": "바이오",
-          "freq": 2
-        },
-        {
-          "name": "데이터센터",
-          "freq": 2
-        },
-        {
-          "name": "금융",
           "freq": 1
         },
         {
-          "name": "Energy",
-          "freq": 1
-        },
-        {
-          "name": "핀테크",
+          "name": "Pharma",
           "freq": 1
         },
         {
@@ -627,15 +275,31 @@
           "freq": 1
         },
         {
-          "name": "소비재",
+          "name": "Automotive",
           "freq": 1
         },
         {
-          "name": "소프트웨어",
+          "name": "반도체",
           "freq": 1
         },
         {
-          "name": "인프라",
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "Gold",
+          "freq": 1
+        },
+        {
+          "name": "Finance",
+          "freq": 1
+        },
+        {
+          "name": "Social Security",
+          "freq": 1
+        },
+        {
+          "name": "Technology",
           "freq": 1
         }
       ]
@@ -644,64 +308,84 @@
       "stocks": [
         {
           "name": "SK하이닉스",
+          "freq": 2
+        },
+        {
+          "name": "카카오페이",
           "freq": 1
         },
         {
-          "name": "유한양행",
+          "name": "위메이드맥스",
           "freq": 1
         },
         {
-          "name": "오라클",
+          "name": "진에어",
           "freq": 1
         },
         {
-          "name": "마이크론",
+          "name": "HK이노엔",
           "freq": 1
         },
         {
-          "name": "현대차그룹",
+          "name": "올릭스",
           "freq": 1
         },
         {
-          "name": "기아",
+          "name": "계룡건설",
           "freq": 1
         },
         {
           "name": "Nvidia",
-          "freq": 1
-        },
-        {
-          "name": "삼성전자",
-          "freq": 1
-        },
-        {
-          "name": "우리은행",
-          "freq": 1
-        },
-        {
-          "name": "해송식품",
           "freq": 1
         }
       ],
       "sectors": [
         {
           "name": "AI",
-          "freq": 4
+          "freq": 1
         },
         {
           "name": "반도체",
-          "freq": 6
+          "freq": 2
+        },
+        {
+          "name": "조선업",
+          "freq": 3
+        },
+        {
+          "name": "자동차 부품",
+          "freq": 2
+        },
+        {
+          "name": "동물약",
+          "freq": 2
         },
         {
           "name": "부동산",
           "freq": 2
         },
         {
-          "name": "사이버 보안",
+          "name": "주택",
           "freq": 2
         },
         {
-          "name": "클라우드",
+          "name": "배터리",
+          "freq": 1
+        },
+        {
+          "name": "완성차",
+          "freq": 1
+        },
+        {
+          "name": "퇴직연금",
+          "freq": 1
+        },
+        {
+          "name": "금",
+          "freq": 1
+        },
+        {
+          "name": "공공데이터",
           "freq": 1
         },
         {
@@ -709,39 +393,11 @@
           "freq": 1
         },
         {
-          "name": "바이오",
+          "name": "NPU",
           "freq": 1
         },
         {
-          "name": "자동차",
-          "freq": 1
-        },
-        {
-          "name": "통신",
-          "freq": 1
-        },
-        {
-          "name": "유통",
-          "freq": 1
-        },
-        {
-          "name": "R&D",
-          "freq": 1
-        },
-        {
-          "name": "IT",
-          "freq": 1
-        },
-        {
-          "name": "교육",
-          "freq": 1
-        },
-        {
-          "name": "농산물",
-          "freq": 1
-        },
-        {
-          "name": "금융",
+          "name": "보안",
           "freq": 1
         }
       ]
