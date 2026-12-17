@@ -1,431 +1,145 @@
 {
-  "generated_at": "2026-12-17 07:31 KST",
+  "generated_at": "2026-12-17 20:01 KST",
   "phase": 2,
   "us": {
-    "top3_sectors": [
-      {
-        "name": "AI",
-        "reason": "AI 칩 수요 및 관련 기술 발전 소식이 지속적으로 주목받고 있습니다 (총 17건).",
-        "us_news_refs": [
-          2,
-          3,
-          7,
-          13,
-          17,
-          18,
-          20,
-          31,
-          36,
-          46,
-          48,
-          52,
-          54,
-          58,
-          78,
-          85,
-          86
-        ],
-        "related_news": [
-          {
-            "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
-            "title_ko": "로이터: Google, FTC 합의로 10억 달러 지급, 학교 AI 모드 선택 가능",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-            "published_at": "2026-12-17 07:11:43 KST"
-          },
-          {
-            "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-            "title_ko": "워싱턴포스트: 주, OpenAI 등 AI 기업에 위험 기술 출시 혐의 소송",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
-            "published_at": "2026-12-17 07:02:38 KST"
-          },
-          {
-            "title": "AI-Powered Cyberattacks Target The Justice Department - Forbes",
-            "title_ko": "포브스: AI 기반 사이버 공격, 법무부 겨냥",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
-            "published_at": "2026-12-17 06:02:17 KST"
-          },
-          {
-            "title": "Cybersecurity experts say don't panic about recent AI announcements - Yahoo Finance",
-            "title_ko": "야후 파이낸스: 사이버 보안 전문가, 최근 AI 발표에 당황하지 말라",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQakRFSFZEb2N0OVhJRGU2MkFOTzFHQ1hEWXNBcXM3azZab3picXNjck45bVlNY1dSMTJLVEZBcDdURGR4cjZCQ2FpTTcyLTRRLVRsUmwwdlJ4WTJpeHotRDhjTWU3R0owTjB4ZTY2YWRfVDBCRkRCZUVuZ3RBelM4bTdJcDBKNjBIRWJkejRidHNVR0tUT1VObGpjQzRmVlVCMXNvVWZSdWY0YjQ1eGVfVkZudk1sZGw2N1Atc1hZX29KclZo?oc=5",
-            "published_at": "2026-12-17 03:52:51 KST"
-          },
-          {
-            "title": "Rocket Lab Stock Sinks After FCC Approves Iridium Deal. Why SpaceX Stands Apart. - Barron's",
-            "title_ko": "배런스: Rocket Lab 주식, FCC Iridium 계약 승인 후 하락",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmowUjNOSGtEckl3X240UE16SDF6VDMxeGFhNjJrN3BVQVYyV3pWX0Z1RndheFdackhPcmRiZGtpekpLLWhlWXZuUVBma1NlYUFFVE9LQVBhWHRNRk1tV0hmR2RLSFhxSWN4MUFLRk1JWHhpZ3VzSVhodzJCZzJSUTduUUhwMUg0U2h1UA?oc=5",
-            "published_at": "2026-12-17 02:18:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "반도체",
-        "reason": "AI 수요 증가와 주요 반도체 기업들의 실적 및 신규 수주 관련 뉴스가 부각되었습니다 (총 9건).",
-        "us_news_refs": [
-          1,
-          6,
-          10,
-          11,
-          15,
-          18,
-          20,
-          58,
-          78
-        ],
-        "related_news": [
-          {
-            "title": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others - The Washington Post",
-            "title_ko": "상무부, Nvidia 신속 처리 중 타사 지연 내부",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXdGcmRKNHFIcjFaUUxTdHFtOG03WEdzV1cyeElRWGw3YXhzMzMwZmtJRExVSWxDVGRhTlJ0dnhjclVKUmU0QXNSUjFkS2JvaTRKeVB3ZG93VXBHMVY2LUFJbXAyQ2lERnY2VHhBYjh3eThxaDZvZ1oyckxBVGhEZjhXb3VUc29XUXNDblF1WkJpTXlHbmJ3bGViTEJLWHp3dEhBeEUyYzE5WVU2SExRYWV3X1pEaGxG?oc=5",
-            "published_at": "2026-12-17 07:18:55 KST"
-          },
-          {
-            "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
-            "title_ko": "CNBC: 다우 200포인트 상승, 5일 하락세 마감, S&P 500 2026 상승 유지",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx3?oc=5",
-            "published_at": "2026-12-17 06:14:00 KST"
-          },
-          {
-            "title": "China’s military sought banned Nvidia chips for shadowy air base, records show - The Washington Post",
-            "title_ko": "워싱턴포스트: 중국 군, 비밀 공군 기지에 금지된 Nvidia 칩 요청",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnNoVnlTQ3ZMU1VNTV9aQXBreG9NRVdSNlhMd1hWOFowaDZKUXdWM3BjX09NSEZSMlg2ZEtqUW9WODExYW1nbjEzQUVMcEw5MF9CN0N0QV9jTlhkb1BjbGNYamlLOVpzN1p6X2lYTUtlODVBaDJsTGxWOGdkaWt6NkRwb2pIcGN3cDhTajdxcVZNQm81bUlGSTVHQXlPb2dadXpMcFFsb3AxU2duVko3cHBnZGZvZzVKZG1QWDl3?oc=5",
-            "published_at": "2026-12-17 04:37:11 KST"
-          },
-          {
-            "title": "Stock Market Today: Dow gains 300 points, S&P 500 up 1.3% and Nasdaq back in green for year as tech and chip stocks lead the bounce — live updates - MarketWatch",
-            "title_ko": "마켓워치: 주식 시장 오늘, 다우 300포인트 상승, S&P 500 1.3% 상승",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtxX3p3RDV4U19FZndoME9KY2tobVktRzVzOWM1VXZkdUhLMGlzSnJ1OVpDSnJ3SGxxNGphZTBVZUJzdnpKYjVaQWRqNmFZNXdSQV83TXI2cmdyZTRRUmxZVHo0bDZ0THV4TWtDbmk4VUhBQ3lCWk5DZ2FkaWc1dFBIMFZHZlF4MWdtT1NnRVYwQUo2RUFJWVJWLW9KbjdWR3FrNkhKUGREWG02MnNtYQ?oc=5",
-            "published_at": "2026-12-17 04:10:00 KST"
-          },
-          {
-            "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings - Yahoo Finance",
-            "title_ko": "야후 파이낸스: Micron 주식, Apple과의 확대 계약에 급등",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5",
-            "published_at": "2026-12-17 03:06:52 KST"
-          }
-        ]
-      }
-    ],
-    "top3_stocks": [
-      {
-        "name": "Nvidia",
-        "reason": "AI 칩 수요 강세와 빅테크 기업들의 투자 확대가 주가에 긍정적인 영향을 미치고 있습니다 (총 14건).",
-        "us_news_refs": [
-          1,
-          2,
-          3,
-          4,
-          6,
-          10,
-          11,
-          18,
-          20,
-          36,
-          48,
-          58,
-          78,
-          86
-        ],
-        "related_news": [
-          {
-            "title": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others - The Washington Post",
-            "title_ko": "상무부, Nvidia 신속 처리 중 타사 지연 내부",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXdGcmRKNHFIcjFaUUxTdHFtOG03WEdzV1cyeElRWGw3YXhzMzMwZmtJRExVSWxDVGRhTlJ0dnhjclVKUmU0QXNSUjFkS2JvaTRKeVB3ZG93VXBHMVY2LUFJbXAyQ2lERnY2VHhBYjh3eThxaDZvZ1oyckxBVGhEZjhXb3VUc29XUXNDblF1WkJpTXlHbmJ3bGViTEJLWHp3dEhBeEUyYzE5WVU2SExRYWV3X1pEaGxG?oc=5",
-            "published_at": "2026-12-17 07:18:55 KST"
-          },
-          {
-            "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
-            "title_ko": "로이터: Google, FTC 합의로 10억 달러 지급, 학교 AI 모드 선택 가능",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-            "published_at": "2026-12-17 07:11:43 KST"
-          },
-          {
-            "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-            "title_ko": "워싱턴포스트: 주, OpenAI 등 AI 기업에 위험 기술 출시 혐의 소송",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
-            "published_at": "2026-12-17 07:02:38 KST"
-          },
-          {
-            "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation - The New York Times",
-            "title_ko": "NY 타임스: Letitia James, NY 법무장관, Nvidia 조사 개시",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5",
-            "published_at": "2026-12-17 06:30:46 KST"
-          },
-          {
-            "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
-            "title_ko": "CNBC: 다우 200포인트 상승, 5일 하락세 마감, S&P 500 2026 상승 유지",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx3?oc=5",
-            "published_at": "2026-12-17 06:14:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "Alphabet",
-        "reason": "AI 기술 개발 및 클라우드 서비스 확장 등 다양한 사업 부문의 성장이 주목받고 있습니다 (총 4건).",
-        "us_news_refs": [
-          2,
-          3,
-          52,
-          54
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
-            "title_ko": "로이터: Google, FTC 합의로 10억 달러 지급, 학교 AI 모드 선택 가능",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
-            "published_at": "2026-12-17 07:11:43 KST"
-          },
-          {
-            "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-            "title_ko": "워싱턴포스트: 주, OpenAI 등 AI 기업에 위험 기술 출시 혐의 소송",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
-            "published_at": "2026-12-17 07:02:38 KST"
-          }
-        ]
-      },
-      {
-        "name": "Micron",
-        "reason": "AI 관련 메모리 수요 증가와 실적 개선 전망이 주가에 반영되고 있습니다 (총 6건).",
-        "us_news_refs": [
-          6,
-          11,
-          15,
-          32,
-          54,
-          58
-        ],
-        "related_news": [
-          {
-            "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
-            "title_ko": "CNBC: 다우 200포인트 상승, 5일 하락세 마감, S&P 500 2026 상승 유지",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx3?oc=5",
-            "published_at": "2026-12-17 06:14:00 KST"
-          },
-          {
-            "title": "Stock Market Today: Dow gains 300 points, S&P 500 up 1.3% and Nasdaq back in green for year as tech and chip stocks lead the bounce — live updates - MarketWatch",
-            "title_ko": "마켓워치: 주식 시장 오늘, 다우 300포인트 상승, S&P 500 1.3% 상승",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtxX3p3RDV4U19FZndoME9KY2tobVktRzVzOWM1VXZkdUhLMGlzSnJ1OVpDSnJ3SGxxNGphZTBVZUJzdnpKYjVaQWRqNmFZNXdSQV83TXI2cmdyZTRRUmxZVHo0bDZ0THV4TWtDbmk4VUhBQ3lCWk5DZ2FkaWc1dFBIMFZHZlF4MWdtT1NnRVYwQUo2RUFJWVJWLW9KbjdWR3FrNkhKUGREWG02MnNtYQ?oc=5",
-            "published_at": "2026-12-17 04:10:00 KST"
-          },
-          {
-            "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings - Yahoo Finance",
-            "title_ko": "야후 파이낸스: Micron 주식, Apple과의 확대 계약에 급등",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5",
-            "published_at": "2026-12-17 03:06:52 KST"
-          },
-          {
-            "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-            "title_ko": "Micron 실적 보고서, 큰 성장 예상되나 월스트리트 불안",
-            "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-            "published_at": "2026-12-17 06:54:00 KST"
-          }
-        ]
-      }
-    ],
+    "top3_sectors": [],
+    "top3_stocks": [],
     "outlook": {
       "sectors": [],
       "stocks": []
     },
     "collected": {
-      "news": 50
+      "news": 28
     }
   },
   "kr": {
     "top3_sectors": [
       {
-        "name": "Aviation",
-        "reason": "항공사들의 실적 개선 및 인수합병 관련 소식이 시장의 주요 관심사로 떠올랐습니다 (총 5건).",
+        "name": "법조계",
+        "reason": "법조계 관련 뉴스가 5건으로 가장 많이 언급되어 주목받고 있습니다 (총 5건)",
         "kr_news_refs": [
-          70,
-          84,
-          88,
-          89,
-          90,
-          91
-        ],
-        "related_news": [
-          {
-            "title": "대한항공·아시아나 드디어 한 몸…매출 23조 ‘메가 캐리어’ 날갯짓",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12236210",
-            "published_at": "2026-12-17 06:17:17 KST"
-          },
-          {
-            "title": "“밤비행기밖에 없네”…‘1.5배 증편’ 통합 대한항공은 그런 일 없습니다",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12236190",
-            "published_at": "2026-12-17 06:03:23 KST"
-          },
-          {
-            "title": "[일지] 대한항공-아시아나항공 최종 통합까지",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261216142800003",
-            "published_at": "2026-12-17 06:01:40 KST"
-          },
-          {
-            "title": "통합 진에어도 출범 임박…LCC들, 몸집 키우고 서비스 차별 경쟁",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261216146900003",
-            "published_at": "2026-12-17 06:01:30 KST"
-          },
-          {
-            "title": "한진 조원태 \"무거워진 책임 잊지 않겠다…'퍼스트 무버'될 것\"",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261216154900003",
-            "published_at": "2026-12-17 06:01:21 KST"
-          }
-        ]
-      },
-      {
-        "name": "Automotive",
-        "reason": "현대자동차 등 주요 자동차 기업들의 신차 출시 및 친환경차 전환 전략이 주목받고 있습니다 (총 3건).",
-        "kr_news_refs": [
-          53,
-          56,
-          79
+          6,
+          7,
+          9,
+          18,
+          30
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "“그냥 쏘렌토 살걸, 괜히 기다렸나”…‘혹평 탈출’ 싼타페, 아빠는 더 괴롭다 [최기성의 허브車]",
+            "title": "대법원장 탄핵소추에 각급 법원 \"사법 독립 훼손\" 입장 표명",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12235940",
-            "published_at": "2026-12-17 06:45:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261217182100061",
+            "published_at": "2026-12-17 19:35:26 KST"
           },
           {
-            "title": "한국산 자동차 부품, EU산 인정 '빨간불'…車업계 타격 우려(종합)",
+            "title": "헌법재판관 8시간 반 평의서 '曺 탄핵심판' 논의 안 돼(종합)",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261217008251098",
-            "published_at": "2026-12-17 06:35:40 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261217179551004",
+            "published_at": "2026-12-17 19:27:36 KST"
           },
           {
-            "title": "한국산 자동차 부품, EU산 인정 '빨간불'",
+            "title": "헌재, 조희대 탄핵심판 첫 평의…8시간23분 만에 종료",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261217008200098",
-            "published_at": "2026-12-17 06:07:00 KST"
+            "url": "https://www.mk.co.kr/news/society/12237066",
+            "published_at": "2026-12-17 19:21:53 KST"
+          },
+          {
+            "title": "조희대 탄핵안 가결 그날…13년 차 부장판사가 사직서에 적은 말은",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/society/12237056",
+            "published_at": "2026-12-17 19:00:48 KST"
+          },
+          {
+            "title": "'曺 탄핵심판 논의' 헌법재판관 평의 8시간 반만에 종료",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261217179500004",
+            "published_at": "2026-12-17 18:35:02 KST"
           }
         ]
       },
       {
-        "name": "AI",
-        "reason": "국내 AI 기술 개발 및 관련 기업들의 성장 가능성에 대한 기대감이 형성되고 있습니다 (총 2건).",
+        "name": "반도체",
+        "reason": "반도체 산업 관련 뉴스가 3건 포함되어 주목받고 있습니다 (총 3건)",
         "kr_news_refs": [
-          2,
-          17,
-          21,
-          36,
-          46,
-          48,
-          52,
-          54,
-          83,
-          85
+          11,
+          50,
+          99
         ],
+        "_weak_signal": true,
         "related_news": [
           {
-            "title": "미국 4개주, AI기업에 '고위험AI 중단' 소송‥\"러시안룰렛 멈춰야\" - MBC 뉴스",
+            "title": "삼성, 한미회담 맞춰 180조 쏜다…美 파운드리공장 3곳 추가건설",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51RE95OE1DSUY5a0VPNEdUZWZpa1Zwc1RvRzFzSkhhelZmdGlaNUR5MG52WWVSRmhTVmJpUnlRU2NXS1RXYy1QSXBPb0Iyb2N5Um92WS0xSW95a2NfdkVKMzRRdnVYOVUzWktXSWhVSlF5SWswSHfSAXZBVV95cUxQMDdHcGJ5OU1WLWtmTHNYMUNXelpHdXR2VUdOU0dEU1AtSEhNcFZ2TVNXMWROTkJnc2lhVEtVSmEyRF9oMkhMalhiWWo2Wk9iV05Tb2RibG80TWtmQUEwZjVpMWRjNFNaUU1Oa0N3aG8wZEtsY2Zn?oc=5",
-            "published_at": "2026-12-17 05:57:37 KST"
+            "url": "https://www.mk.co.kr/news/business/12237062",
+            "published_at": "2026-12-17 19:16:38 KST"
           },
           {
-            "title": "[2026결산] AI 커닝에 흔들린 시험 공정성…수능부터 국가자격시험까지",
+            "title": "“중국 추격에 낸드 플래시 시장 이미 끝났다고?”…절반만 진실인 이유 [반도체 플러스]",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261215150400530",
-            "published_at": "2026-12-17 07:11:33 KST"
+            "url": "https://www.mk.co.kr/news/business/12237044",
+            "published_at": "2026-12-17 18:11:29 KST"
           },
           {
-            "title": "[2026결산] 반도체 질주에 수출 1조달러…국민소득 4만달러 시대 열었다",
+            "title": "'미국산 메모리' 쓰겠다는 애플 … 삼전닉스, 고객사 이탈 촉각",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261215139300002",
-            "published_at": "2026-12-17 07:11:25 KST"
+            "url": "https://www.mk.co.kr/news/business/12237015",
+            "published_at": "2026-12-17 17:38:21 KST"
+          }
+        ]
+      },
+      {
+        "name": "정치",
+        "reason": "정치 관련 뉴스가 3건 포함되어 주목받고 있습니다 (총 3건)",
+        "kr_news_refs": [
+          1,
+          8,
+          31
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "與청년위원장, '시국선언 복붙' 발언 사과…\"폄훼 의도 없었다\"(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261217177051001",
+            "published_at": "2026-12-17 19:55:29 KST"
           },
           {
-            "title": "베선트 \"美기업, 中에 저사양 반도체 팔아 재투자하면 좋은 일\"",
+            "title": "“폄훼 의도 없었다”…與청년위원장, ‘대학생 시국선언 복붙’ 발언 사과",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261217015200071",
-            "published_at": "2026-12-17 07:08:20 KST"
+            "url": "https://www.mk.co.kr/news/politics/12237067",
+            "published_at": "2026-12-17 19:22:03 KST"
           },
           {
-            "title": "AI 에이전트 내놓자 주가↓…네카오 '기존 수익모델 잠식' 딜레마",
+            "title": "與청년위원장, '시국선언 복붙' 발언 사과…\"폄훼 의도 없었다\"",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261216167000008",
-            "published_at": "2026-12-17 07:00:02 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261217177000001",
+            "published_at": "2026-12-17 18:32:56 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "대한항공",
-        "reason": "아시아나항공과의 인수합병 절차 진행 및 실적 개선 전망이 주가에 긍정적인 영향을 미치고 있습니다 (총 4건).",
+        "name": "삼성전자",
+        "reason": "반도체 및 AI 관련 뉴스가 2건 포함되어 주목받고 있습니다 (총 2건)",
         "kr_news_refs": [
-          70,
-          84,
-          88,
-          91
+          11,
+          100
         ],
+        "_weak_signal": true,
         "related_news": [
           {
-            "title": "대한항공·아시아나 드디어 한 몸…매출 23조 ‘메가 캐리어’ 날갯짓",
+            "title": "삼성, 한미회담 맞춰 180조 쏜다…美 파운드리공장 3곳 추가건설",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12236210",
-            "published_at": "2026-12-17 06:17:17 KST"
+            "url": "https://www.mk.co.kr/news/business/12237062",
+            "published_at": "2026-12-17 19:16:38 KST"
           },
           {
-            "title": "“밤비행기밖에 없네”…‘1.5배 증편’ 통합 대한항공은 그런 일 없습니다",
+            "title": "삼성 테일러팹서 '올인원'… 빅테크 안방서 TSMC 맹추격",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12236190",
-            "published_at": "2026-12-17 06:03:23 KST"
-          },
-          {
-            "title": "[일지] 대한항공-아시아나항공 최종 통합까지",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261216142800003",
-            "published_at": "2026-12-17 06:01:40 KST"
-          },
-          {
-            "title": "아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261216154000003",
-            "published_at": "2026-12-17 06:01:10 KST"
-          }
-        ]
-      },
-      {
-        "name": "아시아나항공",
-        "reason": "대한항공과의 인수합병 관련 소식이 지속적으로 보도되며 시장의 관심을 받고 있습니다 (총 4건).",
-        "kr_news_refs": [
-          70,
-          88,
-          89,
-          91
-        ],
-        "related_news": [
-          {
-            "title": "대한항공·아시아나 드디어 한 몸…매출 23조 ‘메가 캐리어’ 날갯짓",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12236210",
-            "published_at": "2026-12-17 06:17:17 KST"
-          },
-          {
-            "title": "[일지] 대한항공-아시아나항공 최종 통합까지",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261216142800003",
-            "published_at": "2026-12-17 06:01:40 KST"
-          },
-          {
-            "title": "통합 진에어도 출범 임박…LCC들, 몸집 키우고 서비스 차별 경쟁",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261216146900003",
-            "published_at": "2026-12-17 06:01:30 KST"
-          },
-          {
-            "title": "아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261216154000003",
-            "published_at": "2026-12-17 06:01:10 KST"
+            "url": "https://www.mk.co.kr/news/business/12237016",
+            "published_at": "2026-12-17 17:38:21 KST"
           }
         ]
       }
@@ -441,69 +155,82 @@
   "youtube": {
     "top3_sectors": [
       {
-        "name": "반도체",
-        "freq": 3,
-        "summary": "영상들은 반도체 산업의 회복 가능성을 언급하며, 마이크론의 애플 계약 소식과 같은 긍정적 이슈를 제시했습니다. 또한, 현재 반도체 관련 종목에 물려 있는 투자자들에게 정리 시점을 조언하는 내용도 포함되었습니다.",
+        "name": "AI",
+        "freq": 4,
+        "summary": "AI는 소비 사이클과 연관되어 있으며, 2027년까지 이어질 수 있는 투자 테마로 언급되었습니다. AI 안경과 같은 새로운 AI 관련 제품의 가능성도 논의되었습니다.",
         "refs": [
           1,
           2,
-          5
+          5,
+          7
         ],
-        "reason": "영상들은 반도체 산업의 회복 가능성을 언급하며, 마이크론의 애플 계약 소식과 같은 긍정적 이슈를 제시했습니다. 또한, 현재 반도체 관련 종목에 물려 있는 투자자들에게 정리 시점을 조언하는 내용도 포함되었습니다.",
+        "reason": "AI는 소비 사이클과 연관되어 있으며, 2027년까지 이어질 수 있는 투자 테마로 언급되었습니다. AI 안경과 같은 새로운 AI 관련 제품의 가능성도 논의되었습니다.",
         "related_videos": [
           {
-            "title": "마이크론, 애플 계약 소식에 급등…마이클 버리 \"엔비디아 콜옵션 매수\" | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=Y5zp-JnZzyA",
+            "title": "\"우리가 지금 바라봐야 할 방향은 이거다\" 하방 다지는 국면 속 미국 은행주와 AI 소비 사이클 점검ㅣ명민준, 박가영, 유영화 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=TuGdnNmq4uc",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-17 07:13:29 KST"
+            "published_at": "2026-12-17 20:00:24 KST"
           },
           {
-            "title": "반도체 다음 주도주 찾는 방법, '이 발표' 나오면 시장이 바뀝니다 (박세익 전무 & 정의훈 연구원) | 주식프리미어리그",
+            "title": "AI 안경은 돌파구가 될 수 있을까?",
+            "url": "https://www.youtube.com/watch?v=qP4qddEBSBg",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-17 19:26:51 KST"
+          },
+          {
+            "title": "포모 사이클의 끝자락에 놓인 코스피…2027년에도 이어질 AI 사이클과 달라질 투자 전략ㅣ홍선애, 박승영 한화투자증권 PLUS자산전략팀장 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=DcVPQZVTT4Q",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-17 18:09:47 KST"
+          },
+          {
+            "title": "급등한 소.보.로 주식, 기회를 놓쳤다면 '이렇게' 대응하세요 (박세익 & 정의훈 | 주식프리미어리그)",
             "url": "https://www.youtube.com/watch?v=l_MMbU60fa8",
             "channel_name": "김작가 TV",
             "published_at": "2026-12-17 07:00:02 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 2,
+        "summary": "미국 반도체 시장의 훈풍이 국내 반도체 시장에도 영향을 미치고 있으며, 관련 기업들의 주가 상승 요인으로 분석되었습니다.",
+        "refs": [
+          3,
+          6
+        ],
+        "reason": "미국 반도체 시장의 훈풍이 국내 반도체 시장에도 영향을 미치고 있으며, 관련 기업들의 주가 상승 요인으로 분석되었습니다.",
+        "related_videos": [
+          {
+            "title": "[26.12.17 오후 방송 전체보기] 미국 반도체 훈풍에 국내 반도체 투톱은 상승...집 나간 외국인 마음 돌릴 전략은?",
+            "url": "https://www.youtube.com/watch?v=7yDys_bu10E",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-17 19:17:13 KST"
           },
           {
-            "title": "죽어가던 반도체 산소호흡기 달았다! 물린 분들은 '이때' 정리하세요ㅣ명민준, 박가영,유창희 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=1ewn_oZR69s",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-16 21:00:33 KST"
-          }
-        ]
-      },
-      {
-        "name": "부동산",
-        "freq": 1,
-        "summary": "특정 지역의 아파트 매수를 추천하며 5년 뒤 집값 상승을 전망하는 내용이 언급되었습니다.",
-        "refs": [
-          8
-        ],
-        "reason": "특정 지역의 아파트 매수를 추천하며 5년 뒤 집값 상승을 전망하는 내용이 언급되었습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "서울, 경기도 아파트 '이곳' 사세요, 5년 뒤 집값 천지개벽 합니다 (박원갑 박사)",
-            "url": "https://www.youtube.com/watch?v=RV0n-HJ1-6U",
+            "title": "삼성전자 당장 절반은 파세요, 현금 들고 '이때까지' 버티세요 (성승현 작가)",
+            "url": "https://www.youtube.com/watch?v=mvctQMiVvyw",
             "channel_name": "김작가 TV",
-            "published_at": "2026-12-16 18:45:19 KST"
+            "published_at": "2026-12-17 18:00:01 KST"
           }
         ]
       },
       {
-        "name": "AI",
+        "name": "소프트웨어/보안/로봇",
         "freq": 1,
-        "summary": "마이크론의 애플 계약 소식과 함께 엔비디아 콜옵션 매수 관련 언급이 있었습니다.",
+        "summary": "소프트웨어, 보안, 로봇 관련주들이 최근 급등세를 보였으며, 금리 인상 시기에도 몸값을 증명할 기업에 대한 투자 전략이 논의되었습니다.",
         "refs": [
-          1
+          7
         ],
-        "reason": "마이크론의 애플 계약 소식과 함께 엔비디아 콜옵션 매수 관련 언급이 있었습니다.",
+        "reason": "소프트웨어, 보안, 로봇 관련주들이 최근 급등세를 보였으며, 금리 인상 시기에도 몸값을 증명할 기업에 대한 투자 전략이 논의되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "마이크론, 애플 계약 소식에 급등…마이클 버리 \"엔비디아 콜옵션 매수\" | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=Y5zp-JnZzyA",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-17 07:13:29 KST"
+            "title": "급등한 소.보.로 주식, 기회를 놓쳤다면 '이렇게' 대응하세요 (박세익 & 정의훈 | 주식프리미어리그)",
+            "url": "https://www.youtube.com/watch?v=l_MMbU60fa8",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-17 07:00:02 KST"
           }
         ]
       }
@@ -512,54 +239,18 @@
       {
         "name": "삼성전자",
         "freq": 1,
-        "summary": "FT 보도를 통해 러트닉이 삼성 지분 15%를 요구했다는 내용이 있었으나, 이는 가짜 뉴스로 일축되었습니다.",
+        "summary": "삼성전자 주식의 절반을 매도하고 현금을 보유하며 특정 시점까지 기다리라는 의견이 제시되었습니다.",
         "refs": [
-          3
+          6
         ],
-        "reason": "FT 보도를 통해 러트닉이 삼성 지분 15%를 요구했다는 내용이 있었으나, 이는 가짜 뉴스로 일축되었습니다.",
+        "reason": "삼성전자 주식의 절반을 매도하고 현금을 보유하며 특정 시점까지 기다리라는 의견이 제시되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "FT \"러트닉, 이 대통령에 삼성 지분 15% 요구\"…김정관 \"가짜 뉴스\" | 청년 취업자 49개월째 감소 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
-            "url": "https://www.youtube.com/watch?v=UZ727ot3NwE",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-17 05:26:44 KST"
-          }
-        ]
-      },
-      {
-        "name": "마이크론",
-        "freq": 1,
-        "summary": "애플과의 계약 소식으로 인해 주가가 급등했다는 내용이 언급되었습니다.",
-        "refs": [
-          1
-        ],
-        "reason": "애플과의 계약 소식으로 인해 주가가 급등했다는 내용이 언급되었습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "마이크론, 애플 계약 소식에 급등…마이클 버리 \"엔비디아 콜옵션 매수\" | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=Y5zp-JnZzyA",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-17 07:13:29 KST"
-          }
-        ]
-      },
-      {
-        "name": "엔비디아",
-        "freq": 1,
-        "summary": "마이클 버리가 엔비디아 콜옵션을 매수했다는 소식이 전해졌습니다.",
-        "refs": [
-          1
-        ],
-        "reason": "마이클 버리가 엔비디아 콜옵션을 매수했다는 소식이 전해졌습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "마이크론, 애플 계약 소식에 급등…마이클 버리 \"엔비디아 콜옵션 매수\" | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=Y5zp-JnZzyA",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-17 07:13:29 KST"
+            "title": "삼성전자 당장 절반은 파세요, 현금 들고 '이때까지' 버티세요 (성승현 작가)",
+            "url": "https://www.youtube.com/watch?v=mvctQMiVvyw",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-17 18:00:01 KST"
           }
         ]
       }
@@ -571,88 +262,68 @@
       "stocks": [
         {
           "name": "Nvidia",
-          "freq": 3
+          "freq": 1
         },
         {
-          "name": "Alphabet",
-          "freq": 4
+          "name": "Stryker",
+          "freq": 1
+        },
+        {
+          "name": "Boeing",
+          "freq": 1
+        },
+        {
+          "name": "Optimum Communications",
+          "freq": 1
+        },
+        {
+          "name": "Tutor Perini",
+          "freq": 1
+        },
+        {
+          "name": "Raymond James",
+          "freq": 1
+        },
+        {
+          "name": "American Shared Hospital Services",
+          "freq": 1
+        },
+        {
+          "name": "JPMorgan Chase",
+          "freq": 1
+        },
+        {
+          "name": "Capital One",
+          "freq": 1
+        },
+        {
+          "name": "Salesforce",
+          "freq": 1
         },
         {
           "name": "Micron",
-          "freq": 4
-        },
-        {
-          "name": "OpenAI",
-          "freq": 2
-        },
-        {
-          "name": "Apple",
-          "freq": 3
-        },
-        {
-          "name": "Anthropic",
-          "freq": 2
-        },
-        {
-          "name": "UnitedHealth",
-          "freq": 2
+          "freq": 1
         },
         {
           "name": "United Airlines",
-          "freq": 2
+          "freq": 1
         },
         {
           "name": "American Airlines",
-          "freq": 2
-        },
-        {
-          "name": "Chipotle",
           "freq": 1
         },
         {
-          "name": "Microsoft",
+          "name": "UnitedHealth",
           "freq": 1
         },
         {
-          "name": "Principal",
-          "freq": 1
-        },
-        {
-          "name": "Rocket Lab",
-          "freq": 1
-        },
-        {
-          "name": "Iridium",
-          "freq": 1
-        },
-        {
-          "name": "Toast",
+          "name": "Universal",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "AI",
-          "freq": 3
-        },
-        {
-          "name": "반도체",
-          "freq": 4
-        },
-        {
-          "name": "Cybersecurity",
-          "freq": 2
-        },
-        {
-          "name": "Healthcare",
-          "freq": 2
-        },
-        {
           "name": "Aviation",
-          "freq": 2
-        },
-        {
-          "name": "Finance",
           "freq": 2
         },
         {
@@ -660,35 +331,55 @@
           "freq": 2
         },
         {
-          "name": "Fast Food",
+          "name": "Banking",
+          "freq": 2
+        },
+        {
+          "name": "반도체",
           "freq": 1
         },
         {
-          "name": "Space",
+          "name": "Loyalty Programs",
+          "freq": 2
+        },
+        {
+          "name": "AI",
           "freq": 1
         },
         {
-          "name": "Retail",
+          "name": "Cybersecurity",
           "freq": 1
         },
         {
-          "name": "Oil & Gas",
+          "name": "Theme Parks",
           "freq": 1
         },
         {
-          "name": "Entertainment",
+          "name": "Aerospace",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "Drug Enforcement",
+          "freq": 1
+        },
+        {
+          "name": "Financial Services",
+          "freq": 1
+        },
+        {
+          "name": "Real Estate",
+          "freq": 1
+        },
+        {
+          "name": "Legal Services",
           "freq": 1
         },
         {
           "name": "Travel",
-          "freq": 1
-        },
-        {
-          "name": "Technology",
-          "freq": 1
-        },
-        {
-          "name": "Cryptocurrency",
           "freq": 1
         }
       ]
@@ -696,125 +387,125 @@
     "kr": {
       "stocks": [
         {
-          "name": "대한항공",
-          "freq": 3
-        },
-        {
-          "name": "아시아나항공",
-          "freq": 2
-        },
-        {
-          "name": "TSMC",
-          "freq": 2
-        },
-        {
-          "name": "씨젠",
-          "freq": 2
-        },
-        {
           "name": "삼성전자",
+          "freq": 2
+        },
+        {
+          "name": "SK하이닉스",
           "freq": 1
         },
         {
-          "name": "Apple",
+          "name": "한샘",
           "freq": 1
         },
         {
-          "name": "마이크론",
+          "name": "폴라리스AI파마",
           "freq": 1
         },
         {
-          "name": "동아제약",
+          "name": "KB자산운용",
           "freq": 1
         },
         {
-          "name": "진에어",
+          "name": "미래에셋운용",
           "freq": 1
         },
         {
-          "name": "에어부산",
+          "name": "한국남부발전",
           "freq": 1
         },
         {
-          "name": "Kakao",
+          "name": "LG화학",
           "freq": 1
         },
         {
-          "name": "NAVER",
+          "name": "고려아연",
           "freq": 1
         },
         {
-          "name": "HLB펩",
+          "name": "롯데",
           "freq": 1
         },
         {
-          "name": "JW",
+          "name": "SK스토아",
           "freq": 1
         },
         {
-          "name": "현대자동차",
+          "name": "DL이앤씨",
+          "freq": 1
+        },
+        {
+          "name": "한화에어로스페이스",
+          "freq": 1
+        },
+        {
+          "name": "우리은행",
+          "freq": 1
+        },
+        {
+          "name": "남부발전",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "AI",
-          "freq": 2
-        },
-        {
-          "name": "반도체",
-          "freq": 2
-        },
-        {
-          "name": "Aviation",
+          "name": "법조계",
           "freq": 5
         },
         {
-          "name": "Automotive",
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "정치",
           "freq": 3
         },
         {
+          "name": "교육",
+          "freq": 3
+        },
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "건설",
+          "freq": 2
+        },
+        {
+          "name": "자산운용",
+          "freq": 2
+        },
+        {
+          "name": "안전",
+          "freq": 2
+        },
+        {
+          "name": "스타트업",
+          "freq": 1
+        },
+        {
+          "name": "영화",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
           "name": "ESG",
-          "freq": 2
-        },
-        {
-          "name": "Healthcare",
-          "freq": 2
-        },
-        {
-          "name": "Finance",
-          "freq": 2
-        },
-        {
-          "name": "E-commerce",
           "freq": 1
         },
         {
-          "name": "Biotechnology",
+          "name": "금연",
           "freq": 1
         },
         {
-          "name": "New Materials",
-          "freq": 1
-        },
-        {
-          "name": "Logistics",
-          "freq": 1
-        },
-        {
-          "name": "Gaming",
-          "freq": 1
-        },
-        {
-          "name": "바이오",
-          "freq": 1
-        },
-        {
-          "name": "Food & Beverage",
-          "freq": 1
-        },
-        {
-          "name": "Construction",
+          "name": "국방",
           "freq": 1
         }
       ]
