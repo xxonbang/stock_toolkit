@@ -1,0 +1,618 @@
+{
+  "generated_at": "2026-12-19 20:01 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 관련 기업들의 기술 발전 및 수요 증가에 대한 소식이 있었습니다 (총 1건)",
+        "us_news_refs": [
+          14,
+          15,
+          16
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+            "title_ko": "AI가 은행 계좌와 전 재산을 비울 수 있을까?",
+            "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+            "published_at": "2026-12-19 08:32:00 KST"
+          },
+          {
+            "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+            "title_ko": "Anthropic, 시총 2조 달러 돌파하며 희소 영역 진입",
+            "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+            "published_at": "2026-12-19 08:12:00 KST"
+          },
+          {
+            "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+            "title_ko": "BofA: 사이버 보안 주식, AI 시대에 유리한 투자",
+            "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+            "published_at": "2026-12-19 07:01:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요와 관련된 소식이 있었습니다 (총 1건)",
+        "us_news_refs": [
+          16,
+          17
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+            "title_ko": "BofA: 사이버 보안 주식, AI 시대에 유리한 투자",
+            "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+            "published_at": "2026-12-19 07:01:00 KST"
+          },
+          {
+            "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+            "title_ko": "Nvidia 주식, AI 대장주에서 부진 종목으로 전락한 이유",
+            "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+            "published_at": "2026-12-19 06:47:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 24
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "프로농구",
+        "reason": "프로농구 관련 기업들의 소식이 반복적으로 보도되었습니다 (총 3건)",
+        "kr_news_refs": [
+          21,
+          60,
+          81
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[프로농구 중간순위] 19일",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218148951007",
+            "published_at": "2026-12-19 18:43:50 KST"
+          },
+          {
+            "title": "워니 '역대 최다' 10호 트리플더블 달성한 SK, DB에 역전승(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219051751007",
+            "published_at": "2026-12-19 17:30:06 KST"
+          },
+          {
+            "title": "[한미정상회담] 미국산 에너지 추가 구매 추진…알래스카 사업엔 이견",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219047400003",
+            "published_at": "2026-12-19 16:43:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "여자농구",
+        "reason": "여자농구 관련 기업들의 소식이 반복적으로 보도되었습니다 (총 3건)",
+        "kr_news_refs": [
+          30,
+          37,
+          92
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "'4명 두 자릿수 득점' 현대캐피탈, KB손보 꺾고 1위 탈환(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219050851007",
+            "published_at": "2026-12-19 18:28:42 KST"
+          },
+          {
+            "title": "'한미정상회담 불참' 미 국방, 보수행사 가서 '성경·다산 전도'",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219055900009",
+            "published_at": "2026-12-19 18:17:48 KST"
+          },
+          {
+            "title": "한국스포츠미디어학회 8대 회장에 계은영 선출",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219050400007",
+            "published_at": "2026-12-19 16:14:36 KST"
+          }
+        ]
+      },
+      {
+        "name": "원자력",
+        "reason": "원자력 관련 기업들의 소식이 반복적으로 보도되었습니다 (총 3건)",
+        "kr_news_refs": [
+          34,
+          66,
+          71
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "'젤렌스키 정적' 잘루즈니 대선 준비하나…주영대사 사임",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219056300082",
+            "published_at": "2026-12-19 18:23:01 KST"
+          },
+          {
+            "title": "라이더 분신까지 했는데…외려 “집회제한 해달라”한 ‘갑질’ 청담르엘, 플랫폼은",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12238394",
+            "published_at": "2026-12-19 17:12:06 KST"
+          },
+          {
+            "title": "\"AI로 파쇄문서 복원, 손동작만으로 스마트폰 비번 파악까지\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219051800009",
+            "published_at": "2026-12-19 17:05:38 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "SK",
+        "reason": "프로농구 관련 기업들의 소식이 반복적으로 보도되었습니다 (총 3건)",
+        "kr_news_refs": [
+          21,
+          60,
+          81
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[프로농구 중간순위] 19일",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218148951007",
+            "published_at": "2026-12-19 18:43:50 KST"
+          },
+          {
+            "title": "워니 '역대 최다' 10호 트리플더블 달성한 SK, DB에 역전승(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219051751007",
+            "published_at": "2026-12-19 17:30:06 KST"
+          },
+          {
+            "title": "[한미정상회담] 미국산 에너지 추가 구매 추진…알래스카 사업엔 이견",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219047400003",
+            "published_at": "2026-12-19 16:43:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "DB",
+        "reason": "프로농구 관련 기업들의 소식이 반복적으로 보도되었습니다 (총 3건)",
+        "kr_news_refs": [
+          21,
+          60,
+          81
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[프로농구 중간순위] 19일",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218148951007",
+            "published_at": "2026-12-19 18:43:50 KST"
+          },
+          {
+            "title": "워니 '역대 최다' 10호 트리플더블 달성한 SK, DB에 역전승(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219051751007",
+            "published_at": "2026-12-19 17:30:06 KST"
+          },
+          {
+            "title": "[한미정상회담] 미국산 에너지 추가 구매 추진…알래스카 사업엔 이견",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219047400003",
+            "published_at": "2026-12-19 16:43:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "아시아나항공",
+        "reason": "항공 섹터 관련 소식이 보도되었습니다 (총 2건)",
+        "kr_news_refs": [
+          2,
+          95
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "\"베선트, 러트닉 '엔비디아 책임전가'에 격분…급히 마러라고행\" - 미주중앙일보",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtelBfRlAybmJieHNhODRLZVJRdnFsR0ZXU1B1bnpwUTkyU0N0aW9fNzZueDA2T1lVQ1JLVTJLTTBTbTJJN1A3b2ZORWptcE9UX040Q1FnTzJEeVNHWnRtVjJB?oc=5",
+            "published_at": "2026-12-19 16:26:00 KST"
+          },
+          {
+            "title": "외신들 “트럼프, 주한미군 철수 카드로 압박…무역적자 줄이기 협상 전술”",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/politics/12238383",
+            "published_at": "2026-12-19 16:04:23 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "AI 안경이 돌파구가 될 수 있는지에 대한 논의가 있으며, AI가 다양한 분야에서 인간의 고정관념을 부수고 있다는 점이 언급되었습니다. (영상#8)",
+        "refs": [
+          8
+        ],
+        "reason": "AI 안경이 돌파구가 될 수 있는지에 대한 논의가 있으며, AI가 다양한 분야에서 인간의 고정관념을 부수고 있다는 점이 언급되었습니다. (영상#8)",
+        "related_videos": [
+          {
+            "title": "AI 안경은 돌파구가 될 수 있을까?",
+            "url": "https://www.youtube.com/watch?v=qP4qddEBSBg",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-17 19:26:51 KST"
+          }
+        ]
+      },
+      {
+        "name": "항공",
+        "freq": 1,
+        "summary": "저가항공사들이 유가 상승으로 인해 어려움을 겪고 있으며, 항공료 상승이 치명타가 되고 있다는 내용이 다루어졌습니다. (영상#7)",
+        "refs": [
+          7
+        ],
+        "reason": "저가항공사들이 유가 상승으로 인해 어려움을 겪고 있으며, 항공료 상승이 치명타가 되고 있다는 내용이 다루어졌습니다. (영상#7)",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
+            "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-18 19:17:24 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 1,
+        "summary": "삼성전자와 SK하이닉스에 대한 언급이 있었으며, 투자 손실에 대한 처참한 현실이 묘사되었습니다. (영상#2)",
+        "refs": [
+          2
+        ],
+        "reason": "삼성전자와 SK하이닉스에 대한 언급이 있었으며, 투자 손실에 대한 처참한 현실이 묘사되었습니다. (영상#2)",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자 30층, SK하이닉스 200층 비명 소리, 1억 넣고 700만원 남은 처참한 현실 (김경필 머니트레이너)",
+            "url": "https://www.youtube.com/watch?v=EzpsXUIYf6w",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-19 19:00:39 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 2,
+        "summary": "삼성전자에 대한 언급이 있었으며, 투자 손실과 관련된 부정적인 상황이 묘사되었습니다. (영상#2, 영상#3)",
+        "refs": [
+          2,
+          3
+        ],
+        "reason": "삼성전자에 대한 언급이 있었으며, 투자 손실과 관련된 부정적인 상황이 묘사되었습니다. (영상#2, 영상#3)",
+        "related_videos": [
+          {
+            "title": "삼성전자 30층, SK하이닉스 200층 비명 소리, 1억 넣고 700만원 남은 처참한 현실 (김경필 머니트레이너)",
+            "url": "https://www.youtube.com/watch?v=EzpsXUIYf6w",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-19 19:00:39 KST"
+          },
+          {
+            "title": "5천만원으로 '이 주식' 사세요, 27년 압도적 주도주가 된다 (이경민 부장)",
+            "url": "https://www.youtube.com/watch?v=oxFbFkPQKYQ",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-19 18:00:38 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 2,
+        "summary": "SK하이닉스에 대한 언급이 있었으며, 투자 손실과 관련된 부정적인 상황이 묘사되었습니다. (영상#2, 영상#3)",
+        "refs": [
+          2,
+          3
+        ],
+        "reason": "SK하이닉스에 대한 언급이 있었으며, 투자 손실과 관련된 부정적인 상황이 묘사되었습니다. (영상#2, 영상#3)",
+        "related_videos": [
+          {
+            "title": "삼성전자 30층, SK하이닉스 200층 비명 소리, 1억 넣고 700만원 남은 처참한 현실 (김경필 머니트레이너)",
+            "url": "https://www.youtube.com/watch?v=EzpsXUIYf6w",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-19 19:00:39 KST"
+          },
+          {
+            "title": "5천만원으로 '이 주식' 사세요, 27년 압도적 주도주가 된다 (이경민 부장)",
+            "url": "https://www.youtube.com/watch?v=oxFbFkPQKYQ",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-19 18:00:38 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "GeneDx Holdings",
+          "freq": 1
+        },
+        {
+          "name": "Prospect Capital",
+          "freq": 1
+        },
+        {
+          "name": "Cosnova",
+          "freq": 1
+        },
+        {
+          "name": "Korro Bio",
+          "freq": 1
+        },
+        {
+          "name": "Colony Bankcorp",
+          "freq": 1
+        },
+        {
+          "name": "Pinterest",
+          "freq": 1
+        },
+        {
+          "name": "Watermark Utilities",
+          "freq": 1
+        },
+        {
+          "name": "hewlett packard enterprise",
+          "freq": 1
+        },
+        {
+          "name": "Cohen & Steers",
+          "freq": 1
+        },
+        {
+          "name": "Anthropic",
+          "freq": 1
+        },
+        {
+          "name": "Darden Restaurants",
+          "freq": 1
+        },
+        {
+          "name": "United",
+          "freq": 1
+        },
+        {
+          "name": "Delta",
+          "freq": 1
+        },
+        {
+          "name": "Perella Weinberg",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "Airlines",
+          "freq": 2
+        },
+        {
+          "name": "Travel",
+          "freq": 2
+        },
+        {
+          "name": "Beauty",
+          "freq": 1
+        },
+        {
+          "name": "핀테크",
+          "freq": 1
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 1
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "Cannabis",
+          "freq": 1
+        },
+        {
+          "name": "Investment Banking",
+          "freq": 1
+        },
+        {
+          "name": "Entertainment",
+          "freq": 1
+        },
+        {
+          "name": "Infrastructure",
+          "freq": 1
+        },
+        {
+          "name": "Automotive",
+          "freq": 1
+        },
+        {
+          "name": "Retail",
+          "freq": 1
+        },
+        {
+          "name": "Biotechnology",
+          "freq": 1
+        },
+        {
+          "name": "Financial Services",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "SK",
+          "freq": 3
+        },
+        {
+          "name": "DB",
+          "freq": 3
+        },
+        {
+          "name": "아시아나항공",
+          "freq": 2
+        },
+        {
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "현대캐피탈",
+          "freq": 2
+        },
+        {
+          "name": "KB",
+          "freq": 2
+        },
+        {
+          "name": "HL안양",
+          "freq": 1
+        },
+        {
+          "name": "비트코인",
+          "freq": 1
+        },
+        {
+          "name": "대한항공",
+          "freq": 1
+        },
+        {
+          "name": "KB손보",
+          "freq": 1
+        },
+        {
+          "name": "신한은행",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차그룹",
+          "freq": 1
+        },
+        {
+          "name": "LS일렉트릭",
+          "freq": 1
+        },
+        {
+          "name": "마이크론",
+          "freq": 1
+        },
+        {
+          "name": "우리은행",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "프로농구",
+          "freq": 3
+        },
+        {
+          "name": "여자농구",
+          "freq": 3
+        },
+        {
+          "name": "원자력",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "항공",
+          "freq": 2
+        },
+        {
+          "name": "프로배구",
+          "freq": 2
+        },
+        {
+          "name": "Energy",
+          "freq": 2
+        },
+        {
+          "name": "게임",
+          "freq": 2
+        },
+        {
+          "name": "석유화학",
+          "freq": 1
+        },
+        {
+          "name": "가상자산",
+          "freq": 1
+        },
+        {
+          "name": "주유소",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "M&A",
+          "freq": 1
+        },
+        {
+          "name": "부동산",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
