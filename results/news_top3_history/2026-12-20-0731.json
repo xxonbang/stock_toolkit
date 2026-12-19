@@ -1,0 +1,822 @@
+{
+  "generated_at": "2026-12-20 07:31 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전과 관련 기업들의 움직임이 지속적으로 주목받고 있습니다 (총 10건).",
+        "us_news_refs": [
+          2,
+          9,
+          18,
+          24,
+          27,
+          31,
+          33,
+          38,
+          40,
+          42
+        ],
+        "related_news": [
+          {
+            "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
+            "title_ko": "Anthropic, 안전 위해 AI 연구 제한? 경쟁사 견제 목적?",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+            "published_at": "2026-12-20 05:05:57 KST"
+          },
+          {
+            "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+            "title_ko": "AI가 은행 계좌와 전 재산을 털어갈까 봐 밤잠 설치다",
+            "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+            "published_at": "2026-12-20 06:30:00 KST"
+          },
+          {
+            "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+            "title_ko": "BofA: 사이버 보안 주식, AI와 반대로 어떤 시나리오에도 승리",
+            "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+            "published_at": "2026-12-20 04:31:00 KST"
+          },
+          {
+            "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+            "title_ko": "Nvidia 이사회, 황 CEO 복귀 전 미 국가 안보 당국과 협의",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+            "published_at": "2026-12-20 00:58:27 KST"
+          },
+          {
+            "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg.com",
+            "title_ko": "AI 숨 고르기인가 몰락인가? 시장을 둘러싼 4.5조 달러 논쟁",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUpmRS1SSkcyQ3lZcVd5T3NULTZ3ZkVYM0FlTV9vSGxVWjdEeWF5N2k1OHRCRHhwekJjOG1vb0dIckRSQUpjbEIzQ0RXY0pzTnNxemF5Nl9tRDl6SnprcW5qLWNQLUdHNXJ6Nmtyek9kZzRGdHBVVnFkanNza0gzT3p5VGs5Q2tRYk83Mi1XZHFVRGliMWM4a25JbVZTRy13VkJqalZaT3VIRGd1dUtF?oc=5",
+            "published_at": "2026-12-19 23:00:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "항공우주",
+        "reason": "항공우주 산업 전반에 대한 관심이 높으며, 관련 기업들의 활동이 부각되고 있습니다 (총 3건).",
+        "us_news_refs": [
+          4,
+          39,
+          43
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos) - Space",
+            "title_ko": "SpaceX, Starship 로켓 16차 비행 준비 완료 (사진)",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd3pKbWNxWFpqNlFDMHUtNDN6OUtHSVZETS1RMFdXdlNJRXJHMnZCU3lSOTljZ0lUUFppS3dHMjU2THU1YkdrY1h6cjVtRTc2cGt4d29uOVZRZ1JQZG5PSEZXRXcwRGg2RmhNbm5OQXFUMDRGR0FxRlBiVUxtV2VkMGZyYnVGY3ZyM2sxS1plZjR0UW1BNmYtejN3M2w0TV8zdm9FalNOUFcyUEVnVGNmWWticnoxcFFxRVEzTlNEWHZ4WTdORS16LXR1TXR5WkRaNnUzNVJQQQ?oc=5",
+            "published_at": "2026-12-20 02:45:09 KST"
+          },
+          {
+            "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties - The New York Times",
+            "title_ko": "FAA, 일부 항공 교통 업무 AI 이관 추진",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+            "published_at": "2026-12-19 12:21:01 KST"
+          },
+          {
+            "title": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose - WSJ",
+            "title_ko": "독일 항공 엔진 공급업체 MTU Aero, 영국 Melrose 인수 검토",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9waXhFRzhuUEdNemUxR1c4NGFBczZvRjQ1Y2tLV240cVRzS2EyVWJHbE9OY0FjZEJsWk5pLXRJX1Rqb0otYUlvY2JBb0NSanpsYWl3NXlJV0VnMGlHZU9wWk1wOF9ySW9qU3ZXNFFycl9EcWI1RGRKc1RvcmJjMnpsOTg2U3F5elpYUjJWdml4M1JhOEVZaEZweVF0bDgyZWtGZVEwc1JMYzdEUmRxV3J6MA?oc=5",
+            "published_at": "2026-12-19 10:01:48 KST"
+          }
+        ]
+      },
+      {
+        "name": "부동산",
+        "reason": "부동산 시장 동향과 관련된 소식이 꾸준히 언급되고 있습니다 (총 3건).",
+        "us_news_refs": [
+          5,
+          7,
+          40
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "The housing market may be cracking and flashing economic warnings: 'This should be a 5-alarm fire' - Fortune",
+            "title_ko": "주택 시장 균열, 경제 경고음: '5단계 비상 상황'",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSXYxWmlmOHo2WWM2akRrY1ZMcVdDVy1OOEEyMEtZcWFTZFlkUWlwSFlCZkpXdU1wR05ETW5nN1ZCMEJFdmxUcy10VWN6c3RweUNvbm83R1k5TUhvNmgyeG9GOGxBa2M5a250VnJqcHh1RG5KX2dSRE1Pa0dIRFBtSTFyTHFWam91NG4yMUJSQVZab2hUcDZDYmVtZmIxR3Q5Sm1EUmdyQ1g4VmpHNHdiQ2VIdVJ2ZkhRajZ3cQ?oc=5",
+            "published_at": "2026-12-20 02:25:00 KST"
+          },
+          {
+            "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+            "title_ko": "파산한 형에게 부모님 집 할인 매각, 반대하는 내가 이기적인가?",
+            "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+            "published_at": "2026-12-20 07:00:00 KST"
+          },
+          {
+            "title": "Cybersecurity leaders are not alright - TechCrunch",
+            "title_ko": "사이버 보안 리더들, 안녕하지 않다",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vdElIbGQySzBrbDlvT1JuVjhRWVhXc0NwbGNQcnVYMFlhNzBYVlRlUnliR0xpNHZTYUhxYU1objlKZ1BYLVpiRTNZRy03MjJDaV9PUTdVQUY5LVpSQ0Z0Z3BfMWFGLU5zM19WUnNrZHBMZ2VheVpqN2hOeVY?oc=5",
+            "published_at": "2026-12-19 11:45:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Anthropic",
+        "reason": "AI 분야에서의 활동과 관련된 소식이 꾸준히 보도되며 주목받고 있습니다 (총 4건).",
+        "us_news_refs": [
+          2,
+          33,
+          49,
+          100
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
+            "title_ko": "Anthropic, 안전 위해 AI 연구 제한? 경쟁사 견제 목적?",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+            "published_at": "2026-12-20 05:05:57 KST"
+          },
+          {
+            "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+            "title_ko": "전 직원들, OpenAI와 Anthropic 안전보다 경쟁 우선시 주장",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+            "published_at": "2026-12-19 19:00:00 KST"
+          },
+          {
+            "title": "Anthropic jumps 12%, closes above $2 trillion for first time - Yahoo Finance",
+            "title_ko": "Anthropic 12% 급등, 2조 달러 돌파",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeURFMnhjU19zZDNXTnFvSUhDOS1UdS1LTWRaZmp6N2NBYnc1dzAxc0pkZ1ZSVUw2QzFISERxRnpDcTAycnJadjhiNGJwMTZQaXNtV0g3OVNCSEpBb2ppLVZ4dmxOcFFOUHo2WHBlTFdqTUM5bzNvbnRnajVBZWZDY0dJQjVfM0cyLUJnZjMxSXVjaS1sYmVhV28tQQ?oc=5",
+            "published_at": "2026-12-19 08:08:14 KST"
+          }
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "reason": "우주 탐사 및 관련 기술 개발에 대한 뉴스가 꾸준히 언급되고 있습니다 (총 3건).",
+        "us_news_refs": [
+          4,
+          33,
+          39
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos) - Space",
+            "title_ko": "SpaceX, Starship 로켓 16차 비행 준비 완료 (사진)",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd3pKbWNxWFpqNlFDMHUtNDN6OUtHSVZETS1RMFdXdlNJRXJHMnZCU3lSOTljZ0lUUFppS3dHMjU2THU1YkdrY1h6cjVtRTc2cGt4d29uOVZRZ1JQZG5PSEZXRXcwRGg2RmhNbm5OQXFUMDRGR0FxRlBiVUxtV2VkMGZyYnVGY3ZyM2sxS1plZjR0UW1BNmYtejN3M2w0TV8zdm9FalNOUFcyUEVnVGNmWWticnoxcFFxRVEzTlNEWHZ4WTdORS16LXR1TXR5WkRaNnUzNVJQQQ?oc=5",
+            "published_at": "2026-12-20 02:45:09 KST"
+          },
+          {
+            "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+            "title_ko": "전 직원들, OpenAI와 Anthropic 안전보다 경쟁 우선시 주장",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+            "published_at": "2026-12-19 19:00:00 KST"
+          },
+          {
+            "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties - The New York Times",
+            "title_ko": "FAA, 일부 항공 교통 업무 AI 이관 추진",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+            "published_at": "2026-12-19 12:21:01 KST"
+          }
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "reason": "AI 기술 개발 및 사업 확장과 관련된 뉴스가 주목받고 있습니다 (총 2건).",
+        "us_news_refs": [
+          12,
+          21,
+          33
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Grace Meng reports Alphabet purchases in custody accounts",
+            "title_ko": "Grace Meng, Alphabet 주식 수탁 계좌 매입 보고",
+            "url": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-in-custody-accounts-93CH-5096568",
+            "published_at": "2026-12-20 06:01:04 KST"
+          },
+          {
+            "title": "Alphabet purchases by Grace Meng reported in custody accounts",
+            "title_ko": "Grace Meng의 Alphabet 주식 수탁 계좌 매입 보고",
+            "url": "https://www.investing.com/news/company-news/alphabet-purchases-by-grace-meng-reported-in-custody-accounts-93CH-5096558",
+            "published_at": "2026-12-20 04:06:01 KST"
+          },
+          {
+            "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+            "title_ko": "전 직원들, OpenAI와 Anthropic 안전보다 경쟁 우선시 주장",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+            "published_at": "2026-12-19 19:00:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "부동산",
+        "reason": "부동산 시장 관련 소식이 다수 보도되며 높은 빈도를 기록했습니다 (총 3건).",
+        "kr_news_refs": [
+          4,
+          20,
+          40,
+          46,
+          78
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "국내 최대규모 김포 신안리 신석기 유적지, 사적 지정 '난항'",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261217095400065",
+            "published_at": "2026-12-20 07:17:00 KST"
+          },
+          {
+            "title": "경기도, 내년부터 아파트 보수공사 면적 직접 계산해 제공",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218150800061",
+            "published_at": "2026-12-20 07:00:10 KST"
+          },
+          {
+            "title": "집값 내리고 성장전망 밝은데…내년 대출규제 어떻게",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219034500002",
+            "published_at": "2026-12-20 06:33:02 KST"
+          },
+          {
+            "title": "'천룡인 아파트'에 팔짱만 낀 기관들…5년 새 깊어진 갈등의 골",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219060200004",
+            "published_at": "2026-12-20 06:30:00 KST"
+          },
+          {
+            "title": "토허구역 6개월 더…전셋집 귀해지고 월세 부담 커질까",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219059500003",
+            "published_at": "2026-12-20 06:01:01 KST"
+          }
+        ]
+      },
+      {
+        "name": "자동차",
+        "reason": "자동차 산업의 동향과 신기술 관련 뉴스가 꾸준히 언급되고 있습니다 (총 3건).",
+        "kr_news_refs": [
+          18,
+          32,
+          42,
+          50
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "기아 스포티지, 미국서 기아 단일차종 첫 연간 20만대 눈앞",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218001400003",
+            "published_at": "2026-12-20 07:01:01 KST"
+          },
+          {
+            "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218164900003",
+            "published_at": "2026-12-20 06:45:01 KST"
+          },
+          {
+            "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219050500003",
+            "published_at": "2026-12-20 06:31:01 KST"
+          },
+          {
+            "title": "올해 신규 ETF 키워드 '국내·반도체'→'미국·채권혼합'",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218179400008",
+            "published_at": "2026-12-20 06:20:01 KST"
+          }
+        ]
+      },
+      {
+        "name": "항공",
+        "reason": "항공 산업 및 관련 기업들의 움직임에 대한 뉴스가 다수 보도되었습니다 (총 3건).",
+        "kr_news_refs": [
+          2,
+          15,
+          30,
+          36,
+          39,
+          43,
+          49
+        ],
+        "related_news": [
+          {
+            "title": "호르무즈 물류 차질이 부른 두바이의 '성탄트리 공수작전'",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261220006600009",
+            "published_at": "2026-12-20 07:20:38 KST"
+          },
+          {
+            "title": "[전국레이더] 한국형 돔구장은 어디에…대형·중형 전국 6개 지자체 유치 경쟁",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218069600051",
+            "published_at": "2026-12-20 07:02:00 KST"
+          },
+          {
+            "title": "운항 1년 만에 LA까지…올해의 항공사는 파라타항공 [2026년 여행플러스 선정 ‘올해의 항공사’]",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/culture/12238468",
+            "published_at": "2026-12-20 06:52:37 KST"
+          },
+          {
+            "title": "AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219049000008",
+            "published_at": "2026-12-20 06:35:01 KST"
+          },
+          {
+            "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219058200002",
+            "published_at": "2026-12-20 06:33:02 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "기아",
+        "reason": "자동차 산업 내에서의 활동과 관련된 뉴스가 주목받고 있습니다 (총 2건).",
+        "kr_news_refs": [
+          18,
+          42
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "기아 스포티지, 미국서 기아 단일차종 첫 연간 20만대 눈앞",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218001400003",
+            "published_at": "2026-12-20 07:01:01 KST"
+          },
+          {
+            "title": "현대차·기아, 공장 지은 나라서도 판매 급감…중국차가 잠식",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219050500003",
+            "published_at": "2026-12-20 06:31:01 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 기술 개발 및 적용에 대한 뉴스가 지속적으로 보도되고 있습니다 (총 2건).",
+        "kr_news_refs": [
+          8,
+          11,
+          12,
+          24,
+          36,
+          47,
+          56,
+          59,
+          83
+        ],
+        "related_news": [
+          {
+            "title": "AI가전 고객선호 1위는 LG…\"삼성은 효도용·LG는 신혼부부용\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218145500003",
+            "published_at": "2026-12-20 07:15:01 KST"
+          },
+          {
+            "title": "AI 홍수 속에 부활한 '종이 대자보'…공론장 달궜다",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219052000004",
+            "published_at": "2026-12-20 07:10:00 KST"
+          },
+          {
+            "title": "“귀찮아서 AI한테 맡겼다가 사고쳤습니다”…거짓 판례 내놓자 법조계 ‘골머리’",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12238470",
+            "published_at": "2026-12-20 07:07:09 KST"
+          },
+          {
+            "title": "학계에 '죽은 인터넷' 그림자…\"AI논문 잡으려 구술발표 요구\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219039900004",
+            "published_at": "2026-12-20 07:00:02 KST"
+          },
+          {
+            "title": "AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219049000008",
+            "published_at": "2026-12-20 06:35:01 KST"
+          }
+        ]
+      },
+      {
+        "name": "금융",
+        "reason": "금융 산업 전반에 대한 다양한 소식이 꾸준히 언급되고 있습니다 (총 2건).",
+        "kr_news_refs": [
+          9,
+          28,
+          33,
+          35,
+          39,
+          45,
+          63,
+          72,
+          84,
+          88,
+          94,
+          95
+        ],
+        "related_news": [
+          {
+            "title": "내년 실손보험료 8∼9% 오를 듯…자동차보험도 인상 추진",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219036100002",
+            "published_at": "2026-12-20 07:13:01 KST"
+          },
+          {
+            "title": "금융권, 양자컴퓨터 위협에 공동 대응…양자내성암호 전환 논의",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219054300002",
+            "published_at": "2026-12-20 06:55:00 KST"
+          },
+          {
+            "title": "농협금융 회장 후보 23일 면접…금감원 현직 임원도 참여",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219051600002",
+            "published_at": "2026-12-20 06:45:00 KST"
+          },
+          {
+            "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219057400008",
+            "published_at": "2026-12-20 06:40:00 KST"
+          },
+          {
+            "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261219058200002",
+            "published_at": "2026-12-20 06:33:02 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "AI 기술이 다양한 분야에서 인간의 고정관념을 부수고 있으며, 특히 AI 안경이 돌파구가 될 수 있는지에 대한 논의가 있습니다. AI 기술의 발전이 투자 기회로 이어질 가능성이 언급되었습니다.",
+        "refs": [
+          8
+        ],
+        "reason": "AI 기술이 다양한 분야에서 인간의 고정관념을 부수고 있으며, 특히 AI 안경이 돌파구가 될 수 있는지에 대한 논의가 있습니다. AI 기술의 발전이 투자 기회로 이어질 가능성이 언급되었습니다.",
+        "related_videos": [
+          {
+            "title": "AI 안경은 돌파구가 될 수 있을까?",
+            "url": "https://www.youtube.com/watch?v=qP4qddEBSBg",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-17 19:26:51 KST"
+          }
+        ]
+      },
+      {
+        "name": "항공",
+        "freq": 1,
+        "summary": "저가항공사들이 유가 상승으로 인한 항공료 상승으로 인해 급속도로 어려움을 겪고 있다는 내용이 다루어졌습니다. 경쟁이 사라질 경우 소비자가 불리해질 수 있다는 점도 언급되었습니다.",
+        "refs": [
+          7
+        ],
+        "reason": "저가항공사들이 유가 상승으로 인한 항공료 상승으로 인해 급속도로 어려움을 겪고 있다는 내용이 다루어졌습니다. 경쟁이 사라질 경우 소비자가 불리해질 수 있다는 점도 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
+            "url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-18 19:17:24 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 2,
+        "summary": "삼성전자와 SK하이닉스에 대한 언급이 있었으며, 일부 투자자들이 큰 손실을 경험하고 있다는 내용이 포함되었습니다. 이는 반도체 관련 종목의 투자 상황에 대한 부정적인 시각을 나타냅니다.",
+        "refs": [
+          2
+        ],
+        "reason": "삼성전자와 SK하이닉스에 대한 언급이 있었으며, 일부 투자자들이 큰 손실을 경험하고 있다는 내용이 포함되었습니다. 이는 반도체 관련 종목의 투자 상황에 대한 부정적인 시각을 나타냅니다.",
+        "related_videos": [
+          {
+            "title": "대출 받아 주식 산 3040, 정말 비참한 삶 시작됐다 (김경필 머니트레이너)",
+            "url": "https://www.youtube.com/watch?v=EzpsXUIYf6w",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-19 19:00:39 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 2,
+        "summary": "삼성전자에 투자한 3040 투자자들이 큰 손실을 보고 있다는 내용이 언급되었습니다. 일부 투자자는 30층에 물려있다는 표현으로 큰 손실을 겪고 있음을 나타냅니다.",
+        "refs": [
+          2
+        ],
+        "reason": "삼성전자에 투자한 3040 투자자들이 큰 손실을 보고 있다는 내용이 언급되었습니다. 일부 투자자는 30층에 물려있다는 표현으로 큰 손실을 겪고 있음을 나타냅니다.",
+        "related_videos": [
+          {
+            "title": "대출 받아 주식 산 3040, 정말 비참한 삶 시작됐다 (김경필 머니트레이너)",
+            "url": "https://www.youtube.com/watch?v=EzpsXUIYf6w",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-19 19:00:39 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 2,
+        "summary": "SK하이닉스에 투자한 3040 투자자들이 큰 손실을 보고 있다는 내용이 언급되었습니다. 일부 투자자는 20층에 물려있다는 표현으로 큰 손실을 겪고 있음을 나타냅니다.",
+        "refs": [
+          2
+        ],
+        "reason": "SK하이닉스에 투자한 3040 투자자들이 큰 손실을 보고 있다는 내용이 언급되었습니다. 일부 투자자는 20층에 물려있다는 표현으로 큰 손실을 겪고 있음을 나타냅니다.",
+        "related_videos": [
+          {
+            "title": "대출 받아 주식 산 3040, 정말 비참한 삶 시작됐다 (김경필 머니트레이너)",
+            "url": "https://www.youtube.com/watch?v=EzpsXUIYf6w",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-19 19:00:39 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Anthropic",
+          "freq": 4
+        },
+        {
+          "name": "SpaceX",
+          "freq": 3
+        },
+        {
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "Alphabet",
+          "freq": 2
+        },
+        {
+          "name": "Micron",
+          "freq": 1
+        },
+        {
+          "name": "Apple",
+          "freq": 1
+        },
+        {
+          "name": "Dyson",
+          "freq": 1
+        },
+        {
+          "name": "Clean Energy Fuels",
+          "freq": 1
+        },
+        {
+          "name": "Vietjet",
+          "freq": 1
+        },
+        {
+          "name": "Amazon",
+          "freq": 1
+        },
+        {
+          "name": "Yeti",
+          "freq": 1
+        },
+        {
+          "name": "Ugg",
+          "freq": 1
+        },
+        {
+          "name": "Ninja",
+          "freq": 1
+        },
+        {
+          "name": "Columbia",
+          "freq": 1
+        },
+        {
+          "name": "MTU Aero",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 3
+        },
+        {
+          "name": "항공우주",
+          "freq": 3
+        },
+        {
+          "name": "부동산",
+          "freq": 3
+        },
+        {
+          "name": "사이버 보안",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "로보틱스",
+          "freq": 2
+        },
+        {
+          "name": "항공",
+          "freq": 2
+        },
+        {
+          "name": "여행",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
+          "freq": 2
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "소매",
+          "freq": 1
+        },
+        {
+          "name": "핀테크",
+          "freq": 1
+        },
+        {
+          "name": "인프라",
+          "freq": 1
+        },
+        {
+          "name": "게임",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "기아",
+          "freq": 2
+        },
+        {
+          "name": "LG",
+          "freq": 1
+        },
+        {
+          "name": "삼성",
+          "freq": 1
+        },
+        {
+          "name": "스토크 시티",
+          "freq": 1
+        },
+        {
+          "name": "파라다이스",
+          "freq": 1
+        },
+        {
+          "name": "파라타항공",
+          "freq": 1
+        },
+        {
+          "name": "Tesla",
+          "freq": 1
+        },
+        {
+          "name": "롯데마트",
+          "freq": 1
+        },
+        {
+          "name": "G마켓",
+          "freq": 1
+        },
+        {
+          "name": "마이크론",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차",
+          "freq": 1
+        },
+        {
+          "name": "NH농협금융",
+          "freq": 1
+        },
+        {
+          "name": "MBK파트너스",
+          "freq": 1
+        },
+        {
+          "name": "홈플러스",
+          "freq": 1
+        },
+        {
+          "name": "두산그룹",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "부동산",
+          "freq": 3
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
+          "freq": 3
+        },
+        {
+          "name": "항공",
+          "freq": 3
+        },
+        {
+          "name": "여행",
+          "freq": 2
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "사이버 보안",
+          "freq": 2
+        },
+        {
+          "name": "문화/콘텐츠",
+          "freq": 1
+        },
+        {
+          "name": "보험",
+          "freq": 1
+        },
+        {
+          "name": "로보틱스",
+          "freq": 1
+        },
+        {
+          "name": "가전",
+          "freq": 1
+        },
+        {
+          "name": "물류",
+          "freq": 1
+        },
+        {
+          "name": "법률",
+          "freq": 1
+        },
+        {
+          "name": "패션",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
