@@ -1,113 +1,143 @@
 {
-  "generated_at": "2026-12-21 20:01 KST",
+  "generated_at": "2026-12-22 07:31 KST",
   "phase": 2,
   "us": {
     "top3_sectors": [
       {
-        "name": "Airlines",
-        "reason": "항공사들의 실적 발표 및 운항 관련 소식이 주목받으며 관련 섹터가 부각되었습니다 (총 2건).",
+        "name": "AI",
+        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 4건)",
         "us_news_refs": [
-          21,
-          22,
-          23
+          8,
+          11,
+          14,
+          18
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Congress passes sweeping AI chip and tool export curbs, sending bill to Trump",
+            "title_ko": "의회, AI 칩·도구 수출 규제 법안 통과, 트럼프 서명 예정",
+            "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049",
+            "published_at": "2026-12-22 07:13:11 KST"
+          },
+          {
+            "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+            "title_ko": "미국, AI 칩 외국 접근 제한. Nvidia와 미중 무역 휴전에 영향",
+            "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+            "published_at": "2026-12-22 07:07:00 KST"
+          },
+          {
+            "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+            "title_ko": "Alphabet, AI 출시 가속화로 주가 반등",
+            "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+            "published_at": "2026-12-22 06:30:00 KST"
+          },
+          {
+            "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+            "title_ko": "‘이것 때문에 밤에 잠을 못 잔다’: 악성 AI가 내 은행 계좌와 전 재산을 비울 수 있나?",
+            "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+            "published_at": "2026-12-22 05:00:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "항공",
+        "reason": "여행 수요 회복 및 관련 인프라 투자 확대가 업종 전반에 긍정적인 영향을 미침 (총 3건)",
+        "us_news_refs": [
+          23,
+          24,
+          25
         ],
         "_weak_signal": true,
         "related_news": [
           {
             "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-            "title_ko": "항공사, 수년간 수익 증대를 위해 부유층에 베팅",
+            "title_ko": "항공사, 수년간 이익 증대를 위해 부유층에 베팅",
             "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
             "published_at": "2026-12-20 22:08:38 KST"
           },
           {
             "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-            "title_ko": "공항 터미널 아름다워졌지만, 지연·혼잡 여전",
+            "title_ko": "공항 터미널, 그 어느 때보다 아름답지만 지연과 혼잡은 계속",
             "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
             "published_at": "2026-12-20 22:07:37 KST"
           },
           {
             "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-            "title_ko": "정부와 수십억 달러, 비행 안전·효율 높일 수 있을까?",
+            "title_ko": "정부와 수십억 달러로 비행을 더 안전하고 효율적으로 만들 수 있나?",
             "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
             "published_at": "2026-12-20 22:07:07 KST"
-          }
-        ]
-      },
-      {
-        "name": "AI",
-        "reason": "AI 기술 발전 및 관련 기업들의 움직임이 지속적으로 언급되었습니다 (총 1건).",
-        "us_news_refs": [
-          7,
-          16,
-          17
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
-            "title_ko": "美 새 법안, 중국 AI 기업 칩 접근 제한 목표",
-            "url": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
-            "published_at": "2026-12-21 19:42:26 KST"
-          },
-          {
-            "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
-            "title_ko": "OpenAI, 가상 결혼·'딸' 모델 훈련… 인간 통제 우려",
-            "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-            "published_at": "2026-12-21 17:26:00 KST"
-          },
-          {
-            "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-            "title_ko": "AI가 은행 계좌와 전 재산을 털 수 있을까?",
-            "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-            "published_at": "2026-12-21 13:30:00 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "OpenAI",
-        "reason": "AI 기술 발전 및 관련 기업들의 움직임이 지속적으로 언급되었습니다 (총 2건).",
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세와 관련 기술 개발 선도 기업으로서의 입지가 주가에 긍정적으로 작용함 (총 1건)",
         "us_news_refs": [
-          16,
-          17
+          8,
+          11
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
-            "title_ko": "OpenAI, 가상 결혼·'딸' 모델 훈련… 인간 통제 우려",
-            "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-            "published_at": "2026-12-21 17:26:00 KST"
+            "title": "Congress passes sweeping AI chip and tool export curbs, sending bill to Trump",
+            "title_ko": "의회, AI 칩·도구 수출 규제 법안 통과, 트럼프 서명 예정",
+            "url": "https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049",
+            "published_at": "2026-12-22 07:13:11 KST"
           },
           {
-            "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-            "title_ko": "AI가 은행 계좌와 전 재산을 털 수 있을까?",
-            "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-            "published_at": "2026-12-21 13:30:00 KST"
+            "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+            "title_ko": "미국, AI 칩 외국 접근 제한. Nvidia와 미중 무역 휴전에 영향",
+            "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+            "published_at": "2026-12-22 07:07:00 KST"
           }
         ]
       },
       {
-        "name": "Nvidia",
-        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영되었습니다 (총 1건).",
+        "name": "Anthropic",
+        "reason": "AI 분야의 경쟁 심화 속에서 혁신적인 기술 개발로 주목받고 있음 (총 2건)",
         "us_news_refs": [
-          5,
-          19
+          7,
+          12
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "US Senate passes export-control legislation amid Nvidia concerns",
-            "title_ko": "미 상원, Nvidia 우려 속 수출 통제 법안 통과",
-            "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-            "published_at": "2026-12-21 19:43:01 KST"
+            "title": "Anthropic shares fall on Nasdaq 100 debut as ’DeClaude’ calls spread",
+            "title_ko": "Anthropic, 'DeClaude' 발언 확산에 나스닥 데뷔 후 하락",
+            "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+            "published_at": "2026-12-22 07:14:35 KST"
           },
           {
-            "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-            "title_ko": "Micron, 미국 최대 수익 창출 기업으로 변모한 3가지 차트",
-            "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-            "published_at": "2026-12-21 00:01:00 KST"
+            "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+            "title_ko": "Anthropic, 2조 달러 시총 달성 후 한 세션 만에 하락",
+            "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+            "published_at": "2026-12-22 06:47:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Capital City Bank Group",
+        "reason": "안정적인 실적 발표와 지역 경제 성장에 따른 수혜가 기대됨 (총 2건)",
+        "us_news_refs": [
+          6,
+          9
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Capital City Bank Group grants CFO $100,000 long-term incentive award",
+            "title_ko": "Capital City Bank Group, CFO에 10만 달러 장기 인센티브 지급",
+            "url": "https://www.investing.com/news/sec-filings/capital-city-bank-group-grants-cfo-100000-longterm-incentive-award-93CH-5099055",
+            "published_at": "2026-12-22 07:17:29 KST"
+          },
+          {
+            "title": "Community Financial System extends CEO contract, amends executive severance plan, and authorizes new stock repurchase program",
+            "title_ko": "Community Financial System, CEO 계약 연장, 임원 퇴직 계획 수정, 자사주 매입 승인",
+            "url": "https://www.investing.com/news/sec-filings/community-financial-system-extends-ceo-contract-amends-executive-severance-plan-and-authorizes-new-stock-repurchase-program-93CH-5099048",
+            "published_at": "2026-12-22 07:12:55 KST"
           }
         ]
       }
@@ -117,144 +147,210 @@
       "stocks": []
     },
     "collected": {
-      "news": 23
+      "news": 25
     }
   },
   "kr": {
     "top3_sectors": [
       {
-        "name": "바이오",
-        "reason": "바이오 기업들의 신규 파이프라인 및 임상 결과 발표가 주목받으며 관련 섹터가 부각되었습니다 (총 3건).",
+        "name": "우주 항공",
+        "reason": "민간 우주 개발 경쟁 심화 및 관련 기술 발전에 대한 기대감이 업종의 주목도를 높임 (총 4건)",
         "kr_news_refs": [
-          1,
-          5,
-          6
+          6,
+          14,
+          28,
+          45
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "현대차 15% 급등에 코스피 5290 회복, AI 바이오 강세 - 네이버페이 머니스토리",
+            "title": "스페이스X, 美 어린이 920만명 '트럼프 계좌'에 주식 총 2주 배정 - 연합인포맥스",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zSFZrc2pHbHVUVHU0MnJwaUFMR0ZUYlJ3WDZMODI5Tlh1Vm12RVF3RTctRVZ1eVhLMDFTenNaQ2EtN2c0WEZweGJmUU5UbTI0OTZ4cTJwUnRfdw?oc=5",
-            "published_at": "2026-12-21 18:51:34 KST"
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWjRmLUFaVVZqend6SUtkVDN6dGxxczdfWFFEVGtsSGpCTlZFNUU5NjgwYnF2NVJhT2phSHR3UFBhRWJiMDF6Y1V0aW1oWUM0ZVhkVUF2ZWFmQlB0aHk5aU14V0p6dmFUUGdpLVMxU3g?oc=5",
+            "published_at": "2026-12-22 05:29:56 KST"
           },
           {
-            "title": "美 바이오시밀러 개발·상업화 규제 동시에 푼다…3개 조항 의회 통과 - MEDI:GATE NEWS",
+            "title": "장난감 대신 스페이스X 주식…머스크의 크리스마스 선물",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XQ1VkMWNUZmVLa0NtWlpjUHVmUXN3ZWxFbzNRRnN1ekZES2tlVjh5dlFIejZhOUpGd0htdlJSaUNUMmFDM1BMTDhpWUlrVm9YNzRPZE9lQQ?oc=5",
-            "published_at": "2026-12-21 17:12:00 KST"
+            "url": "https://www.mk.co.kr/news/world/12239900",
+            "published_at": "2026-12-22 07:01:08 KST"
           },
           {
-            "title": "바이오헬스 상장사 매출 13% 증가…의약품 수익성은 엇갈려 - MEDI:GATE NEWS",
+            "title": "머스크, 美아동에 스페이스X 2주씩 쐈다…트럼프 \"위대한 인물\"",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnWVhfOWFOZmU0aHlBMUsyZ3dlRVpLRnBNb210WEJVcHR3a0JrZUtLckNrclRtLThCTEhLaXJMSHo2cjB6cGFCT2dnaVk0NlpVZ0c4MnF3?oc=5",
-            "published_at": "2026-12-21 17:00:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261222012400071",
+            "published_at": "2026-12-22 06:53:26 KST"
+          },
+          {
+            "title": "“도로위 아반떼만 봐도 화가 납니다”…그룹주ETF 흥행수익 따로갔다",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12239879",
+            "published_at": "2026-12-22 06:28:32 KST"
           }
         ]
       },
       {
         "name": "AI",
-        "reason": "AI 기술 발전 및 관련 기업들의 움직임이 지속적으로 언급되었습니다 (총 2건).",
+        "reason": "인공지능 기술의 다양한 산업 적용 확대와 관련 스타트업의 성장 가능성이 부각됨 (총 5건)",
         "kr_news_refs": [
           1,
-          4,
-          7,
-          9,
+          2,
+          5,
           11,
-          19
-        ],
-        "related_news": [
-          {
-            "title": "현대차 15% 급등에 코스피 5290 회복, AI 바이오 강세 - 네이버페이 머니스토리",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zSFZrc2pHbHVUVHU0MnJwaUFMR0ZUYlJ3WDZMODI5Tlh1Vm12RVF3RTctRVZ1eVhLMDFTenNaQ2EtN2c0WEZweGJmUU5UbTI0OTZ4cTJwUnRfdw?oc=5",
-            "published_at": "2026-12-21 18:51:34 KST"
-          },
-          {
-            "title": "내년도 공공부문 AI 투자 확대…정보통신 사업 7.3조원 육박 - KBS 뉴스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80THFHMDMxamdUM3plekhYQ2pwREI1NUZwX1ktTjJ3WjgtTEduOTFoOVVrMGQ2Q0Vpc2pVSzgxZHBKb1NDR2k3aThCNzJCMmxvbGZjTjNubWxzTDU2UGxSQXk3YXR1UQ?oc=5",
-            "published_at": "2026-12-21 17:22:00 KST"
-          },
-          {
-            "title": "연세의료원-KT, 개방형 의료 AI 생태계 조성 - MEDI:GATE NEWS",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94Y3NfcXI0bUhlclRrcGtwOUp3MUZReHV4Wm5mTjQwMmtiSzV1NDFObndrQldxdkJ1MDk1cGxQTHR5VWl1aTM5dUl2ZmNCWjltaWl3a2Vkaw?oc=5",
-            "published_at": "2026-12-21 16:58:00 KST"
-          },
-          {
-            "title": "2027 국가별 수출 지도 보니… AI·전력·방산에 진출 기회 - 한국무역협회-KITA.NET",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX1E3LVVYT2tmcDI4d0VJcTVKLXctMlhEeEFaU05lT3prVXFtVTlUeF9wNUZhcGU1VnJHVnhYc1hGZFBHM2NTaEF2ODJTenJLRjZJQlZ6UGVVTGlDeDF0dWhFV0NNUk5vMlM3bnR2TjhIajJkS1BOckR5MVNQOWN5b1FacnJSZENNbU1FdEtBTXNFUzBvYkNwb3V0R3BVTmFfcm1ldngwQ1pzdGJBS0tpRmY4Q2FqUjBRS1BMTzJ2SmVibENWMFc5aFFwcXVQS29kNEtCSnd3?oc=5",
-            "published_at": "2026-12-21 16:41:36 KST"
-          },
-          {
-            "title": "GC메디아이, ‘의사랑 AI’ 출시 3개월만 2000곳 - 데일리메디",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42VE45WnptWjZ4UmpicnIxMkFEVEI2b1lVQUg3Rmp1cDZNQXozb1BCeG9hUTFRTHhpeWFhWXFpdGlrb0JEeWRrM3dRMGpSc25pUFpFc2l6cGRYdXFZTzRQOWxwamF5TjFQ?oc=5",
-            "published_at": "2026-12-21 16:30:00 KST"
-          }
-        ]
-      },
-      {
-        "name": "반도체",
-        "reason": "주요 반도체 기업들의 동향과 관련된 소식이 주목받았습니다 (총 2건).",
-        "kr_news_refs": [
-          1,
-          3,
-          8,
-          12
+          41
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "현대차 15% 급등에 코스피 5290 회복, AI 바이오 강세 - 네이버페이 머니스토리",
+            "title": "美 하원, AI 칩 수출통제 강화법 만장일치 통과…트럼프 서명만 남아 - 연합인포맥스",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zSFZrc2pHbHVUVHU0MnJwaUFMR0ZUYlJ3WDZMODI5Tlh1Vm12RVF3RTctRVZ1eVhLMDFTenNaQ2EtN2c0WEZweGJmUU5UbTI0OTZ4cTJwUnRfdw?oc=5",
-            "published_at": "2026-12-21 18:51:34 KST"
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84cUNjaDNkRl8waURuN2RyX1dibGFiQ0p0bG9FMHI2WTl0MnFWNXhLWWpUdTRZaGZNMDBfQ2tjaHlhVDdzWEVCTHBkY1ptNWFnY2RPbjB5SFVqb184cnBFcHZYRXB5VGJ0S2VoTnFxQzY?oc=5",
+            "published_at": "2026-12-22 06:48:28 KST"
           },
           {
-            "title": "[외환-마감] 코스피 상승·네고에 외인 선물 '팔자'…1,330원 초반대로 - 연합인포맥스",
+            "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…S&P 0.7%↑ - KBS 뉴스",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ObW9saExoOFNpVXp2Skt2VzhMX2xKSDR0d2FzLWpiSUQyQ0ZKR0U2aktuZjdMTDRNQWVxSm1nakF1RU5fNVZzVFRzazNvQXhBbnlrbEc5bFNxMzIwSFNCWkRpLWdnbjBfUXFiZ1BseTfSAXRBVV95cUxQS2VCb3pocTQ2aTZMWG1wUFlGT1dZaW9PM2ppWHFGLW1aRjJQRlRjRGVBSXBTbWRURnp6aE01eUkxcVF3QS03aVEyMWZoRktfMm84ekZ3Q0d5eFBUY3MxRlV0cGw0NmJYWHVXQ0MtdTZMUHVzNw?oc=5",
-            "published_at": "2026-12-21 18:13:35 KST"
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05OVhOX0ZVY0RxTXEzV0dZbE1ob2pmanhBdmZUYXY1Uzd4VHJpeHJ3UFBpN1VtbHNTSWRScmFfVnh2bUdOOGtNWl83ZFNhWGFpSGpncEhqamxLYlU?oc=5",
+            "published_at": "2026-12-22 06:33:00 KST"
           },
           {
-            "title": "12월 1~20일 수출 789억 달러… 반도체가 절반 차지 - 한국무역협회-KITA.NET",
+            "title": "미국 AI 투자 내년에도 확대…“추가 금리 인상이 변수” - KBS 뉴스",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT1RNbWwzRE9hQS1OZXk2M1R6LVRKek4tSHpfRUVqSmhEVFRIVmF0bmducjFvTGkxLVZyQ1hySHFTRmhjZUozQUNuemJwTWRPNkdRaDljWERpeTFwaGdYZUNQaVk0QnJnVnZuRFBwMFNibi16TUUtd3BoVzdlNUlGb1BpQWhzMWptR1laRnd0QXNtTGs3dHYxSXNhUUtSTERwT3FiRGhRVkpzZk5sV2wzRUFwRHRUVXRjRlNrWWRXLVdGbmJvcUhMSG1CcHVvdWdBTkM0MUtB?oc=5",
-            "published_at": "2026-12-21 16:41:36 KST"
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLbThLVktQdnNsYlhLV0xjQUZrTklGdmszOG9hVTh4dE93ZDcwckRsSUZaajE3T3VXcTJKTHdMTmVQejVacWdFTzdLV3Eyb0ZPSVNSTjJNQjhQdS05SWtuV3ByejRyQQ?oc=5",
+            "published_at": "2026-12-22 06:26:00 KST"
           },
           {
-            "title": "삼성전자, 내년 HBM 출하량 SK하이닉스 제치고 1위 전망 - 연합인포맥스",
+            "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…트럼프 서명만 남아",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JVXZ4ZHh0cEwyTXpkOHUwbFBxZmV6MXhfZFdORXVCc3ZXZldmbm0wNjgyWHlxU0w1OXBhTXk4eGJFM0E5RnYya1ZEYnBoMHl2ZFJBdXNUQXRPRFIxZWN2OGxDREZoU3lEVTMwQ2taNEM?oc=5",
-            "published_at": "2026-12-21 15:55:15 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261222015600071",
+            "published_at": "2026-12-22 07:13:28 KST"
+          },
+          {
+            "title": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261221120000017",
+            "published_at": "2026-12-22 06:30:02 KST"
+          }
+        ]
+      },
+      {
+        "name": "기술주",
+        "reason": "글로벌 기술 트렌드와 신기술 도입 가속화에 따른 수혜가 기대되는 종목들이 주목받고 있음 (총 3건)",
+        "kr_news_refs": [
+          2,
+          13,
+          36
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…S&P 0.7%↑ - KBS 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05OVhOX0ZVY0RxTXEzV0dZbE1ob2pmanhBdmZUYXY1Uzd4VHJpeHJ3UFBpN1VtbHNTSWRScmFfVnh2bUdOOGtNWl83ZFNhWGFpSGpncEhqamxLYlU?oc=5",
+            "published_at": "2026-12-22 06:33:00 KST"
+          },
+          {
+            "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…'산타 랠리' 기대(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222009351072",
+            "published_at": "2026-12-22 07:02:36 KST"
+          },
+          {
+            "title": "알파벳 끌고 메타 밀고…빅테크 주도 산타랠리 기대",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222011000009",
+            "published_at": "2026-12-22 06:34:01 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "현대자동차",
-        "reason": "친환경차 전환 및 신규 모델 출시 관련 소식이 주목받으며 관련 섹터가 부각되었습니다 (총 4건).",
+        "name": "스페이스X",
+        "reason": "민간 우주 탐사 및 위성 인터넷 사업 확장으로 인한 성장 기대감이 주가에 반영됨 (총 4건)",
         "kr_news_refs": [
-          1,
-          17
+          6,
+          14,
+          28,
+          45
+        ],
+        "related_news": [
+          {
+            "title": "스페이스X, 美 어린이 920만명 '트럼프 계좌'에 주식 총 2주 배정 - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWjRmLUFaVVZqend6SUtkVDN6dGxxczdfWFFEVGtsSGpCTlZFNUU5NjgwYnF2NVJhT2phSHR3UFBhRWJiMDF6Y1V0aW1oWUM0ZVhkVUF2ZWFmQlB0aHk5aU14V0p6dmFUUGdpLVMxU3g?oc=5",
+            "published_at": "2026-12-22 05:29:56 KST"
+          },
+          {
+            "title": "장난감 대신 스페이스X 주식…머스크의 크리스마스 선물",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/world/12239900",
+            "published_at": "2026-12-22 07:01:08 KST"
+          },
+          {
+            "title": "머스크, 美아동에 스페이스X 2주씩 쐈다…트럼프 \"위대한 인물\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222012400071",
+            "published_at": "2026-12-22 06:53:26 KST"
+          },
+          {
+            "title": "“도로위 아반떼만 봐도 화가 납니다”…그룹주ETF 흥행수익 따로갔다",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12239879",
+            "published_at": "2026-12-22 06:28:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 시장에서의 독보적인 위치와 데이터센터 수요 증가로 인한 실적 개선 기대감이 지속됨 (총 3건)",
+        "kr_news_refs": [
+          4,
+          27,
+          48
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "현대차 15% 급등에 코스피 5290 회복, AI 바이오 강세 - 네이버페이 머니스토리",
+            "title": "젠슨 황 \"더 나은 리더 되도록 쉼 없이 일할 것‥'올인'하겠다\" - MBC 뉴스",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zSFZrc2pHbHVUVHU0MnJwaUFMR0ZUYlJ3WDZMODI5Tlh1Vm12RVF3RTctRVZ1eVhLMDFTenNaQ2EtN2c0WEZweGJmUU5UbTI0OTZ4cTJwUnRfdw?oc=5",
-            "published_at": "2026-12-21 18:51:34 KST"
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jX3d6WWYtcm5oM0h1ZXRkLXh1cXBPVHBPZUtfRVM3cFZreUt2YzhJMlc3UVMyZEMtUlhYV0tXV1Boc21ScWY5aFlvQ1hCOGkwRnpPTlZYUjZ6WUd1RzlBM0JLX1BpNnhzc2xqZFUzS19zb1VTM0HSAXZBVV95cUxQVzZqbGRZb2cxOElhbENWN0FnQXU4U0hvNW4zWjQwejI2Mk9MTk1lcy1RbW1Nd01PSHZZUnRiZjJUNWd3ZFZJX1dtbnlQNHc1ZWtHMjlLVlcwZWRpS01LYUR4V0s4cDYtX3BlTGxkeHBNS3M1aW1n?oc=5",
+            "published_at": "2026-12-22 06:26:11 KST"
           },
           {
-            "title": "한 번 충전에 최대 1130㎞ ‘부릉’ 휠체어 탄 채 달린다…현대차, 국내 첫 ‘수소 저상 광역버스’ 출시 - 경향신문",
+            "title": "젠슨 황, 임직원에 연말 사과 편지…“신뢰 되찾겠다”",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5scnZPNTVLaGV3TW14Z0lTNmppQXJvVDlkckgxczhTemVIRm92UjhuaVBaOGd3NFZ0RDdEX2xzd19pQVJZS1F6QWFhbndvVGJRS3BvSVlDX1Rsd9IBX0FVX3lxTE1QLXFWa2NWR0xRZHIxUDhYemZab1JOUjBLMmZUeTEzUy1PVUk4X2FJbGtCNUY2eXJ2MFROTUsyUUZvOUxtaUJRVjFGZDQxeXN3QUJtaU5iQ1Zfd0czWVhV?oc=5",
-            "published_at": "2026-12-21 15:27:00 KST"
+            "url": "https://www.mk.co.kr/news/it/12239898",
+            "published_at": "2026-12-22 06:55:46 KST"
+          },
+          {
+            "title": "불륜 파문에 고개 숙인 젠슨 황…직원들에 “깊이 후회·신뢰 되찾겠다”",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/world/12239876",
+            "published_at": "2026-12-22 06:26:57 KST"
+          }
+        ]
+      },
+      {
+        "name": "앤트로픽",
+        "reason": "AI 기술 경쟁 심화 속에서 독자적인 기술 개발로 시장의 주목을 받고 있음 (총 2건)",
+        "kr_news_refs": [
+          2,
+          12
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…S&P 0.7%↑ - KBS 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05OVhOX0ZVY0RxTXEzV0dZbE1ob2pmanhBdmZUYXY1Uzd4VHJpeHJ3UFBpN1VtbHNTSWRScmFfVnh2bUdOOGtNWl83ZFNhWGFpSGpncEhqamxLYlU?oc=5",
+            "published_at": "2026-12-22 06:33:00 KST"
+          },
+          {
+            "title": "앤트로픽, 나스닥100 편입 첫날 한때 12% 급락",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222015100009",
+            "published_at": "2026-12-22 07:05:50 KST"
           }
         ]
       }
@@ -271,14 +367,35 @@
     "top3_sectors": [
       {
         "name": "AI",
-        "freq": 2,
-        "summary": "AI 기술 발전이 새로운 시대를 주도할 것이라는 언급이 있습니다. 특히 AI 안경이 돌파구가 될 수 있는지에 대한 논의가 포함되어 있습니다.",
+        "freq": 5,
+        "summary": "AI 관련 주식들이 일제히 반등하며 산타랠리 가능성이 언급되었습니다. 특히 AI 안경과 같은 새로운 AI 기술의 돌파구 가능성이 논의되었으며, AI 시대를 주도할 새로운 기업에 대한 관심이 나타났습니다. 미 의회에서 대중 첨단 AI 칩 수출 통제법이 가결된 점도 관련 이슈로 언급되었습니다.",
         "refs": [
           1,
-          8
+          2,
+          4,
+          7,
+          10
         ],
-        "reason": "AI 기술 발전이 새로운 시대를 주도할 것이라는 언급이 있습니다. 특히 AI 안경이 돌파구가 될 수 있는지에 대한 논의가 포함되어 있습니다.",
+        "reason": "AI 관련 주식들이 일제히 반등하며 산타랠리 가능성이 언급되었습니다. 특히 AI 안경과 같은 새로운 AI 기술의 돌파구 가능성이 논의되었으며, AI 시대를 주도할 새로운 기업에 대한 관심이 나타났습니다. 미 의회에서 대중 첨단 AI 칩 수출 통제법이 가결된 점도 관련 이슈로 언급되었습니다.",
         "related_videos": [
+          {
+            "title": "나스닥, 산타랠리 기대에 4일 연속 상승…알파벳, 팔란티어, 클라우드플레어 등 강세 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=iJjXoUIvHSQ",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-22 07:07:36 KST"
+          },
+          {
+            "title": "미 의회, 대중 첨단 AI칩 수출통제법 가결 | 배터리 소부장 줄도산 공포…호황에 발행한 전환사채 발목 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=gXGpylZ0ufc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-22 05:35:49 KST"
+          },
+          {
+            "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+            "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-21 20:50:06 KST"
+          },
           {
             "title": "내년 새로운 AI 시대를 주도할, 새로운 기업을 공개합니다 (성상현 전무)",
             "url": "https://www.youtube.com/watch?v=ZIljqeJAEJc",
@@ -295,30 +412,29 @@
       },
       {
         "name": "반도체",
-        "freq": 1,
-        "summary": "연말 산타랠리의 조건으로 반도체 섹터의 신바람이 언급되었습니다.",
+        "freq": 2,
+        "summary": "미 의회에서 대중 첨단 AI 칩 수출 통제법이 가결된 내용이 언급되었습니다. 이는 반도체 산업에 영향을 미칠 수 있는 정책적 이슈로 다루어졌습니다.",
         "refs": [
-          3
+          2
         ],
-        "reason": "연말 산타랠리의 조건으로 반도체 섹터의 신바람이 언급되었습니다.",
-        "_weak_signal": true,
+        "reason": "미 의회에서 대중 첨단 AI 칩 수출 통제법이 가결된 내용이 언급되었습니다. 이는 반도체 산업에 영향을 미칠 수 있는 정책적 이슈로 다루어졌습니다.",
         "related_videos": [
           {
-            "title": "[26.12.21 오후 방송 전체보기] 반도체부터 자동차까지 신바람, 올 연말 산타랠리의 조건은?",
-            "url": "https://www.youtube.com/watch?v=rma0EIS4Ymw",
+            "title": "미 의회, 대중 첨단 AI칩 수출통제법 가결 | 배터리 소부장 줄도산 공포…호황에 발행한 전환사채 발목 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=gXGpylZ0ufc",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-21 19:16:03 KST"
+            "published_at": "2026-12-22 05:35:49 KST"
           }
         ]
       },
       {
         "name": "항공",
         "freq": 1,
-        "summary": "유가 상승으로 인해 저가항공사들이 급속도로 어려워지고 있다는 분석이 제시되었습니다. 경쟁이 사라지면 소비자가 불리해진다는 내용도 포함됩니다.",
+        "summary": "유가 상승으로 인해 항공료가 상승하고 저가항공사들이 어려움을 겪고 있다는 내용이 다루어졌습니다. 대형 항공사들은 프리미엄 좌석을 늘리는 전략을 취하고 있습니다.",
         "refs": [
-          7
+          9
         ],
-        "reason": "유가 상승으로 인해 저가항공사들이 급속도로 어려워지고 있다는 분석이 제시되었습니다. 경쟁이 사라지면 소비자가 불리해진다는 내용도 포함됩니다.",
+        "reason": "유가 상승으로 인해 항공료가 상승하고 저가항공사들이 어려움을 겪고 있다는 내용이 다루어졌습니다. 대형 항공사들은 프리미엄 좌석을 늘리는 전략을 취하고 있습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -330,7 +446,62 @@
         ]
       }
     ],
-    "top3_stocks": [],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 1,
+        "summary": "삼성전자 배당금 수령 후 매도 여부에 대한 논의가 있었습니다. 현재 시점에서는 매수할 만한 종목이 없으며, 1월 중순 전까지 현금 비중을 50% 준비하는 전략이 제시되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "삼성전자 배당금 수령 후 매도 여부에 대한 논의가 있었습니다. 현재 시점에서는 매수할 만한 종목이 없으며, 1월 중순 전까지 현금 비중을 50% 준비하는 전략이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자 배당 받고 팔까? “지금 살 거 없다” 1월 중순 전 현금 50% 준비ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=jtdV3tubDyk",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-21 21:00:18 KST"
+          }
+        ]
+      },
+      {
+        "name": "팔란티어",
+        "freq": 1,
+        "summary": "나스닥이 산타랠리 기대감으로 4일 연속 상승한 가운데, 팔란티어가 강세를 보인 종목 중 하나로 언급되었습니다.",
+        "refs": [
+          1
+        ],
+        "reason": "나스닥이 산타랠리 기대감으로 4일 연속 상승한 가운데, 팔란티어가 강세를 보인 종목 중 하나로 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "나스닥, 산타랠리 기대에 4일 연속 상승…알파벳, 팔란티어, 클라우드플레어 등 강세 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=iJjXoUIvHSQ",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-22 07:07:36 KST"
+          }
+        ]
+      },
+      {
+        "name": "클라우드플레어",
+        "freq": 1,
+        "summary": "나스닥이 산타랠리 기대감으로 4일 연속 상승한 가운데, 클라우드플레어가 강세를 보인 종목 중 하나로 언급되었습니다.",
+        "refs": [
+          1
+        ],
+        "reason": "나스닥이 산타랠리 기대감으로 4일 연속 상승한 가운데, 클라우드플레어가 강세를 보인 종목 중 하나로 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "나스닥, 산타랠리 기대에 4일 연속 상승…알파벳, 팔란티어, 클라우드플레어 등 강세 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=iJjXoUIvHSQ",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-22 07:07:36 KST"
+          }
+        ]
+      }
+    ],
     "videos_collected": 10
   },
   "_extraction": {
@@ -341,27 +512,59 @@
           "freq": 1
         },
         {
-          "name": "OpenAI",
+          "name": "Anthropic",
           "freq": 2
         },
         {
-          "name": "Micron",
+          "name": "Capital City Bank Group",
+          "freq": 2
+        },
+        {
+          "name": "Green Dot",
           "freq": 1
         },
         {
-          "name": "Eikon Therapeutics",
+          "name": "Mineral Road",
           "freq": 1
         },
         {
-          "name": "Imperial Brands",
+          "name": "Capital One",
           "freq": 1
         },
         {
-          "name": "United",
+          "name": "AST SpaceMobile",
           "freq": 1
         },
         {
-          "name": "Delta",
+          "name": "Alphabet",
+          "freq": 1
+        },
+        {
+          "name": "AT&T",
+          "freq": 1
+        },
+        {
+          "name": "Verizon",
+          "freq": 1
+        },
+        {
+          "name": "T-Mobile",
+          "freq": 1
+        },
+        {
+          "name": "SpaceX",
+          "freq": 1
+        },
+        {
+          "name": "Disney",
+          "freq": 1
+        },
+        {
+          "name": "Marvel",
+          "freq": 1
+        },
+        {
+          "name": "Warner Bros.",
           "freq": 1
         }
       ],
@@ -371,97 +574,11 @@
           "freq": 1
         },
         {
-          "name": "Airlines",
-          "freq": 2
-        },
-        {
-          "name": "반도체",
-          "freq": 2
-        },
-        {
-          "name": "Biotechnology",
-          "freq": 1
-        },
-        {
-          "name": "Ethanol",
-          "freq": 1
-        }
-      ]
-    },
-    "kr": {
-      "stocks": [
-        {
-          "name": "현대자동차",
-          "freq": 4
-        },
-        {
-          "name": "GC메디아이",
+          "name": "항공",
           "freq": 3
         },
         {
-          "name": "삼성전자",
-          "freq": 1
-        },
-        {
-          "name": "SK하이닉스",
-          "freq": 1
-        },
-        {
-          "name": "KT",
-          "freq": 2
-        },
-        {
-          "name": "인터엑스",
-          "freq": 2
-        },
-        {
-          "name": "현대차증권",
-          "freq": 2
-        },
-        {
-          "name": "대동",
-          "freq": 2
-        },
-        {
-          "name": "네이버페이",
-          "freq": 1
-        },
-        {
-          "name": "대동기어",
-          "freq": 1
-        },
-        {
-          "name": "아리바이오",
-          "freq": 1
-        }
-      ],
-      "sectors": [
-        {
-          "name": "AI",
-          "freq": 2
-        },
-        {
           "name": "반도체",
-          "freq": 2
-        },
-        {
-          "name": "바이오",
-          "freq": 3
-        },
-        {
-          "name": "바이오시밀러",
-          "freq": 2
-        },
-        {
-          "name": "Healthcare",
-          "freq": 2
-        },
-        {
-          "name": "수소",
-          "freq": 2
-        },
-        {
-          "name": "양자",
           "freq": 2
         },
         {
@@ -469,19 +586,173 @@
           "freq": 2
         },
         {
-          "name": "신용카드",
+          "name": "크립토",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "위성 기술",
+          "freq": 1
+        },
+        {
+          "name": "엔터테인먼트",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        },
+        {
+          "name": "핀테크",
+          "freq": 1
+        },
+        {
+          "name": "수출 통제",
+          "freq": 1
+        },
+        {
+          "name": "소프트웨어",
+          "freq": 1
+        },
+        {
+          "name": "여행",
+          "freq": 1
+        },
+        {
+          "name": "인프라",
+          "freq": 1
+        },
+        {
+          "name": "보안",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "스페이스X",
+          "freq": 4
+        },
+        {
+          "name": "Nvidia",
           "freq": 2
         },
         {
-          "name": "방산",
+          "name": "앤트로픽",
+          "freq": 2
+        },
+        {
+          "name": "현대오토에버",
           "freq": 1
         },
         {
-          "name": "원자력",
+          "name": "안랩",
           "freq": 1
         },
         {
-          "name": "철강",
+          "name": "삼성전자",
+          "freq": 1
+        },
+        {
+          "name": "딥엑",
+          "freq": 1
+        },
+        {
+          "name": "이마트",
+          "freq": 1
+        },
+        {
+          "name": "코어라인소프트",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차",
+          "freq": 1
+        },
+        {
+          "name": "제네시스",
+          "freq": 1
+        },
+        {
+          "name": "유로스타",
+          "freq": 1
+        },
+        {
+          "name": "Alphabet",
+          "freq": 1
+        },
+        {
+          "name": "메타플랫폼",
+          "freq": 1
+        },
+        {
+          "name": "인천공항에너지",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "우주 항공",
+          "freq": 4
+        },
+        {
+          "name": "기술주",
+          "freq": 3
+        },
+        {
+          "name": "산타 랠리",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "보안",
+          "freq": 2
+        },
+        {
+          "name": "농축산",
+          "freq": 2
+        },
+        {
+          "name": "인공지능 코딩",
+          "freq": 2
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "IT",
+          "freq": 1
+        },
+        {
+          "name": "소상공인 AI",
+          "freq": 1
+        },
+        {
+          "name": "제약바이오",
+          "freq": 1
+        },
+        {
+          "name": "국방",
+          "freq": 1
+        },
+        {
+          "name": "유통",
+          "freq": 1
+        },
+        {
+          "name": "금융",
           "freq": 1
         }
       ]
