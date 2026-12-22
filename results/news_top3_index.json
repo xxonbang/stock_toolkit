@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-22 07:32:05 KST",
-  "count": 489,
+  "generated_at": "2026-12-22 20:02:23 KST",
+  "count": 490,
   "history": [
+    {
+      "filename": "2026-12-22-2001.json",
+      "kst": "2026-12-22 20:01 KST"
+    },
     {
       "filename": "2026-12-22-0731.json",
       "kst": "2026-12-22 07:31 KST"
