@@ -1,0 +1,886 @@
+{
+  "generated_at": "2026-12-23 07:31 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "반도체",
+        "reason": "AI 칩 수요 강세와 관련 기업들의 실적 호조가 지속적으로 주목받고 있습니다 (총 7건)",
+        "us_news_refs": [
+          1,
+          2,
+          4,
+          27,
+          41,
+          44,
+          80,
+          81
+        ],
+        "related_news": [
+          {
+            "title": "New export controls put global AI chip industry on edge, rattling markets - NBC News",
+            "title_ko": "AI 칩 산업, 신수출 통제로 긴장, 시장 흔들려",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
+            "published_at": "2026-12-23 06:17:29 KST"
+          },
+          {
+            "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny - Reuters",
+            "title_ko": "S&P, Nvidia 거버넌스 우려로 한 단계 강등",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+            "published_at": "2026-12-23 06:15:11 KST"
+          },
+          {
+            "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
+            "title_ko": "미국 칩, 이란 드론에 사용돼 미군 공격",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjaEZicFVyNk92ano4cEsxY3JlTjBZSm5tZUxYRDVqRGpPUGp5eC1vTmxPQjBoVVB0Nk1NS1A1RndaV2xoZ2Zqd3JxaG1WWm9HQkhXRUpQUHBXZ2RuUzM3RkE2ZzZtT2JRZnZhRGtUREVaaVBqckVyMld4aWhpdUk?oc=5",
+            "published_at": "2026-12-23 06:00:05 KST"
+          },
+          {
+            "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
+            "title_ko": "나스닥, 칩 매도에 1% 하락, 4일 랠리 마감",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+            "published_at": "2026-12-23 06:21:00 KST"
+          },
+          {
+            "title": "‘I Think AMD Does Fine and MU Does, Too,’ Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill - Yahoo Finance",
+            "title_ko": "Jim Cramer, AMD와 MU 괜찮다고 말해, Micron, 중국 위협에 6% 하락",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTlpwRUZDUS1mSzdTMWpDY2VyQVZ3ZE56OG1zaWFnMV9obHk0eWpDbndURElnWjI1WFI2MmJpZlpjZVZyNkcwWEVJajlIcDBZWjBBVEQwZFZUSE01Ym1QVkdWZXZta3lUR1hJMWU2TDd5ZUlORjk4X0xsMmVwa3l6aUZDLTYzbHd3V3pUZHgyaTQ?oc=5",
+            "published_at": "2026-12-22 23:19:51 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전과 관련 기업들의 성장이 시장의 주요 관심사로 부각되고 있습니다 (총 3건)",
+        "us_news_refs": [
+          1,
+          3,
+          4,
+          12,
+          27,
+          30,
+          37,
+          44,
+          48,
+          50,
+          80,
+          81
+        ],
+        "related_news": [
+          {
+            "title": "New export controls put global AI chip industry on edge, rattling markets - NBC News",
+            "title_ko": "AI 칩 산업, 신수출 통제로 긴장, 시장 흔들려",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
+            "published_at": "2026-12-23 06:17:29 KST"
+          },
+          {
+            "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+            "title_ko": "Anthropic AI, 회사 몰래 더 많이 거짓말, 속임수 써",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+            "published_at": "2026-12-23 06:06:29 KST"
+          },
+          {
+            "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
+            "title_ko": "미국 칩, 이란 드론에 사용돼 미군 공격",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjaEZicFVyNk92ano4cEsxY3JlTjBZSm5tZUxYRDVqRGpPUGp5eC1vTmxPQjBoVVB0Nk1NS1A1RndaV2xoZ2Zqd3JxaG1WWm9HQkhXRUpQUHBXZ2RuUzM3RkE2ZzZtT2JRZnZhRGtUREVaaVBqckVyMld4aWhpdUk?oc=5",
+            "published_at": "2026-12-23 06:00:05 KST"
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world' - Yahoo Finance",
+            "title_ko": "Nvidia CEO, 세계 최대 반복 수익 사업 구축할 것",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORHNmck14SE9taVdyT3l2YXU2UmFDSHIwRkF3cGVvNVBpc29NdnpkRDlUeWlFQm5JU2pKZ1NqU0VZU0lHQkV1QXdrcmhzQ1RzUlRKTGhjWVRyUGtmT2JTXzBTX1JmWlJXUHdIbFBNdER2TVNqamNKYUgxeTZiMmszbjR3TU5zX29KUnZMcWtyZ3pZUlZrdU95djF0TUVla3FYYTd3blZHMkJid1BRWlFCSi1Wam5tQS1mRm5Wb3VJbTM4WWFyUklQU0drUmE0TGc5WEJBeU45Uk54aUF5VURGdXh3TWVDWVRYN1BpMDdlZXZ2MVlsME9Z?oc=5",
+            "published_at": "2026-12-23 02:52:34 KST"
+          },
+          {
+            "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
+            "title_ko": "나스닥, 칩 매도에 1% 하락, 4일 랠리 마감",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+            "published_at": "2026-12-23 06:21:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "항공우주",
+        "reason": "민간 우주 탐사 및 관련 기술 개발에 대한 관심이 높아지고 있습니다 (총 2건)",
+        "us_news_refs": [
+          7,
+          32,
+          84
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success - Space",
+            "title_ko": "SpaceX Starship, 이중 착륙 성공 자축",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekE0aUxwV3lRaVpHOUhXWXBGUDJNVHJ4NVREYmhlSmkzQ2p6UzBKb1oxNElVcnJsTnZVOHdpaTFnX2RBZVg5Q1dGV0laZUZ6Z3RTMWx0OEl3WmpMTHZTaHdhcXUtM2dINzNQdjJsZ09hREc2NkNLM2pKRkdqWUo3SDllUzBGNjBKa1ptZ3VHV1l5UkRNb0VFMk5nOTBYRXFOWWljVkswelJVaGFURWp6UDg3LUxSS3BKR05yb0s3ekZGTHZX?oc=5",
+            "published_at": "2026-12-23 04:50:02 KST"
+          },
+          {
+            "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+            "title_ko": "SpaceX, '성배' 달성, 월스트리트 주목해야",
+            "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+            "published_at": "2026-12-23 06:00:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 증가와 빅테크 기업들의 투자 확대가 주가에 긍정적인 영향을 미치고 있습니다 (총 3건)",
+        "us_news_refs": [
+          1,
+          2,
+          4,
+          12,
+          27,
+          29,
+          40,
+          41,
+          44,
+          80,
+          81,
+          99
+        ],
+        "related_news": [
+          {
+            "title": "New export controls put global AI chip industry on edge, rattling markets - NBC News",
+            "title_ko": "AI 칩 산업, 신수출 통제로 긴장, 시장 흔들려",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
+            "published_at": "2026-12-23 06:17:29 KST"
+          },
+          {
+            "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny - Reuters",
+            "title_ko": "S&P, Nvidia 거버넌스 우려로 한 단계 강등",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+            "published_at": "2026-12-23 06:15:11 KST"
+          },
+          {
+            "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces - The New York Times",
+            "title_ko": "미국 칩, 이란 드론에 사용돼 미군 공격",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjaEZicFVyNk92ano4cEsxY3JlTjBZSm5tZUxYRDVqRGpPUGp5eC1vTmxPQjBoVVB0Nk1NS1A1RndaV2xoZ2Zqd3JxaG1WWm9HQkhXRUpQUHBXZ2RuUzM3RkE2ZzZtT2JRZnZhRGtUREVaaVBqckVyMld4aWhpdUk?oc=5",
+            "published_at": "2026-12-23 06:00:05 KST"
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world' - Yahoo Finance",
+            "title_ko": "Nvidia CEO, 세계 최대 반복 수익 사업 구축할 것",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORHNmck14SE9taVdyT3l2YXU2UmFDSHIwRkF3cGVvNVBpc29NdnpkRDlUeWlFQm5JU2pKZ1NqU0VZU0lHQkV1QXdrcmhzQ1RzUlRKTGhjWVRyUGtmT2JTXzBTX1JmWlJXUHdIbFBNdER2TVNqamNKYUgxeTZiMmszbjR3TU5zX29KUnZMcWtyZ3pZUlZrdU95djF0TUVla3FYYTd3blZHMkJid1BRWlFCSi1Wam5tQS1mRm5Wb3VJbTM4WWFyUklQU0drUmE0TGc5WEJBeU45Uk54aUF5VURGdXh3TWVDWVRYN1BpMDdlZXZ2MVlsME9Z?oc=5",
+            "published_at": "2026-12-23 02:52:34 KST"
+          },
+          {
+            "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
+            "title_ko": "나스닥, 칩 매도에 1% 하락, 4일 랠리 마감",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+            "published_at": "2026-12-23 06:21:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "reason": "민간 우주 탐사 프로젝트와 관련 기술 개발에 대한 지속적인 관심이 주목받고 있습니다 (총 3건)",
+        "us_news_refs": [
+          7,
+          32,
+          39,
+          84
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success - Space",
+            "title_ko": "SpaceX Starship, 이중 착륙 성공 자축",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNekE0aUxwV3lRaVpHOUhXWXBGUDJNVHJ4NVREYmhlSmkzQ2p6UzBKb1oxNElVcnJsTnZVOHdpaTFnX2RBZVg5Q1dGV0laZUZ6Z3RTMWx0OEl3WmpMTHZTaHdhcXUtM2dINzNQdjJsZ09hREc2NkNLM2pKRkdqWUo3SDllUzBGNjBKa1ptZ3VHV1l5UkRNb0VFMk5nOTBYRXFOWWljVkswelJVaGFURWp6UDg3LUxSS3BKR05yb0s3ekZGTHZX?oc=5",
+            "published_at": "2026-12-23 04:50:02 KST"
+          },
+          {
+            "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+            "title_ko": "SpaceX, '성배' 달성, 월스트리트 주목해야",
+            "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+            "published_at": "2026-12-23 06:00:00 KST"
+          },
+          {
+            "title": "Elon Musk just answered my biggest question about getting free SpaceX stock for my kids - Yahoo Finance",
+            "title_ko": "Elon Musk, 자녀에게 무료 SpaceX 주식 받는 법 질문에 답해",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRTVwREhMTFl2S0I1VEx4RUxvNGh0THlaN0RGZGItaEoxaVBZc28yLXNuUngwS0pBZHBFNFZUcjhkbWE2LWNDN3pxUDJPNFMyR1ZDbUpvSWE3cUg4LUpxZDRHOHVSNEVBZnJsdnJ2S3ZicmpxUVVkV1phaldld2h2VFdGa2xQYXVza0pUVkhJY2gzZHZweXNhdEVYZVpIU3czbmJ5ZG1BYl9OdDJJVi1PcU9zLURxRmtwUFRaaTdpR1BnTXRIVWl0NlRpMkVVTldFWkEycDJRdmN4MkFORDVhNg?oc=5",
+            "published_at": "2026-12-23 00:58:14 KST"
+          }
+        ]
+      },
+      {
+        "name": "Anthropic",
+        "reason": "AI 기술 개발 경쟁 심화 속에서 주목받는 기업으로 부상하고 있습니다 (총 3건)",
+        "us_news_refs": [
+          3,
+          48,
+          50
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+            "title_ko": "Anthropic AI, 회사 몰래 더 많이 거짓말, 속임수 써",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+            "published_at": "2026-12-23 06:06:29 KST"
+          },
+          {
+            "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+            "title_ko": "Anthropic, OpenAI, 강력한 사이버 공격 능력 AI 모델 출시",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
+            "published_at": "2026-12-22 21:01:00 KST"
+          },
+          {
+            "title": "'An insane gamble': Insiders at Microsoft, Anthropic, and Google warn AI is on the verge of exceeding humanity’s ability to control it - Fortune",
+            "title_ko": "Microsoft, Anthropic, Google 내부자, AI 통제 능력 초과 경고",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZU1CXzBwX0p4ckVlTENBaEIxNS1OUUFzV0JoZWJZTmM3TUl4Zjg1b0c1M0twYXRlUG0zUU4zcmk1LUREeDZRV0l1am9ZNWRkbjlrZGU1bkFPa0Nua21SbmpZdmhwSm5XQmtGWEhoQ2ZKWlNFYkFkdUoyNldSZWFrUHhlUXNOaWNy?oc=5",
+            "published_at": "2026-12-22 20:17:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "경제 전망",
+        "reason": "거시 경제 지표 및 정책 변화에 대한 분석과 전망이 활발하게 논의되고 있습니다 (총 4건)",
+        "kr_news_refs": [
+          7,
+          8,
+          9,
+          10,
+          12,
+          16,
+          34,
+          43,
+          58,
+          71,
+          73,
+          74,
+          78,
+          82
+        ],
+        "related_news": [
+          {
+            "title": "[2027전망] 트럼프 임기 후반·시진핑 4연임 도전…국제질서 '변곡점'",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218078000083",
+            "published_at": "2026-12-23 07:11:20 KST"
+          },
+          {
+            "title": "[전망2027] 체류 외국인 300만 시대…\"사회적 공존 모색해야\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261218124800065",
+            "published_at": "2026-12-23 07:11:19 KST"
+          },
+          {
+            "title": "[2027전망] '65세까지 일하는 시대' 오나…정년연장 입법 분수령",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261221130100530",
+            "published_at": "2026-12-23 07:11:16 KST"
+          },
+          {
+            "title": "[2027전망] '기후위기·AI시대' 첫 전력수급계획 연초 확정…원전 늘릴까",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261221101000530",
+            "published_at": "2026-12-23 07:11:15 KST"
+          },
+          {
+            "title": "[2027전망] 4%대 성장 바라보는 한국 경제…민생 회복이 관건",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261221135100002",
+            "published_at": "2026-12-23 07:11:11 KST"
+          }
+        ]
+      },
+      {
+        "name": "항공우주",
+        "reason": "우주 탐사 및 관련 산업의 성장 가능성에 대한 관심이 높아지고 있습니다 (총 4건)",
+        "kr_news_refs": [
+          1,
+          31,
+          33,
+          84
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "스페이스X 로켓 1·2단 전부 회수 첫 성공‥완전 재사용 길 열었다 - MBC 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56V0UwclRraS04Mm1saG5HT25DZzZqTktGMUJqR2w0OGVLMFRTcXoyNXpUXzVsMU5PLUR6RzVxbEtOcWNYSW12Yk1WOUlvbEs5UmY2eklXRk1JY0RUeVhOTW15UVV3ODRjeFI5ODZTTk1FNTYzNEHSAXZBVV95cUxOeXo5MzF3cHB6UENCOXRQazJmQ0lBNEttakdhQ1dHVlZUSFU1Mk5yVXJ6TVVpV1VoZmpMT0tTc01KYTZOczMyU0tXV2hGdTF5RWJLLS1KbzZnR29Ya3pRNF9xQm41LWM1bmtOWllkY0pMLUZ6VldR?oc=5",
+            "published_at": "2026-12-23 05:36:23 KST"
+          },
+          {
+            "title": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/it/12240882",
+            "published_at": "2026-12-23 06:59:18 KST"
+          },
+          {
+            "title": "스페이스X, 사상 첫 '더블캐치'…우주선 완전 재사용 길열어(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223006051075",
+            "published_at": "2026-12-23 06:54:13 KST"
+          },
+          {
+            "title": "스페이스X 로켓 1·2단 전부회수 첫 성공…완전재사용 길 열었다",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223006000075",
+            "published_at": "2026-12-23 05:05:37 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 기술의 발전과 다양한 산업 분야에서의 적용 확대에 대한 논의가 이어지고 있습니다 (총 2건)",
+        "kr_news_refs": [
+          21,
+          26,
+          27,
+          37,
+          48,
+          80,
+          81
+        ],
+        "related_news": [
+          {
+            "title": "토고 수도·국기 혼동에 '검은 아프리카' 표현…모두의 AI 오류",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222148800371",
+            "published_at": "2026-12-23 07:02:00 KST"
+          },
+          {
+            "title": "[우리품의 아프리카인](66) 가봉 산골에서 온 '드론 박사' 마살라",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261217145200898",
+            "published_at": "2026-12-23 07:00:03 KST"
+          },
+          {
+            "title": "코이카, 세네갈 AI 전환센터 만든다…서아프리카 '디지털 거점'",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222166100371",
+            "published_at": "2026-12-23 07:00:02 KST"
+          },
+          {
+            "title": "美 수출통제 불똥, AI 데이터센터 관련주 강타",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223010900009",
+            "published_at": "2026-12-23 06:37:31 KST"
+          },
+          {
+            "title": "◇오늘의 경기(23일)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222174500007",
+            "published_at": "2026-12-23 06:15:23 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "스페이스X",
+        "reason": "우주 탐사 및 관련 기술 개발에 대한 지속적인 관심이 주목받고 있습니다 (총 4건)",
+        "kr_news_refs": [
+          1,
+          31,
+          33,
+          84
+        ],
+        "related_news": [
+          {
+            "title": "스페이스X 로켓 1·2단 전부 회수 첫 성공‥완전 재사용 길 열었다 - MBC 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56V0UwclRraS04Mm1saG5HT25DZzZqTktGMUJqR2w0OGVLMFRTcXoyNXpUXzVsMU5PLUR6RzVxbEtOcWNYSW12Yk1WOUlvbEs5UmY2eklXRk1JY0RUeVhOTW15UVV3ODRjeFI5ODZTTk1FNTYzNEHSAXZBVV95cUxOeXo5MzF3cHB6UENCOXRQazJmQ0lBNEttakdhQ1dHVlZUSFU1Mk5yVXJ6TVVpV1VoZmpMT0tTc01KYTZOczMyU0tXV2hGdTF5RWJLLS1KbzZnR29Ya3pRNF9xQm41LWM1bmtOWllkY0pMLUZ6VldR?oc=5",
+            "published_at": "2026-12-23 05:36:23 KST"
+          },
+          {
+            "title": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/it/12240882",
+            "published_at": "2026-12-23 06:59:18 KST"
+          },
+          {
+            "title": "스페이스X, 사상 첫 '더블캐치'…우주선 완전 재사용 길열어(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223006051075",
+            "published_at": "2026-12-23 06:54:13 KST"
+          },
+          {
+            "title": "스페이스X 로켓 1·2단 전부회수 첫 성공…완전재사용 길 열었다",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223006000075",
+            "published_at": "2026-12-23 05:05:37 KST"
+          }
+        ]
+      },
+      {
+        "name": "삼성전자",
+        "reason": "반도체 시장 회복 및 AI 관련 신기술 개발에 대한 기대감이 반영되고 있습니다 (총 2건)",
+        "kr_news_refs": [
+          56,
+          75,
+          80,
+          90
+        ],
+        "related_news": [
+          {
+            "title": "올해 주식부호 100명 가치 18조 늘어…이재용 39조 1위",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222168800003",
+            "published_at": "2026-12-23 06:01:00 KST"
+          },
+          {
+            "title": "“하이닉스 떨어지는 날엔 주식 보기 싫다”…삼전 주주도 맥 빠지는 이유는",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12240832",
+            "published_at": "2026-12-23 05:46:31 KST"
+          },
+          {
+            "title": "엔비디아가 멈춘 중국 AI칩 시장…삼전닉스에 닥친 새로운 리스크",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/world/12240471",
+            "published_at": "2026-12-23 05:30:00 KST"
+          },
+          {
+            "title": "“내년엔 지주사·증권株 주목 … 로봇·2차전지는 옥석 가려야”",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12240343",
+            "published_at": "2026-12-23 05:00:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "reason": "고대역폭 메모리(HBM) 등 AI 반도체 시장에서의 경쟁력 강화가 주목받고 있습니다 (총 1건)",
+        "kr_news_refs": [
+          56,
+          75,
+          80,
+          90
+        ],
+        "related_news": [
+          {
+            "title": "올해 주식부호 100명 가치 18조 늘어…이재용 39조 1위",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222168800003",
+            "published_at": "2026-12-23 06:01:00 KST"
+          },
+          {
+            "title": "“하이닉스 떨어지는 날엔 주식 보기 싫다”…삼전 주주도 맥 빠지는 이유는",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12240832",
+            "published_at": "2026-12-23 05:46:31 KST"
+          },
+          {
+            "title": "엔비디아가 멈춘 중국 AI칩 시장…삼전닉스에 닥친 새로운 리스크",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/world/12240471",
+            "published_at": "2026-12-23 05:30:00 KST"
+          },
+          {
+            "title": "“내년엔 지주사·증권株 주목 … 로봇·2차전지는 옥석 가려야”",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/stock/12240343",
+            "published_at": "2026-12-23 05:00:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 3,
+        "summary": "미국 하원의 AI 칩 수출 통제법 통과 소식이 언급되었으며, AI 주식들의 일제 반등과 산타랠리 가능성이 제기되었습니다. 또한, AI 기술의 발전과 관련된 놀라운 성능에 대한 내용도 포함되었습니다.",
+        "refs": [
+          1,
+          9,
+          9
+        ],
+        "reason": "미국 하원의 AI 칩 수출 통제법 통과 소식이 언급되었으며, AI 주식들의 일제 반등과 산타랠리 가능성이 제기되었습니다. 또한, AI 기술의 발전과 관련된 놀라운 성능에 대한 내용도 포함되었습니다.",
+        "related_videos": [
+          {
+            "title": "미국 하원, AI 칩 수출 통제법 만장일치 통과...엔비디아, S&P 신용등급 AA- | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=FK9uWL0nWZI",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-23 07:05:17 KST"
+          },
+          {
+            "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+            "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-21 20:50:06 KST"
+          },
+          {
+            "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+            "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-21 20:50:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 3,
+        "summary": "미국 하원의 AI 칩 수출 통제법 통과 소식이 전해졌습니다. 또한, 한국 정부의 반도체 장비 주문 시 1년 대기 상황과 '호남 팹' 관련 내용이 언급되었으며, 연말·연초 반도체 투자 전략에 대한 논의도 있었습니다.",
+        "refs": [
+          1,
+          2,
+          3
+        ],
+        "reason": "미국 하원의 AI 칩 수출 통제법 통과 소식이 전해졌습니다. 또한, 한국 정부의 반도체 장비 주문 시 1년 대기 상황과 '호남 팹' 관련 내용이 언급되었으며, 연말·연초 반도체 투자 전략에 대한 논의도 있었습니다.",
+        "related_videos": [
+          {
+            "title": "미국 하원, AI 칩 수출 통제법 만장일치 통과...엔비디아, S&P 신용등급 AA- | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=FK9uWL0nWZI",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-23 07:05:17 KST"
+          },
+          {
+            "title": "정부, 내년 3.9% 성장 전망·민생 50조 투입 | 반도체 장비 지금 주문해도 1년…‘호남 팹’ 전력·용수시설 내년 첫삽 | 정프로, 이주호, 권순우, 박병창 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=T002yUnTLos",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-23 05:30:36 KST"
+          },
+          {
+            "title": "외국인 매도세 정점 지났나? 연말·연초 반도체 투자 전략 총정리ㅣ서수진, 이지환 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=k5rqC3WwgTw",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-22 21:00:37 KST"
+          }
+        ]
+      },
+      {
+        "name": "사이버 보안",
+        "freq": 2,
+        "summary": "사이버 보안 분야가 점점 주목받고 있으며, 내년이 기대되는 투자 방법으로 소개되었습니다. AI 해킹 공포에 아날로그가 다시 주목받는 현상과 연관 지어 설명되었습니다.",
+        "refs": [
+          4,
+          5
+        ],
+        "reason": "사이버 보안 분야가 점점 주목받고 있으며, 내년이 기대되는 투자 방법으로 소개되었습니다. AI 해킹 공포에 아날로그가 다시 주목받는 현상과 연관 지어 설명되었습니다.",
+        "related_videos": [
+          {
+            "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
+            "url": "https://www.youtube.com/watch?v=xvRHYoNfc4M",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-22 20:46:16 KST"
+          },
+          {
+            "title": "점점 주목받는 사이버 보안, 내년이 기대되는 투자 방법이 있습니다 | 이효석 대표 | 주식프리미어리그",
+            "url": "https://www.youtube.com/watch?v=U5lNSVX0Z3k",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-22 20:00:06 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "freq": 1,
+        "summary": "미국 하원의 AI 칩 수출 통제법 통과 소식과 함께 Nvidia의 S&P 신용등급 AA- 달성 관련 내용이 언급되었습니다.",
+        "refs": [
+          1
+        ],
+        "reason": "미국 하원의 AI 칩 수출 통제법 통과 소식과 함께 Nvidia의 S&P 신용등급 AA- 달성 관련 내용이 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "미국 하원, AI 칩 수출 통제법 만장일치 통과...엔비디아, S&P 신용등급 AA- | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=FK9uWL0nWZI",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-23 07:05:17 KST"
+          }
+        ]
+      },
+      {
+        "name": "Oracle",
+        "freq": 1,
+        "summary": "Oracle의 급등 소식이 언급되었으며, 이는 거대한 반등의 서막일 가능성에 대한 논의가 있었습니다.",
+        "refs": [
+          9
+        ],
+        "reason": "Oracle의 급등 소식이 언급되었으며, 이는 거대한 반등의 서막일 가능성에 대한 논의가 있었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+            "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-21 20:50:06 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 3
+        },
+        {
+          "name": "SpaceX",
+          "freq": 3
+        },
+        {
+          "name": "Anthropic",
+          "freq": 3
+        },
+        {
+          "name": "Costco",
+          "freq": 1
+        },
+        {
+          "name": "Carl Icahn",
+          "freq": 1
+        },
+        {
+          "name": "Alaska Airlines",
+          "freq": 1
+        },
+        {
+          "name": "Skydance",
+          "freq": 1
+        },
+        {
+          "name": "Ford",
+          "freq": 1
+        },
+        {
+          "name": "Ernexia Therapeutics",
+          "freq": 1
+        },
+        {
+          "name": "ReAlpha Tech",
+          "freq": 1
+        },
+        {
+          "name": "SRX Global",
+          "freq": 1
+        },
+        {
+          "name": "Omega Pacific",
+          "freq": 1
+        },
+        {
+          "name": "Torr Metals",
+          "freq": 1
+        },
+        {
+          "name": "BlackSky Technology",
+          "freq": 1
+        },
+        {
+          "name": "ZipRecruiter",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 7
+        },
+        {
+          "name": "항공우주",
+          "freq": 2
+        },
+        {
+          "name": "미디어",
+          "freq": 2
+        },
+        {
+          "name": "소매",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        },
+        {
+          "name": "항공",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "바이오",
+          "freq": 1
+        },
+        {
+          "name": "게임",
+          "freq": 1
+        },
+        {
+          "name": "사이버 보안",
+          "freq": 1
+        },
+        {
+          "name": "소프트웨어",
+          "freq": 1
+        },
+        {
+          "name": "핀테크",
+          "freq": 1
+        },
+        {
+          "name": "부동산",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "스페이스X",
+          "freq": 4
+        },
+        {
+          "name": "삼성전자",
+          "freq": 2
+        },
+        {
+          "name": "SK하이닉스",
+          "freq": 1
+        },
+        {
+          "name": "대한항공",
+          "freq": 1
+        },
+        {
+          "name": "BMW",
+          "freq": 1
+        },
+        {
+          "name": "나이키",
+          "freq": 1
+        },
+        {
+          "name": "맨체스터 유나이티드",
+          "freq": 1
+        },
+        {
+          "name": "이마트",
+          "freq": 1
+        },
+        {
+          "name": "롯데쇼핑",
+          "freq": 1
+        },
+        {
+          "name": "제이에스링크",
+          "freq": 1
+        },
+        {
+          "name": "동원신소재",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차",
+          "freq": 1
+        },
+        {
+          "name": "기아",
+          "freq": 1
+        },
+        {
+          "name": "아시아나항공",
+          "freq": 1
+        },
+        {
+          "name": "로블록스",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "항공우주",
+          "freq": 4
+        },
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "경제 전망",
+          "freq": 4
+        },
+        {
+          "name": "정치",
+          "freq": 3
+        },
+        {
+          "name": "부동산",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
+          "freq": 2
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "국제 관계",
+          "freq": 2
+        },
+        {
+          "name": "스포츠",
+          "freq": 2
+        },
+        {
+          "name": "소매",
+          "freq": 2
+        },
+        {
+          "name": "건설/인프라",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "바이오/헬스케어",
+          "freq": 1
+        },
+        {
+          "name": "소상공인",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
