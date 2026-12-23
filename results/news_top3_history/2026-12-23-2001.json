@@ -1,0 +1,497 @@
+{
+  "generated_at": "2026-12-23 20:01 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "Artificial intelligence",
+        "reason": "OpenAI, SoftBank 등 AI 관련 기업들의 활동과 로봇 기술 발전이 주목받고 있습니다 (총 3건).",
+        "us_news_refs": [
+          1,
+          13,
+          21
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+            "title_ko": "SoftBank, OpenAI에 2천억 달러 투자: 손정의 회장은 닷컴 버블 재현을 걱정 안 해",
+            "url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
+            "published_at": "2026-12-23 19:58:00 KST"
+          },
+          {
+            "title": "Global shares rise ahead of US inflation data as AI doubts linger",
+            "title_ko": "AI 의구심 속 美 인플레이션 데이터 앞두고 글로벌 주가 상승",
+            "url": "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
+            "published_at": "2026-12-23 19:18:20 KST"
+          },
+          {
+            "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+            "title_ko": "Comcast 공동 CEO Brian Roberts, Versant 지분 Len Blavatnik에 매각",
+            "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+            "published_at": "2026-12-23 06:19:22 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 21
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "공공기관 지방이전",
+        "reason": "공공기관 지방 이전과 관련된 정책 및 움직임이 시장의 주목을 받고 있습니다 (총 4건).",
+        "kr_news_refs": [
+          9,
+          12,
+          15,
+          25
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "대한체육회, 충북 이전 방침에 \"특수성 반영 안 돼…깊은 유감\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223174500007",
+            "published_at": "2026-12-23 19:43:05 KST"
+          },
+          {
+            "title": "한은 노조, '지방이전 반대' 삭발…대규모 집회 뒤 청와대로",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223173300002",
+            "published_at": "2026-12-23 19:32:59 KST"
+          },
+          {
+            "title": "노동장관 \"공공기관 지방이전 노정소통…부처별 전담감독관 배치\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223172300530",
+            "published_at": "2026-12-23 19:25:55 KST"
+          },
+          {
+            "title": "방미심위, 세종 이전 제외 공식 요청…노조도 강력 반발(종합2보)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223057752017",
+            "published_at": "2026-12-23 19:09:20 KST"
+          }
+        ]
+      },
+      {
+        "name": "금융",
+        "reason": "금융 시장 전반 및 금융 그룹의 활동에 대한 뉴스가 보도되었습니다 (총 3건).",
+        "kr_news_refs": [
+          2,
+          19,
+          30
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "하나금융 포용·생산적금융 강화…AI 전환 조직 재편",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223175200002",
+            "published_at": "2026-12-23 19:56:05 KST"
+          },
+          {
+            "title": "농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223173200002",
+            "published_at": "2026-12-23 19:23:12 KST"
+          },
+          {
+            "title": "금감원 현직 2인자의 농협금융行?…이해충돌 논란 피할까",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12241595",
+            "published_at": "2026-12-23 19:00:08 KST"
+          }
+        ]
+      },
+      {
+        "name": "체육",
+        "reason": "체육 관련 이슈 및 정책에 대한 뉴스가 언급되었습니다 (총 3건).",
+        "kr_news_refs": [
+          9,
+          29,
+          38
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "대한체육회, 충북 이전 방침에 \"특수성 반영 안 돼…깊은 유감\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223174500007",
+            "published_at": "2026-12-23 19:43:05 KST"
+          },
+          {
+            "title": "동계패럴림픽 2관왕 김윤지, 장애인체육회장상 전문체육상 수상",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223170700007",
+            "published_at": "2026-12-23 19:03:14 KST"
+          },
+          {
+            "title": "전북 시·군 체육회장 선출…전주 박상민.익산 조장희당선",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223169600055",
+            "published_at": "2026-12-23 18:51:44 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "하나금융그룹",
+        "reason": "금융 시장 내에서의 그룹 활동 및 실적과 관련된 뉴스가 보도되었습니다 (총 2건).",
+        "kr_news_refs": [
+          2,
+          4
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "하나금융 포용·생산적금융 강화…AI 전환 조직 재편",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223175200002",
+            "published_at": "2026-12-23 19:56:05 KST"
+          },
+          {
+            "title": "[인사] 하나금융지주·하나은행",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223175300002",
+            "published_at": "2026-12-23 19:54:59 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "반도체",
+        "freq": 4,
+        "summary": "미국 반도체 규제와 관련된 불확실성이 언급되었으며, 젠슨 황 위기설과 함께 한국 반도체 산업에 대한 우려가 제기되었습니다. AI 투자와 관련하여 반도체 주식의 정점과 주가 정점이 다를 수 있다는 분석도 나왔습니다.",
+        "refs": [
+          1,
+          2,
+          3,
+          10
+        ],
+        "reason": "미국 반도체 규제와 관련된 불확실성이 언급되었으며, 젠슨 황 위기설과 함께 한국 반도체 산업에 대한 우려가 제기되었습니다. AI 투자와 관련하여 반도체 주식의 정점과 주가 정점이 다를 수 있다는 분석도 나왔습니다.",
+        "related_videos": [
+          {
+            "title": "젠슨황 위기설 다시 '솔솔'... 한국 반도체, 다시금 공포 덮치나? (김광석, 박정호 교수)",
+            "url": "https://www.youtube.com/watch?v=xzXS1WPAT7U",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-23 20:00:33 KST"
+          },
+          {
+            "title": "미국 반도체 규제에도 버틴 국장, 원화 초강세인데 외인은 왜 안 살까?ㅣ명민준, 박가영, 송재경 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=1YSXtOhJR68",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-23 20:00:26 KST"
+          },
+          {
+            "title": "[26.12.23 오후 방송 전체보기] 14거래일 만의 외국인 순매수 기대도 잠시, 반도체 규제와 PCE 물가·연말 증시 불확실성 여전...내일 증시 회복 전략은?",
+            "url": "https://www.youtube.com/watch?v=42EvDoGRVBY",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-23 19:11:12 KST"
+          },
+          {
+            "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+            "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-21 20:50:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "freq": 3,
+        "summary": "AI 투자 정점과 주가 정점이 다르다는 분석이 제시되었으며, AI 해킹 공포로 인해 아날로그 관련 주식이 다시 주목받을 가능성이 언급되었습니다. 또한, 일제히 반등한 AI 주식들이 산타 랠리를 이끌 수 있다는 전망도 나왔습니다.",
+        "refs": [
+          6,
+          8,
+          10
+        ],
+        "reason": "AI 투자 정점과 주가 정점이 다르다는 분석이 제시되었으며, AI 해킹 공포로 인해 아날로그 관련 주식이 다시 주목받을 가능성이 언급되었습니다. 또한, 일제히 반등한 AI 주식들이 산타 랠리를 이끌 수 있다는 전망도 나왔습니다.",
+        "related_videos": [
+          {
+            "title": "AI 투자 정점과 주가의 정점은 다르다…2027년에도 증시 상승 기회가 남아 있는 이유ㅣ홍선애, 김한진 삼프로TV 이코노미스트 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=vkV3gh7rhmE",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-23 18:23:21 KST"
+          },
+          {
+            "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
+            "url": "https://www.youtube.com/watch?v=xvRHYoNfc4M",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-22 20:46:16 KST"
+          },
+          {
+            "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+            "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-21 20:50:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "증시 전략",
+        "freq": 2,
+        "summary": "연말 증시의 불확실성이 여전한 가운데, 내년 상반기 투자 전략에 대한 논의가 있었습니다. 자산을 지키기 위한 3가지 방법이 공개되었으며, 혼란의 장세에서 기준을 잡고 위기를 기회로 만드는 전략이 제시되었습니다.",
+        "refs": [
+          3,
+          7
+        ],
+        "reason": "연말 증시의 불확실성이 여전한 가운데, 내년 상반기 투자 전략에 대한 논의가 있었습니다. 자산을 지키기 위한 3가지 방법이 공개되었으며, 혼란의 장세에서 기준을 잡고 위기를 기회로 만드는 전략이 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "[26.12.23 오후 방송 전체보기] 14거래일 만의 외국인 순매수 기대도 잠시, 반도체 규제와 PCE 물가·연말 증시 불확실성 여전...내일 증시 회복 전략은?",
+            "url": "https://www.youtube.com/watch?v=42EvDoGRVBY",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-23 19:11:12 KST"
+          },
+          {
+            "title": "투자의 변곡점 왔다. 내 자산을 지킬 3가지 방법을 공개합니다 (박정호, 김광석 교수)",
+            "url": "https://www.youtube.com/watch?v=5S4_mrJDEo8",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-23 17:30:17 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "신세계",
+        "freq": 1,
+        "summary": "국내 백화점 제왕으로 언급되었으며, 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 점에 대한 의문이 제기되었습니다.",
+        "refs": [
+          4
+        ],
+        "reason": "국내 백화점 제왕으로 언급되었으며, 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 점에 대한 의문이 제기되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
+            "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-23 19:08:50 KST"
+          }
+        ]
+      },
+      {
+        "name": "오라클",
+        "freq": 1,
+        "summary": "급등세를 보이며 거대한 반등의 서막을 알릴 수 있다는 가능성이 언급되었습니다.",
+        "refs": [
+          10
+        ],
+        "reason": "급등세를 보이며 거대한 반등의 서막을 알릴 수 있다는 가능성이 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+            "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-21 20:50:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "freq": 1,
+        "summary": "젠슨 황 위기설이 다시 제기되었으며, 이는 한국 반도체 산업에 대한 우려로 이어질 수 있다는 분석이 나왔습니다. 또한, 젠슨 황 청문회 결과에 대한 언급도 있었습니다.",
+        "refs": [
+          1,
+          10
+        ],
+        "reason": "젠슨 황 위기설이 다시 제기되었으며, 이는 한국 반도체 산업에 대한 우려로 이어질 수 있다는 분석이 나왔습니다. 또한, 젠슨 황 청문회 결과에 대한 언급도 있었습니다.",
+        "related_videos": [
+          {
+            "title": "젠슨황 위기설 다시 '솔솔'... 한국 반도체, 다시금 공포 덮치나? (김광석, 박정호 교수)",
+            "url": "https://www.youtube.com/watch?v=xzXS1WPAT7U",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-23 20:00:33 KST"
+          },
+          {
+            "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+            "url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-21 20:50:06 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "OpenAI",
+          "freq": 1
+        },
+        {
+          "name": "SoftBank",
+          "freq": 1
+        },
+        {
+          "name": "KB Home",
+          "freq": 1
+        },
+        {
+          "name": "TikTok",
+          "freq": 1
+        },
+        {
+          "name": "TIM",
+          "freq": 1
+        },
+        {
+          "name": "Comcast",
+          "freq": 1
+        },
+        {
+          "name": "Versant",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "Artificial intelligence",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "Airlines",
+          "freq": 1
+        },
+        {
+          "name": "Oil",
+          "freq": 2
+        },
+        {
+          "name": "Robotics",
+          "freq": 1
+        },
+        {
+          "name": "Travel",
+          "freq": 1
+        },
+        {
+          "name": "Crypto",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "하나금융그룹",
+          "freq": 2
+        },
+        {
+          "name": "이엠앤아이",
+          "freq": 1
+        },
+        {
+          "name": "정관장",
+          "freq": 1
+        },
+        {
+          "name": "DB증권",
+          "freq": 1
+        },
+        {
+          "name": "주성엔지니어링",
+          "freq": 1
+        },
+        {
+          "name": "동아에스티",
+          "freq": 1
+        },
+        {
+          "name": "삼양식품",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "공공기관 지방이전",
+          "freq": 4
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "금융",
+          "freq": 3
+        },
+        {
+          "name": "체육",
+          "freq": 3
+        },
+        {
+          "name": "노동",
+          "freq": 2
+        },
+        {
+          "name": "미디어",
+          "freq": 2
+        },
+        {
+          "name": "의료",
+          "freq": 2
+        },
+        {
+          "name": "로봇",
+          "freq": 2
+        },
+        {
+          "name": "희토류",
+          "freq": 2
+        },
+        {
+          "name": "안전",
+          "freq": 2
+        },
+        {
+          "name": "부동산",
+          "freq": 1
+        },
+        {
+          "name": "파운드리",
+          "freq": 1
+        },
+        {
+          "name": "바이오",
+          "freq": 1
+        },
+        {
+          "name": "창업지원",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
