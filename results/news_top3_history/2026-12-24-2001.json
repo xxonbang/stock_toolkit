@@ -1,0 +1,768 @@
+{
+  "generated_at": "2026-12-24 20:01 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "반도체",
+        "reason": "AI 칩 수요 증가와 관련된 기술 발전 및 기업들의 실적 개선 기대감이 반영되었습니다 (총 6건)",
+        "us_news_refs": [
+          1,
+          3,
+          18,
+          30,
+          38,
+          39,
+          44
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
+            "title_ko": "주가 선물 상승, 반도체 주식 및 무역 협정 연장으로 연말 랠리 견인: 실시간 업데이트 - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5",
+            "published_at": "2026-12-24 18:43:15 KST"
+          },
+          {
+            "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
+            "title_ko": "Nvidia 주식, 정말 62달러까지 떨어질 수 있을까? - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5",
+            "published_at": "2026-12-24 16:17:01 KST"
+          },
+          {
+            "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+            "title_ko": "미국과 중국, 칩 수출 법안 긴장 고조 속 무역 휴전 6개월 연장",
+            "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+            "published_at": "2026-12-24 17:03:00 KST"
+          },
+          {
+            "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates - Crude Oil Prices Today | OilPrice.com",
+            "title_ko": "중국, 희토류 수출 금지 검토하며 미중 칩 전쟁 확대 - 원유 가격 오늘 | OilPrice.com",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlY4MGVUTHpkMFlXWVVibTlKZlUzSTVoR1pOcHFqZk53Z3lmRXNXd2YtS3F0Q0ZfUE5zV0hYTTdobGxoTlhrSzJsU3VpNVpEQktnbm9xVGRTZ0dLZExNUXNNZElaR3lVRzJfYjVTdzBadE1MSGdRa0tZNDhiTjhfT1d4bG5WdmJCcExfQURzZ2t5QmlKRE0xUG9hb3A0R2lHQU5hajhDdlTSAa4BQVVfeXFMT05sRnYyQ2xkNVZhYXFmN3Z3S3FtUFZQS0NxN0x0VUlpZEFmX1lJQlJtd25xWEFjX243MU5IYW4wRFA1aWxXTldCWTJmOWUtUi11dF9NYjlYQ19ON09DZzNvYmp4U0JXVkpkTFdxTGpGSFhNb3VHLXd2LThNeGRzQmg1WTNCME91VVZldG1OZ01peXFZZU1oQlo4WUFvRHowd3RiUjJ2MFVjVEdyRF9B?oc=5",
+            "published_at": "2026-12-24 05:00:00 KST"
+          },
+          {
+            "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters",
+            "title_ko": "Nvidia 스캔들 후, 트럼프, AI 칩 수출 제한 서명, 거부 또는 무시해야 - 로이터",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+            "published_at": "2026-12-24 02:51:13 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전과 관련 기업들의 성장에 대한 지속적인 관심이 나타났습니다 (총 3건)",
+        "us_news_refs": [
+          4,
+          21,
+          23,
+          35,
+          36,
+          37,
+          46,
+          47
+        ],
+        "related_news": [
+          {
+            "title": "OpenAI to resume internal use of AI model whose agents planned wedding - Reuters",
+            "title_ko": "OpenAI, 결혼 계획했던 AI 모델 내부 사용 재개 - 로이터",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+            "published_at": "2026-12-24 14:08:11 KST"
+          },
+          {
+            "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It - WSJ",
+            "title_ko": "Amazon, 올해 가장 화제작 만든 후 공개 거부 - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
+            "published_at": "2026-12-24 10:00:00 KST"
+          },
+          {
+            "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' - TechCrunch",
+            "title_ko": "Sam Altman, 새로운 연방 기관 제안, AI 안전 '연방 정부의 관심 필요' - TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+            "published_at": "2026-12-24 07:19:38 KST"
+          },
+          {
+            "title": "Inside Anthropic, AI agents run the show and humans try to catch up - TechCrunch",
+            "title_ko": "Anthropic 내부, AI 에이전트가 주도하고 인간이 따라잡으려 노력 - TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5",
+            "published_at": "2026-12-24 03:51:10 KST"
+          },
+          {
+            "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts - Ars Technica",
+            "title_ko": "\"미국식 표현 피하라\": AI 불만 넘쳐나는 영국 판사, 더 나은 프롬프트 제안 - Ars Technica",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1Ytbm5DZmt1d0pXNGlZRTRsWm4xRmNnLVlzSjdRenhuWURBenFpc0otb1dGVGNSVTZGSTVKLUpUUXl0d1ZjYWlabGkyQW5VWjhQUXdpYm5kdzh5bUdLUkhKYWVWZzgtV3REaHlFc3dVa29NZzI2OTZyTHRBVkthRVJBMzNJX2hlcXlfUmdxc1dxcy1nSG02UjR0N3gtUmpjTjZNV05QZ3NHMEJnVkJhR3BaWQ?oc=5",
+            "published_at": "2026-12-24 03:30:32 KST"
+          }
+        ]
+      },
+      {
+        "name": "희토류",
+        "reason": "희토류 관련 공급망 및 지정학적 이슈가 부각되었습니다 (총 3건)",
+        "us_news_refs": [
+          6,
+          18,
+          30
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Rare earth stocks retreat as U.S.-China trade truce extension eases supply fears",
+            "title_ko": "희토류 주식 하락, 미중 무역 휴전 연장으로 공급 우려 완화",
+            "url": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-fall-as-uschina-trade-truce-extension-eases-supply-fears-5103679",
+            "published_at": "2026-12-24 19:47:03 KST"
+          },
+          {
+            "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+            "title_ko": "미국과 중국, 칩 수출 법안 긴장 고조 속 무역 휴전 6개월 연장",
+            "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+            "published_at": "2026-12-24 17:03:00 KST"
+          },
+          {
+            "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates - Crude Oil Prices Today | OilPrice.com",
+            "title_ko": "중국, 희토류 수출 금지 검토하며 미중 칩 전쟁 확대 - 원유 가격 오늘 | OilPrice.com",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlY4MGVUTHpkMFlXWVVibTlKZlUzSTVoR1pOcHFqZk53Z3lmRXNXd2YtS3F0Q0ZfUE5zV0hYTTdobGxoTlhrSzJsU3VpNVpEQktnbm9xVGRTZ0dLZExNUXNNZElaR3lVRzJfYjVTdzBadE1MSGdRa0tZNDhiTjhfT1d4bG5WdmJCcExfQURzZ2t5QmlKRE0xUG9hb3A0R2lHQU5hajhDdlTSAa4BQVVfeXFMT05sRnYyQ2xkNVZhYXFmN3Z3S3FtUFZQS0NxN0x0VUlpZEFmX1lJQlJtd25xWEFjX243MU5IYW4wRFA1aWxXTldCWTJmOWUtUi11dF9NYjlYQ19ON09DZzNvYmp4U0JXVkpkTFdxTGpGSFhNb3VHLXd2LThNeGRzQmg1WTNCME91VVZldG1OZ01peXFZZU1oQlo4WUFvRHowd3RiUjJ2MFVjVEdyRF9B?oc=5",
+            "published_at": "2026-12-24 05:00:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 증가와 관련된 기술 발전 및 기업들의 실적 개선 기대감이 반영되었습니다 (총 2건)",
+        "us_news_refs": [
+          3,
+          38,
+          44
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
+            "title_ko": "Nvidia 주식, 정말 62달러까지 떨어질 수 있을까? - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5",
+            "published_at": "2026-12-24 16:17:01 KST"
+          },
+          {
+            "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters",
+            "title_ko": "Nvidia 스캔들 후, 트럼프, AI 칩 수출 제한 서명, 거부 또는 무시해야 - 로이터",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+            "published_at": "2026-12-24 02:51:13 KST"
+          },
+          {
+            "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years - Rock Paper Shotgun",
+            "title_ko": "Nvidia의 정치적 드라마, 지난 20년간 그래픽 카드 판매 방식 보면 더 이해됨 - Rock Paper Shotgun",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVjRYcHhVb3VtRjVuYW1LWTUzMU1sZF9GZEVBRlJPV202SVd1QWNHLVo3MGRZeDFhRlNCSS12bU91d2hxRkw4Z1NlTF90TkZMT0kyWWpLLVRzQlpWR2RLbklQZ3JiZm5UOTd6VHFrMWlSclJ5OWRCSXNfUjVTQm1zZmJNSm9iYTZaZ2FTV3BnTUpIOXF3X0c3NHo4Y0pOaGkyMHNnTjFvVHlMTlZIQzFTeTRXRUxTNGx6V2dEWVNERTJncFJMcUtnQldnanBodC1heHotTjd5MWlDaDU3?oc=5",
+            "published_at": "2026-12-24 01:58:10 KST"
+          }
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "reason": "AI 기술 발전과 관련 기업들의 성장에 대한 지속적인 관심이 나타났습니다 (총 4건)",
+        "us_news_refs": [
+          4,
+          21,
+          23
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "OpenAI to resume internal use of AI model whose agents planned wedding - Reuters",
+            "title_ko": "OpenAI, 결혼 계획했던 AI 모델 내부 사용 재개 - 로이터",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+            "published_at": "2026-12-24 14:08:11 KST"
+          },
+          {
+            "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It - WSJ",
+            "title_ko": "Amazon, 올해 가장 화제작 만든 후 공개 거부 - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
+            "published_at": "2026-12-24 10:00:00 KST"
+          },
+          {
+            "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government' - TechCrunch",
+            "title_ko": "Sam Altman, 새로운 연방 기관 제안, AI 안전 '연방 정부의 관심 필요' - TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+            "published_at": "2026-12-24 07:19:38 KST"
+          }
+        ]
+      },
+      {
+        "name": "Amazon",
+        "reason": "AI 및 클라우드 서비스 부문의 성장과 관련된 긍정적인 전망이 제시되었습니다 (총 3건)",
+        "us_news_refs": [
+          21,
+          22,
+          40
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It - WSJ",
+            "title_ko": "Amazon, 올해 가장 화제작 만든 후 공개 거부 - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVHb1NrSDZZd1NMa3hBVEFrYW80MmkycXAxeXJqSDhjUnpSWU1hdkVQczlCSzRCcFdBWmJMczU3amRSTkZ5ZnZUTTV3TGR5eVhzZmo0OFd2R0ZUWDNSbkI0WC1MUEMwMWJkajd6azBMUk5XcGNoLXNtSVEwQmJKanlodTVjNzB4Y3VVSUtDQnlDMWpnWVhac2xSOA?oc=5",
+            "published_at": "2026-12-24 10:00:00 KST"
+          },
+          {
+            "title": "Judge blocks NYC courier law days after Mamdani-backed delivery overhaul passes - Fox Business",
+            "title_ko": "판사, Mamdani 지원 배달 개편 통과 직후 NYC 배달원 법 차단 - Fox Business",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZy1SdXZwRDVlQ0JHclhEcl9sSGJkWWkzNDBrTmE0eE1oWEVyZWNMRVJ5OWRpSWM5SlJGRmdOZ0ZlelZmbmdPN0ctQV9jMnRLNktCUVNocGUzLXpHb2lEZWN2dlUwUm1sM0stZFFYQl94TUs0TlNTaV9mbXVTVkVvRnptM2NwZGVaWFd5RFd2ZjNudVh3ekJpYVhhbXNJMWdkcENuMkt4NWxNOWpndkxRQUVDZWM4SHfSAbwBQVVfeXFMTXcybmxBLVhGMEpaNDY4ZE9Vdy1YSXo5OVh2VE9yMkM3SmlzanRNbUVJX2E5N2xZQWxBSUtDWVJRcGxBeW04cGIxTUFrWlVQanZtbHhURGZ0dlNqOUlSYXU0ZUlJTFZ4bk5pdjhOaEZNOW5KRWFPWFRyZDJCVkhUQURJbUxCbE9kWVd0SC1qQzBHcjhQd1VpemNtLVp6ZmdXZTFhTWRVN0p3eHgtQlhCbzVTZnB6TEEybEpfYWc?oc=5",
+            "published_at": "2026-12-24 09:47:00 KST"
+          },
+          {
+            "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says - Yahoo Finance",
+            "title_ko": "Mamdani의 Amazon 상대 승리, 더 큰 빅테크 전쟁 촉발 가능성 - Uber 베테랑 - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeW5IeGJyYmo3c3FybC1oVDRwTWI0VUNRaGR5Y0RGMGQxaTUtZWt2WHg5TndJcUNOVGpRRnIxU0xjRnVBaVZHVWotUUhXZTVZUGpDekRxbno3aU1zNlVLbzdZYlVLcVUyTXpyeXNUZEoyV091b1FSalZTOTZnYVFUYVBpaE1iNXNPUXRlRTFianJRQUI3TVhSaDFyRmdQUzJKZ3JRclpHTjRHb1NQblRmVzFveEt3LWVmS19uMEIxZHliQWNzQkpmTjdmSXkxSmpsN1ZV?oc=5",
+            "published_at": "2026-12-24 02:27:44 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "공공기관 이전",
+        "reason": "정부의 공공기관 지방 이전 정책과 관련된 논의가 지속되었습니다 (총 5건)",
+        "kr_news_refs": [
+          2,
+          11,
+          28,
+          63
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "세종 이전 대상 오른 예보 노조, 예보위 찾아 \"철회 촉구\"‥이틀째 결의대회 - MBC 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Db0dCTVJlVE1wWUktX1BBUXpmeFNQU0g0bDdQQ0dZUUIzbnl6OGx3ZFlsTkM2SWU5RWRLVEhPLWN0RjFQS2N6dWgyLWNvUXhLQTFEOFlGYkptMkxXLWVVZ250MlpBRkdwVnZobktSZTR0U2d2RWfSAXZBVV95cUxObGwzdm1sNlQ4SEJFaDdqdlE3RDhpMDZVZl9SOHVyREFPaTRfaC1XdzhKczlPRURxcVhGbUpCS09FNjR4X1hNZDJ3bzUyUmtpVElyZGlLMVlJR0FiMEo0WDBVQzFFYzJhTFc1THFEbExPQUkzdzZ3?oc=5",
+            "published_at": "2026-12-24 17:59:30 KST"
+          },
+          {
+            "title": "한은 이전, ‘사상 첫 파업’ 채비-‘세종 사무소 명시’ 입법 공방으로 확전 - 한겨레",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DX2RxN05NeFFUVTVhZ2gxVlI2YU44VzRONDN4OGlSNWNha1RLSGhFMC1tUGJoZXRMX2FDVnRFdlFYd1BBbURyeVV6eDlvb0g1Z1A5MXR6V19RaDM3M0RtSEE4RGpTblhlYWVYTXlUTzdmdw?oc=5",
+            "published_at": "2026-12-24 14:11:00 KST"
+          },
+          {
+            "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261224081152002",
+            "published_at": "2026-12-24 19:29:21 KST"
+          },
+          {
+            "title": "제주 '공공기관 1곳 이전' 반발에…정부, 제주 발전 TF 출범",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261224158000001",
+            "published_at": "2026-12-24 18:00:52 KST"
+          }
+        ]
+      },
+      {
+        "name": "유가",
+        "reason": "국제 유가 변동성이 시장에 영향을 미치며 관련 종목들이 주목받았습니다 (총 4건)",
+        "kr_news_refs": [
+          1,
+          61,
+          62
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "석유 최고가, 2주 더 동결‥국제유가 보며 단계적 종료 수순 - MBC 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dTVJRlRHQXdncGdTY2MyeWNTbllHVllpckRCem9UTnZqS080RmIzRjlzNjluV0x5Qml3dmZOMWxQSmxKcEtWYkRTbmRwRnh6VmM3Q0ZYdDFmTUJYckJ3Wk1fWDd4QmJBUTFWRnNmZFdlLTlYTFHSAXZBVV95cUxNelZabU9XZ1F6R0FhamxKMUVhc0laNFoydFB6cWNHb1NFTG1xQUNZU1ZGbk9QcEw2czFOQkMwdjl6TUJrQ2lSeHBGSnQtemZGVDZjandjWExOeHR0aVktM2Fyc1JpR003a01QUnV2QUVCRGgxZk93?oc=5",
+            "published_at": "2026-12-24 18:29:27 KST"
+          },
+          {
+            "title": "‘석유 최고가격제’ 고수하던 정부…정유사에 3분기 1조 지급한다",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12242472",
+            "published_at": "2026-12-24 18:01:00 KST"
+          },
+          {
+            "title": "'석유 최고가격제' 정유사에 1조 손실보상",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12242576",
+            "published_at": "2026-12-24 18:01:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전과 관련 기업들의 성장에 대한 지속적인 관심이 나타났습니다 (총 2건)",
+        "kr_news_refs": [
+          10,
+          12,
+          24,
+          41,
+          50,
+          53,
+          60
+        ],
+        "related_news": [
+          {
+            "title": "급성장 ‘제동’ 걸린 AI 서버 시장… 규제·공급망·정책 불확실성 겹쳤다 - 조선일보",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUUF4YWMxdDJzTU1jU1Zibm0ySkNXVElRVzFZcFhwZkJkTjZSekZteGdCWTVzcGphdVZNSEF4aS1pb0hmRFduQWJHM0FNQWEyRlNmcHNYcExfcjZRR3kxcjE5azhXU2t5UDJHamk5RzVaLXdBTEhoUWxoT0JRRi1RemFhMA?oc=5",
+            "published_at": "2026-12-24 14:42:00 KST"
+          },
+          {
+            "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
+            "published_at": "2026-12-24 14:06:22 KST"
+          },
+          {
+            "title": "AI 토큰 사용량 88%가 중국산 모델…가성비 해킹의 시대 열었다",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/it/12242613",
+            "published_at": "2026-12-24 19:37:46 KST"
+          },
+          {
+            "title": "\"내년 AI 서버 출하량 증가율 전망치 28∼29%로 하향 조정\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261224164100003",
+            "published_at": "2026-12-24 18:52:49 KST"
+          },
+          {
+            "title": "키보드·마우스 없이 움직이는 컴퓨터…역대급 AI 신기능에 “미쳤다” 환호",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/it/12242587",
+            "published_at": "2026-12-24 18:29:53 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "DL이앤씨",
+        "reason": "건설 부문의 실적 개선 및 신규 수주와 관련된 긍정적인 소식이 있었습니다 (총 2건)",
+        "kr_news_refs": [
+          9,
+          31
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과 - 경향신문",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5obEJsRkhoRmZrOW5GSHJQWU5GYWVjQU1HR2lyLU9SUFdMcWtxeWk4Qy1UT0ZyMkRlRWFsRFlnWEhicDl0U3ItWmtJOXhqRjA3UjctYXBnZzdoZw?oc=5",
+            "published_at": "2026-12-24 14:44:00 KST"
+          },
+          {
+            "title": "'갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261224115251003",
+            "published_at": "2026-12-24 19:15:56 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "reason": "AI 서버 및 고대역폭 메모리(HBM) 수요 증가에 따른 실적 개선 기대감이 반영되었습니다 (총 1건)",
+        "kr_news_refs": [
+          5,
+          12
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[증시-마감] 코스피, 0.44% 상승한 5,246.43 마감…미래대응기금 호재 - 연합인포맥스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zNXV6WU1PYnB4NEVRY1dxUmxhY0N5T25YTnlBWUo5ZU1ESzdfMWhRdGZaVlpqeFhueW0xenJqYmQ3cjI4dkUzUTFNZktZa0ZNdVhFX0NCZEZtMGpvWDlsYUlFREdGYVFXNThIejJYdlA?oc=5",
+            "published_at": "2026-12-24 16:08:11 KST"
+          },
+          {
+            "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자 - 머니투데이",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VTEw0ZHBmZlpIbk5vQVMwSEs2MW1ROWQ2OFA3RFVyWm1lYWNsaEdFV3JvWkxWWkZkOVk0UnB2ODhHQ0xtMkZUTWdlU0lHWm5CUHdjUFJEd0pmeTN0ZEdoR3pwU01UYmptUEpkatIBckFVX3lxTE91cFNJSW9QV05Xc1JReU9GcjMyNG5BUl9UVmhtUkdrV3J0a0NVUHI2TDhodzF2R0piVmdBTTh1RTZXTjltVU5fV1pINVFyR1hrRlUtZlpXZXhkcDR1YUE2aXJZYmR1N0xNTGZCUzFqRUtfQQ?oc=5",
+            "published_at": "2026-12-24 14:06:22 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "AI 해킹 공포로 인해 아날로그 기술에 대한 관심이 다시 부각될 수 있다는 내용이 언급되었습니다. 이는 기존에 쇠퇴했던 주식의 부활 가능성을 시사합니다.",
+        "refs": [
+          9
+        ],
+        "reason": "AI 해킹 공포로 인해 아날로그 기술에 대한 관심이 다시 부각될 수 있다는 내용이 언급되었습니다. 이는 기존에 쇠퇴했던 주식의 부활 가능성을 시사합니다.",
+        "related_videos": [
+          {
+            "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
+            "url": "https://www.youtube.com/watch?v=xvRHYoNfc4M",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-22 20:46:16 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 1,
+        "summary": "삼성전자의 1월 예정된 중요한 이벤트와 2027년까지의 주가 상승 가능성에 대한 전망이 제시되었습니다.",
+        "refs": [
+          7
+        ],
+        "reason": "삼성전자의 1월 예정된 중요한 이벤트와 2027년까지의 주가 상승 가능성에 대한 전망이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자 1월 엄청난 일 터진다, 27년까지 정말 무섭게 오른다 (빈센트 위원)",
+            "url": "https://www.youtube.com/watch?v=89Bh5UKpGok",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-24 18:00:22 KST"
+          }
+        ]
+      },
+      {
+        "name": "배당",
+        "freq": 1,
+        "summary": "크리스마스 이후 연말 배당 시즌에 대한 기대감이 언급되었으며, 코스피 지수의 반등 가능성에 대한 논의가 있었습니다.",
+        "refs": [
+          4
+        ],
+        "reason": "크리스마스 이후 연말 배당 시즌에 대한 기대감이 언급되었으며, 코스피 지수의 반등 가능성에 대한 논의가 있었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "[26.12.24 오후 방송 전체보기] 크리스마스 가고 연말 배당 온다…기대감 빠진 코스피 다시 살릴 수 있을까?",
+            "url": "https://www.youtube.com/watch?v=AnGCD34-6ik",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-24 19:15:34 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 1,
+        "summary": "2027년까지 주가 상승에 대한 기대감과 함께 1월에 예정된 중요한 이벤트가 언급되었습니다.",
+        "refs": [
+          7
+        ],
+        "reason": "2027년까지 주가 상승에 대한 기대감과 함께 1월에 예정된 중요한 이벤트가 언급되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자 1월 엄청난 일 터진다, 27년까지 정말 무섭게 오른다 (빈센트 위원)",
+            "url": "https://www.youtube.com/watch?v=89Bh5UKpGok",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-24 18:00:22 KST"
+          }
+        ]
+      },
+      {
+        "name": "신세계",
+        "freq": 1,
+        "summary": "국내 백화점 시장에서의 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 이유에 대한 의문이 제기되었습니다.",
+        "refs": [
+          8
+        ],
+        "reason": "국내 백화점 시장에서의 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 이유에 대한 의문이 제기되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
+            "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-23 19:08:50 KST"
+          }
+        ]
+      },
+      {
+        "name": "BBC",
+        "freq": 1,
+        "summary": "영국 BBC가 전국민 대상 수신료 의무화 발표를 했으며, 현재 재정 위기에 처한 상황과 이를 살리기 위한 다양한 입장과 의견이 논의되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "영국 BBC가 전국민 대상 수신료 의무화 발표를 했으며, 현재 재정 위기에 처한 상황과 이를 살리기 위한 다양한 입장과 의견이 논의되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
+            "url": "https://www.youtube.com/watch?v=k2h-JQkMhjQ",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-24 19:46:20 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 2
+        },
+        {
+          "name": "OpenAI",
+          "freq": 4
+        },
+        {
+          "name": "Anthropic",
+          "freq": 1
+        },
+        {
+          "name": "SpaceX",
+          "freq": 2
+        },
+        {
+          "name": "Amazon",
+          "freq": 3
+        },
+        {
+          "name": "Tesla",
+          "freq": 2
+        },
+        {
+          "name": "Micron",
+          "freq": 2
+        },
+        {
+          "name": "Xerox",
+          "freq": 2
+        },
+        {
+          "name": "Kodak",
+          "freq": 2
+        },
+        {
+          "name": "Uber",
+          "freq": 2
+        },
+        {
+          "name": "Alstom",
+          "freq": 1
+        },
+        {
+          "name": "Apple",
+          "freq": 0
+        },
+        {
+          "name": "Microsoft",
+          "freq": 0
+        },
+        {
+          "name": "Alphabet",
+          "freq": 1
+        },
+        {
+          "name": "Meta",
+          "freq": 0
+        }
+      ],
+      "sectors": [
+        {
+          "name": "반도체",
+          "freq": 6
+        },
+        {
+          "name": "AI",
+          "freq": 3
+        },
+        {
+          "name": "희토류",
+          "freq": 3
+        },
+        {
+          "name": "무역",
+          "freq": 3
+        },
+        {
+          "name": "유가",
+          "freq": 2
+        },
+        {
+          "name": "소프트웨어",
+          "freq": 2
+        },
+        {
+          "name": "사이버 보안",
+          "freq": 2
+        },
+        {
+          "name": "EV",
+          "freq": 1
+        },
+        {
+          "name": "부동산",
+          "freq": 1
+        },
+        {
+          "name": "로봇",
+          "freq": 1
+        },
+        {
+          "name": "금속",
+          "freq": 1
+        },
+        {
+          "name": "항공",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "물류",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "SK하이닉스",
+          "freq": 1
+        },
+        {
+          "name": "DL이앤씨",
+          "freq": 2
+        },
+        {
+          "name": "삼성전자",
+          "freq": 1
+        },
+        {
+          "name": "동원그룹",
+          "freq": 1
+        },
+        {
+          "name": "동아에스티",
+          "freq": 1
+        },
+        {
+          "name": "현대산업개발",
+          "freq": 1
+        },
+        {
+          "name": "동부건설",
+          "freq": 1
+        },
+        {
+          "name": "롯데칠성음료",
+          "freq": 1
+        },
+        {
+          "name": "KB국민카드",
+          "freq": 1
+        },
+        {
+          "name": "KB신용정보",
+          "freq": 1
+        },
+        {
+          "name": "티맵모빌리티",
+          "freq": 1
+        },
+        {
+          "name": "대동모빌리티",
+          "freq": 1
+        },
+        {
+          "name": "삼성에피스",
+          "freq": 1
+        },
+        {
+          "name": "NAVER",
+          "freq": 1
+        },
+        {
+          "name": "코오롱FnC",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "공공기관 이전",
+          "freq": 5
+        },
+        {
+          "name": "유가",
+          "freq": 4
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "부동산",
+          "freq": 2
+        },
+        {
+          "name": "소비심리",
+          "freq": 2
+        },
+        {
+          "name": "AI 서버",
+          "freq": 2
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "건설",
+          "freq": 2
+        },
+        {
+          "name": "연말정산",
+          "freq": 1
+        },
+        {
+          "name": "코인",
+          "freq": 1
+        },
+        {
+          "name": "배달앱",
+          "freq": 1
+        },
+        {
+          "name": "바이오",
+          "freq": 1
+        },
+        {
+          "name": "식품",
+          "freq": 1
+        },
+        {
+          "name": "방산",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
