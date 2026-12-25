@@ -1,0 +1,431 @@
+{
+  "generated_at": "2026-12-26 07:31 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "Cybersecurity",
+        "reason": "사이버 보안 관련 기업들의 기술 개발 및 솔루션 제공 소식이 언급되었습니다 (총 4건)",
+        "us_news_refs": [
+          18,
+          26,
+          36,
+          48
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
+            "title_ko": "이탈리아 Nexi, 사이버 사고로 결제 데이터 해킹당해 - 회사 블로그",
+            "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+            "published_at": "2026-12-26 01:36:23 KST"
+          },
+          {
+            "title": "AI is accelerating cyberattacks. The playbook looks familiar - CNBC",
+            "title_ko": "AI, 사이버 공격 가속화. 수법은 익숙해 - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
+            "published_at": "2026-12-25 21:00:01 KST"
+          },
+          {
+            "title": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says - WESH",
+            "title_ko": "올랜도 헬스, AI 기반 해킹 도구로부터 시스템 보호 중 - WESH",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVY5Nnh2Z29jaGVzdXRFaHVGRnJBbmtWcTFsTjNkdllPanRPNmF2S2JJU1NIWHFCT3VyQXE0SVc3c1VBdXdHdEptNXNEVGRFZkZKZTV1Q2tKLU4wdnR1LW9OTnJkNlNSOEhfZ0gwUWdkWGxNU052U255RHdaVFRwN1J2VFRfMFdvTzNnT214MVRGWUE?oc=5",
+            "published_at": "2026-12-25 13:30:00 KST"
+          },
+          {
+            "title": "'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC News - Breaking News, Latest News and Videos",
+            "title_ko": "‘훨씬 더 나쁜 일이 올 것’: 뉴욕시 관계자, AI 기반 사이버 공격에 대한 경고음 울려 - ABC News",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUh6X0QtRC1Zejd4eFlZZ1ZfdVB1VUZWM1N5RmtFblU4a1QyTUJuNEU0Y1AzbzlSaVJLV1dTQWQzVHRvWXF4em9WVDVzY1MtMzk2LXRZVy1sakpQRlF6UDE2TXdGcXRNOFpBeHdlb2taSlQtbnF2UEVLcC1udXNPN0JYdEl3bXhkdWlwbldXeE1QVjB4MktMdzVYYVbSAaIBQVVfeXFMT2lKNHhYNHJHR3pmRG5mSzVocHZWM181ZTJUd1BzRDAxSUd5UzFDS2xQdlBfRjRzUU9YNHF3NGRFZzR2bGlYbFF2dU1Pc3c5NEhhREktOFltNU9vT2RXcHltd1pwRXRQamltY2dqQ1lrcHdlcjJFWEQ2VVR4cjlsZVFNbkdWNGxhc0Q1eHhMQm9XdVYxSk9rRkhCeVFyVWRaTG9B?oc=5",
+            "published_at": "2026-12-25 06:44:14 KST"
+          }
+        ]
+      },
+      {
+        "name": "Aviation",
+        "reason": "델타, 아메리칸 에어라인 등 항공사들의 운항 및 실적 관련 소식이 주목받았습니다 (총 4건)",
+        "us_news_refs": [
+          3,
+          22,
+          35
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Delta flight bound for Anchorage returns to MSP following engine issue - 5 EYEWITNESS NEWS",
+            "title_ko": "델타항공, 엔진 문제로 앵커리지행 항공기 회항 - 5 EYEWITNESS NEWS",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckVwajYwbUx2dUd2TGxoVy1OQ0FVRnRJQUhtamNqV3p0ZHFVOWtNNXlNRTJPcWhqNHNzOVZxVk44Z2pYMC1iY0FsY1k5QVExQUJoODdBb29RUEt1VzRxcU5zVkplZkhhZmgtMmNNUWlueVpja2RVOGJsQzR5TkRqb2ZzUjUxVHhVcjJvbmpHOF9hNjJHSVQtUWJHUjh5NFZYcm42d21fTFNNV1U?oc=5",
+            "published_at": "2026-12-26 03:41:56 KST"
+          },
+          {
+            "title": "American Airlines Pilot Was Offered An Empty Row Away From A Screaming Toddler — He Stayed To Hold Her Baby Brother Instead - View from the Wing",
+            "title_ko": "아메리칸항공 조종사, 울고 있는 아기 옆 빈 좌석 제안받았으나 — 대신 아기 형제 안아주기로 - View from the Wing",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbVFQbWhLMkxmQkIwSlZXdXJtdVJnTnRlTlpnTXdZVkwyLWVKaWU5aWhKNjVBNUM5LWhjNTAzN0g2dklvelVNVnd6T2NvdGFiM2tpUUVZc2VNeElnU2lPek1mcmJGcE1La0Jrak90bXl5NVVib19wUEhEZTJQWW1WUmNzazl5cDZvSU5IOUFBdTF6M2l5SnVoLTVBUllkUGNBRWZCMDB6bmhYM2RXVnRnWjZhTnViYkJqOXZfRmZNR2NNalRqWURuMTBsQWZTcVR5aWlwYzJwbE9WcVlva0MxMWtVNlc?oc=5",
+            "published_at": "2026-12-26 00:04:18 KST"
+          },
+          {
+            "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
+            "title_ko": "유나이티드항공 부기장, 비행 중 ‘기능 불능’ 상태; 승무원 덴버 착륙 지원 - Fox Business",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3dqUWdCNk9xd29CQnk0bzZTdUM3Ym9rUExab21GWV84Q1hIb0Jkc0hockk0TUw3YzU4R2RJbmhxbGduWmFXSXpiUW9qbDlMcVdaS3pESXRFUmtjSlJha21jWlBWS2FOZHIwMUVoczA1YmNzRDlVWmkwZlczdDRHQ2laWTYwcGNTX3EtVnRGQ2xBRGNINEhjc29KaTJ3eDZy0gGmAUFVX3lxTE1ROE1TeTd0WjJ5a0twMWFMckFUdjhaZENPanUtOUlPem1obzRCR3RQWFVkdm01OE04S1JpQUV4dkJoSllVc2toT3NWUzVoUGlGdFNKSWZ1UHVBYWY0QXllbFA2cEQ5Z2dnTXMtaTE1b1FRcmZ3THBMT3B0ZnVYMXNfSHpjUXJNZ1labldFeUotakdIQ3VxbzE5OUxSLXpaZEpHWWtWTmc?oc=5",
+            "published_at": "2026-12-25 14:00:58 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "American Airlines",
+        "reason": "아메리칸 에어라인의 운항 및 실적 관련 소식이 언급되었습니다 (총 2건)",
+        "us_news_refs": [
+          22,
+          35
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "American Airlines Pilot Was Offered An Empty Row Away From A Screaming Toddler — He Stayed To Hold Her Baby Brother Instead - View from the Wing",
+            "title_ko": "아메리칸항공 조종사, 울고 있는 아기 옆 빈 좌석 제안받았으나 — 대신 아기 형제 안아주기로 - View from the Wing",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbVFQbWhLMkxmQkIwSlZXdXJtdVJnTnRlTlpnTXdZVkwyLWVKaWU5aWhKNjVBNUM5LWhjNTAzN0g2dklvelVNVnd6T2NvdGFiM2tpUUVZc2VNeElnU2lPek1mcmJGcE1La0Jrak90bXl5NVVib19wUEhEZTJQWW1WUmNzazl5cDZvSU5IOUFBdTF6M2l5SnVoLTVBUllkUGNBRWZCMDB6bmhYM2RXVnRnWjZhTnViYkJqOXZfRmZNR2NNalRqWURuMTBsQWZTcVR5aWlwYzJwbE9WcVlva0MxMWtVNlc?oc=5",
+            "published_at": "2026-12-26 00:04:18 KST"
+          },
+          {
+            "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
+            "title_ko": "유나이티드항공 부기장, 비행 중 ‘기능 불능’ 상태; 승무원 덴버 착륙 지원 - Fox Business",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3dqUWdCNk9xd29CQnk0bzZTdUM3Ym9rUExab21GWV84Q1hIb0Jkc0hockk0TUw3YzU4R2RJbmhxbGduWmFXSXpiUW9qbDlMcVdaS3pESXRFUmtjSlJha21jWlBWS2FOZHIwMUVoczA1YmNzRDlVWmkwZlczdDRHQ2laWTYwcGNTX3EtVnRGQ2xBRGNINEhjc29KaTJ3eDZy0gGmAUFVX3lxTE1ROE1TeTd0WjJ5a0twMWFMckFUdjhaZENPanUtOUlPem1obzRCR3RQWFVkdm01OE04S1JpQUV4dkJoSllVc2toT3NWUzVoUGlGdFNKSWZ1UHVBYWY0QXllbFA2cEQ5Z2dnTXMtaTE1b1FRcmZ3THBMT3B0ZnVYMXNfSHpjUXJNZ1labldFeUotakdIQ3VxbzE5OUxSLXpaZEpHWWtWTmc?oc=5",
+            "published_at": "2026-12-25 14:00:58 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [],
+    "top3_stocks": [],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 1,
+        "summary": "AI 기술 발전으로 인한 해킹 공포가 부각되며, 이에 대한 대비책으로 아날로그 방식의 중요성이 다시 언급되었습니다. 이는 과거에 주목받지 못했던 주식의 부활 가능성을 시사하는 내용으로 다루어졌습니다.",
+        "refs": [
+          10
+        ],
+        "reason": "AI 기술 발전으로 인한 해킹 공포가 부각되며, 이에 대한 대비책으로 아날로그 방식의 중요성이 다시 언급되었습니다. 이는 과거에 주목받지 못했던 주식의 부활 가능성을 시사하는 내용으로 다루어졌습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
+            "url": "https://www.youtube.com/watch?v=xvRHYoNfc4M",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-22 20:46:16 KST"
+          }
+        ]
+      },
+      {
+        "name": "미디어/방송",
+        "freq": 1,
+        "summary": "영국 BBC의 재정 위기 상황과 이를 해결하기 위한 수신료 의무화 방안에 대한 논의가 있었습니다. BBC를 살리기 위한 다양한 입장과 의견들이 제시되었습니다.",
+        "refs": [
+          8
+        ],
+        "reason": "영국 BBC의 재정 위기 상황과 이를 해결하기 위한 수신료 의무화 방안에 대한 논의가 있었습니다. BBC를 살리기 위한 다양한 입장과 의견들이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
+            "url": "https://www.youtube.com/watch?v=k2h-JQkMhjQ",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-24 19:46:20 KST"
+          }
+        ]
+      },
+      {
+        "name": "유통/백화점",
+        "freq": 1,
+        "summary": "국내 백화점 업계의 선두 주자인 신세계의 경쟁력 대비 낮은 주가 수준에 대한 분석이 있었습니다. 일본의 주가 부양 성공 사례를 언급하며 비교 분석했습니다.",
+        "refs": [
+          9
+        ],
+        "reason": "국내 백화점 업계의 선두 주자인 신세계의 경쟁력 대비 낮은 주가 수준에 대한 분석이 있었습니다. 일본의 주가 부양 성공 사례를 언급하며 비교 분석했습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
+            "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-23 19:08:50 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "신세계",
+        "freq": 1,
+        "summary": "국내 백화점 업계의 선두 주자로 언급되었으며, 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 상황에 대한 분석이 이루어졌습니다.",
+        "refs": [
+          9
+        ],
+        "reason": "국내 백화점 업계의 선두 주자로 언급되었으며, 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 상황에 대한 분석이 이루어졌습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
+            "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-23 19:08:50 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "OpenAI",
+          "freq": 2
+        },
+        {
+          "name": "Ford",
+          "freq": 3
+        },
+        {
+          "name": "SpaceX",
+          "freq": 2
+        },
+        {
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "Delta",
+          "freq": 3
+        },
+        {
+          "name": "Trump Media",
+          "freq": 2
+        },
+        {
+          "name": "Pathmark",
+          "freq": 2
+        },
+        {
+          "name": "American Airlines",
+          "freq": 2
+        },
+        {
+          "name": "United",
+          "freq": 2
+        },
+        {
+          "name": "Orlando Health",
+          "freq": 2
+        },
+        {
+          "name": "SoftBank",
+          "freq": 2
+        },
+        {
+          "name": "Coinbase",
+          "freq": 1
+        },
+        {
+          "name": "Nexi",
+          "freq": 1
+        },
+        {
+          "name": "Apple",
+          "freq": 0
+        },
+        {
+          "name": "Microsoft",
+          "freq": 0
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "Automotive",
+          "freq": 4
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 4
+        },
+        {
+          "name": "Aviation",
+          "freq": 4
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "Fast Food",
+          "freq": 2
+        },
+        {
+          "name": "Restaurants",
+          "freq": 2
+        },
+        {
+          "name": "Cryptocurrency",
+          "freq": 2
+        },
+        {
+          "name": "Retail",
+          "freq": 2
+        },
+        {
+          "name": "Financial Services",
+          "freq": 2
+        },
+        {
+          "name": "Diamonds",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare",
+          "freq": 1
+        },
+        {
+          "name": "Data Centers",
+          "freq": 1
+        },
+        {
+          "name": "방산",
+          "freq": 1
+        },
+        {
+          "name": "Oil & Gas",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "freq": 1
+        },
+        {
+          "name": "SK하이닉스",
+          "freq": 1
+        },
+        {
+          "name": "DL이앤씨",
+          "freq": 2
+        },
+        {
+          "name": "현대자동차",
+          "freq": 2
+        },
+        {
+          "name": "대한항공",
+          "freq": 1
+        },
+        {
+          "name": "해태제과",
+          "freq": 1
+        },
+        {
+          "name": "탑텐",
+          "freq": 1
+        },
+        {
+          "name": "레고",
+          "freq": 1
+        },
+        {
+          "name": "네이버클라우드",
+          "freq": 1
+        },
+        {
+          "name": "혼다코리아",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "식음료",
+          "freq": 3
+        },
+        {
+          "name": "사이버 보안",
+          "freq": 3
+        },
+        {
+          "name": "항공",
+          "freq": 2
+        },
+        {
+          "name": "건설",
+          "freq": 2
+        },
+        {
+          "name": "부동산",
+          "freq": 2
+        },
+        {
+          "name": "유통",
+          "freq": 2
+        },
+        {
+          "name": "제약/바이오",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
+          "freq": 2
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "골프",
+          "freq": 1
+        },
+        {
+          "name": "신용평가",
+          "freq": 1
+        },
+        {
+          "name": "의류",
+          "freq": 1
+        },
+        {
+          "name": "방산",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}

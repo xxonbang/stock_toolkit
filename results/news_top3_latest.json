@@ -1,104 +1,97 @@
 {
-  "generated_at": "2026-12-25 20:01 KST",
+  "generated_at": "2026-12-26 07:31 KST",
   "phase": 2,
   "us": {
     "top3_sectors": [
       {
-        "name": "AI",
-        "reason": "AI 관련 기술 및 서비스에 대한 지속적인 관심이 나타남 (총 5건)",
+        "name": "Cybersecurity",
+        "reason": "사이버 보안 관련 기업들의 기술 개발 및 솔루션 제공 소식이 언급되었습니다 (총 4건)",
         "us_news_refs": [
-          5,
-          7,
-          8,
-          14,
-          19
+          18,
+          26,
+          36,
+          48
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-            "title_ko": "트럼프, 중국 AI 칩 접근 제한 법안 서명 예정; 베이징 보복 위협",
-            "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-            "published_at": "2026-12-25 18:30:21 KST"
+            "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
+            "title_ko": "이탈리아 Nexi, 사이버 사고로 결제 데이터 해킹당해 - 회사 블로그",
+            "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+            "published_at": "2026-12-26 01:36:23 KST"
           },
           {
-            "title": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
-            "title_ko": "중국, 새로운 미국 칩 수출 규제에 '결연한 대응' 경고",
-            "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
-            "published_at": "2026-12-25 17:49:48 KST"
+            "title": "AI is accelerating cyberattacks. The playbook looks familiar - CNBC",
+            "title_ko": "AI, 사이버 공격 가속화. 수법은 익숙해 - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
+            "published_at": "2026-12-25 21:00:01 KST"
           },
           {
-            "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
-            "title_ko": "중국 위안화 약세, 미 칩 규제가 무역 전쟁 우려 자극",
-            "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
-            "published_at": "2026-12-25 17:07:09 KST"
+            "title": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says - WESH",
+            "title_ko": "올랜도 헬스, AI 기반 해킹 도구로부터 시스템 보호 중 - WESH",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVY5Nnh2Z29jaGVzdXRFaHVGRnJBbmtWcTFsTjNkdllPanRPNmF2S2JJU1NIWHFCT3VyQXE0SVc3c1VBdXdHdEptNXNEVGRFZkZKZTV1Q2tKLU4wdnR1LW9OTnJkNlNSOEhfZ0gwUWdkWGxNU052U255RHdaVFRwN1J2VFRfMFdvTzNnT214MVRGWUE?oc=5",
+            "published_at": "2026-12-25 13:30:00 KST"
           },
           {
-            "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-            "title_ko": "OpenAI의 바이럴 AI 에이전트 결혼식 내부 공개: '이것은 외계인의 마음'",
-            "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-            "published_at": "2026-12-25 06:03:00 KST"
-          },
-          {
-            "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-            "title_ko": "SpaceX, AI 구축에 최대 기여자 될 것 — 이 주식들 수혜 가능",
-            "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-            "published_at": "2026-12-25 04:08:00 KST"
+            "title": "'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC News - Breaking News, Latest News and Videos",
+            "title_ko": "‘훨씬 더 나쁜 일이 올 것’: 뉴욕시 관계자, AI 기반 사이버 공격에 대한 경고음 울려 - ABC News",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUh6X0QtRC1Zejd4eFlZZ1ZfdVB1VUZWM1N5RmtFblU4a1QyTUJuNEU0Y1AzbzlSaVJLV1dTQWQzVHRvWXF4em9WVDVzY1MtMzk2LXRZVy1sakpQRlF6UDE2TXdGcXRNOFpBeHdlb2taSlQtbnF2UEVLcC1udXNPN0JYdEl3bXhkdWlwbldXeE1QVjB4MktMdzVYYVbSAaIBQVVfeXFMT2lKNHhYNHJHR3pmRG5mSzVocHZWM181ZTJUd1BzRDAxSUd5UzFDS2xQdlBfRjRzUU9YNHF3NGRFZzR2bGlYbFF2dU1Pc3c5NEhhREktOFltNU9vT2RXcHltd1pwRXRQamltY2dqQ1lrcHdlcjJFWEQ2VVR4cjlsZVFNbkdWNGxhc0Q1eHhMQm9XdVYxSk9rRkhCeVFyVWRaTG9B?oc=5",
+            "published_at": "2026-12-25 06:44:14 KST"
           }
         ]
       },
       {
-        "name": "반도체",
-        "reason": "반도체 산업 관련 소식이 주목받음 (총 3건)",
+        "name": "Aviation",
+        "reason": "델타, 아메리칸 에어라인 등 항공사들의 운항 및 실적 관련 소식이 주목받았습니다 (총 4건)",
         "us_news_refs": [
-          5,
-          7,
-          8
+          3,
+          22,
+          35
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-            "title_ko": "트럼프, 중국 AI 칩 접근 제한 법안 서명 예정; 베이징 보복 위협",
-            "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-            "published_at": "2026-12-25 18:30:21 KST"
+            "title": "Delta flight bound for Anchorage returns to MSP following engine issue - 5 EYEWITNESS NEWS",
+            "title_ko": "델타항공, 엔진 문제로 앵커리지행 항공기 회항 - 5 EYEWITNESS NEWS",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckVwajYwbUx2dUd2TGxoVy1OQ0FVRnRJQUhtamNqV3p0ZHFVOWtNNXlNRTJPcWhqNHNzOVZxVk44Z2pYMC1iY0FsY1k5QVExQUJoODdBb29RUEt1VzRxcU5zVkplZkhhZmgtMmNNUWlueVpja2RVOGJsQzR5TkRqb2ZzUjUxVHhVcjJvbmpHOF9hNjJHSVQtUWJHUjh5NFZYcm42d21fTFNNV1U?oc=5",
+            "published_at": "2026-12-26 03:41:56 KST"
           },
           {
-            "title": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
-            "title_ko": "중국, 새로운 미국 칩 수출 규제에 '결연한 대응' 경고",
-            "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
-            "published_at": "2026-12-25 17:49:48 KST"
+            "title": "American Airlines Pilot Was Offered An Empty Row Away From A Screaming Toddler — He Stayed To Hold Her Baby Brother Instead - View from the Wing",
+            "title_ko": "아메리칸항공 조종사, 울고 있는 아기 옆 빈 좌석 제안받았으나 — 대신 아기 형제 안아주기로 - View from the Wing",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbVFQbWhLMkxmQkIwSlZXdXJtdVJnTnRlTlpnTXdZVkwyLWVKaWU5aWhKNjVBNUM5LWhjNTAzN0g2dklvelVNVnd6T2NvdGFiM2tpUUVZc2VNeElnU2lPek1mcmJGcE1La0Jrak90bXl5NVVib19wUEhEZTJQWW1WUmNzazl5cDZvSU5IOUFBdTF6M2l5SnVoLTVBUllkUGNBRWZCMDB6bmhYM2RXVnRnWjZhTnViYkJqOXZfRmZNR2NNalRqWURuMTBsQWZTcVR5aWlwYzJwbE9WcVlva0MxMWtVNlc?oc=5",
+            "published_at": "2026-12-26 00:04:18 KST"
           },
           {
-            "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
-            "title_ko": "중국 위안화 약세, 미 칩 규제가 무역 전쟁 우려 자극",
-            "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
-            "published_at": "2026-12-25 17:07:09 KST"
+            "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
+            "title_ko": "유나이티드항공 부기장, 비행 중 ‘기능 불능’ 상태; 승무원 덴버 착륙 지원 - Fox Business",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3dqUWdCNk9xd29CQnk0bzZTdUM3Ym9rUExab21GWV84Q1hIb0Jkc0hockk0TUw3YzU4R2RJbmhxbGduWmFXSXpiUW9qbDlMcVdaS3pESXRFUmtjSlJha21jWlBWS2FOZHIwMUVoczA1YmNzRDlVWmkwZlczdDRHQ2laWTYwcGNTX3EtVnRGQ2xBRGNINEhjc29KaTJ3eDZy0gGmAUFVX3lxTE1ROE1TeTd0WjJ5a0twMWFMckFUdjhaZENPanUtOUlPem1obzRCR3RQWFVkdm01OE04S1JpQUV4dkJoSllVc2toT3NWUzVoUGlGdFNKSWZ1UHVBYWY0QXllbFA2cEQ5Z2dnTXMtaTE1b1FRcmZ3THBMT3B0ZnVYMXNfSHpjUXJNZ1labldFeUotakdIQ3VxbzE5OUxSLXpaZEpHWWtWTmc?oc=5",
+            "published_at": "2026-12-25 14:00:58 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "OpenAI",
-        "reason": "AI 분야에서의 활동 및 발전이 주목받음 (총 2건)",
+        "name": "American Airlines",
+        "reason": "아메리칸 에어라인의 운항 및 실적 관련 소식이 언급되었습니다 (총 2건)",
         "us_news_refs": [
-          13,
-          14
+          22,
+          35
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-            "title_ko": "워렌 버핏 아니다: 250만 달러 부동산 매각, 연 15만 달러 임대 소득 어떻게 대체하나?",
-            "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-            "published_at": "2026-12-25 06:15:00 KST"
+            "title": "American Airlines Pilot Was Offered An Empty Row Away From A Screaming Toddler — He Stayed To Hold Her Baby Brother Instead - View from the Wing",
+            "title_ko": "아메리칸항공 조종사, 울고 있는 아기 옆 빈 좌석 제안받았으나 — 대신 아기 형제 안아주기로 - View from the Wing",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbVFQbWhLMkxmQkIwSlZXdXJtdVJnTnRlTlpnTXdZVkwyLWVKaWU5aWhKNjVBNUM5LWhjNTAzN0g2dklvelVNVnd6T2NvdGFiM2tpUUVZc2VNeElnU2lPek1mcmJGcE1La0Jrak90bXl5NVVib19wUEhEZTJQWW1WUmNzazl5cDZvSU5IOUFBdTF6M2l5SnVoLTVBUllkUGNBRWZCMDB6bmhYM2RXVnRnWjZhTnViYkJqOXZfRmZNR2NNalRqWURuMTBsQWZTcVR5aWlwYzJwbE9WcVlva0MxMWtVNlc?oc=5",
+            "published_at": "2026-12-26 00:04:18 KST"
           },
           {
-            "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-            "title_ko": "OpenAI의 바이럴 AI 에이전트 결혼식 내부 공개: '이것은 외계인의 마음'",
-            "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-            "published_at": "2026-12-25 06:03:00 KST"
+            "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
+            "title_ko": "유나이티드항공 부기장, 비행 중 ‘기능 불능’ 상태; 승무원 덴버 착륙 지원 - Fox Business",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3dqUWdCNk9xd29CQnk0bzZTdUM3Ym9rUExab21GWV84Q1hIb0Jkc0hockk0TUw3YzU4R2RJbmhxbGduWmFXSXpiUW9qbDlMcVdaS3pESXRFUmtjSlJha21jWlBWS2FOZHIwMUVoczA1YmNzRDlVWmkwZlczdDRHQ2laWTYwcGNTX3EtVnRGQ2xBRGNINEhjc29KaTJ3eDZy0gGmAUFVX3lxTE1ROE1TeTd0WjJ5a0twMWFMckFUdjhaZENPanUtOUlPem1obzRCR3RQWFVkdm01OE04S1JpQUV4dkJoSllVc2toT3NWUzVoUGlGdFNKSWZ1UHVBYWY0QXllbFA2cEQ5Z2dnTXMtaTE1b1FRcmZ3THBMT3B0ZnVYMXNfSHpjUXJNZ1labldFeUotakdIQ3VxbzE5OUxSLXpaZEpHWWtWTmc?oc=5",
+            "published_at": "2026-12-25 14:00:58 KST"
           }
         ]
       }
@@ -108,164 +101,12 @@
       "stocks": []
     },
     "collected": {
-      "news": 20
+      "news": 50
     }
   },
   "kr": {
-    "top3_sectors": [
-      {
-        "name": "부동산",
-        "reason": "부동산 시장 관련 규제 및 정책 변화에 대한 논의가 활발함 (총 3건)",
-        "kr_news_refs": [
-          26,
-          52,
-          66
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "“월급 200만원, 4년만에 자산 27억 됐습니다”…명품 좋아하던 여성, 돈불린 비법",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12243055",
-            "published_at": "2026-12-25 18:16:32 KST"
-          },
-          {
-            "title": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/realestate/12243041",
-            "published_at": "2026-12-25 17:34:09 KST"
-          },
-          {
-            "title": "철강업 쇠퇴로 인구 줄어드는데…20년전 70만 도시계획 갇힌 포항",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12243024",
-            "published_at": "2026-12-25 17:32:45 KST"
-          }
-        ]
-      },
-      {
-        "name": "반도체",
-        "reason": "반도체 산업의 기술 발전 및 시장 전망에 대한 보도가 이어짐 (총 5건)",
-        "kr_news_refs": [
-          23,
-          43,
-          54,
-          56,
-          58
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"(종합)",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261225049351089",
-            "published_at": "2026-12-25 18:27:23 KST"
-          },
-          {
-            "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/stock/12243051",
-            "published_at": "2026-12-25 17:46:10 KST"
-          },
-          {
-            "title": "[단독] 車 5년경력 버리고 하이닉스 신입으로",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12243038",
-            "published_at": "2026-12-25 17:34:03 KST"
-          },
-          {
-            "title": "경제 3.8% 성장해도 고용창출 뚝",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/economy/12243035",
-            "published_at": "2026-12-25 17:34:01 KST"
-          },
-          {
-            "title": "무역휴전 하루만에 파열음 … 美中 반도체·희토류 전운",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/world/12243034",
-            "published_at": "2026-12-25 17:34:00 KST"
-          }
-        ]
-      }
-    ],
-    "top3_stocks": [
-      {
-        "name": "삼성생명",
-        "reason": "금융 시장 내에서의 역할 및 관련 이슈가 부각됨 (총 2건)",
-        "kr_news_refs": [
-          25,
-          29
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "여자농구 삼성생명, 신한은행만 만나면 펄펄…공동 2위로 약진",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261225053300007",
-            "published_at": "2026-12-25 18:21:54 KST"
-          },
-          {
-            "title": "[여자농구 용인전적] 삼성생명 70-66 신한은행",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261225052700007",
-            "published_at": "2026-12-25 18:05:22 KST"
-          }
-        ]
-      },
-      {
-        "name": "SK하이닉스",
-        "reason": "반도체 산업의 주요 플레이어로서 기술 개발 및 시장 경쟁력에 대한 관심이 나타남 (총 3건)",
-        "kr_news_refs": [
-          43,
-          54,
-          68
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/stock/12243051",
-            "published_at": "2026-12-25 17:46:10 KST"
-          },
-          {
-            "title": "[단독] 車 5년경력 버리고 하이닉스 신입으로",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12243038",
-            "published_at": "2026-12-25 17:34:03 KST"
-          },
-          {
-            "title": "\"하닉 1년차 성과급 4억이라는데\"… 공채 10명중 3명이 중고신입",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12243020",
-            "published_at": "2026-12-25 17:32:38 KST"
-          }
-        ]
-      },
-      {
-        "name": "삼성전자",
-        "reason": "반도체 부문에서의 성과 및 미래 전략에 대한 뉴스가 언급됨 (총 2건)",
-        "kr_news_refs": [
-          43,
-          53
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/stock/12243051",
-            "published_at": "2026-12-25 17:46:10 KST"
-          },
-          {
-            "title": "[단독] 'K팝 특훈' 삼성 휴머노이드, 내달 CES서 댄스 신고식",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/it/12243042",
-            "published_at": "2026-12-25 17:34:09 KST"
-          }
-        ]
-      }
-    ],
+    "top3_sectors": [],
+    "top3_stocks": [],
     "outlook": {
       "sectors": [],
       "stocks": []
@@ -279,11 +120,11 @@
       {
         "name": "AI",
         "freq": 1,
-        "summary": "AI 기술의 발전으로 인한 해킹 공포가 부각되며, 이에 대한 반작용으로 아날로그 기술에 대한 관심이 다시 높아질 수 있다는 분석이 제시되었습니다. 이는 과거에 침체되었던 주식의 부활 가능성을 시사합니다.",
+        "summary": "AI 기술 발전으로 인한 해킹 공포가 부각되며, 이에 대한 대비책으로 아날로그 방식의 중요성이 다시 언급되었습니다. 이는 과거에 주목받지 못했던 주식의 부활 가능성을 시사하는 내용으로 다루어졌습니다.",
         "refs": [
           10
         ],
-        "reason": "AI 기술의 발전으로 인한 해킹 공포가 부각되며, 이에 대한 반작용으로 아날로그 기술에 대한 관심이 다시 높아질 수 있다는 분석이 제시되었습니다. 이는 과거에 침체되었던 주식의 부활 가능성을 시사합니다.",
+        "reason": "AI 기술 발전으로 인한 해킹 공포가 부각되며, 이에 대한 대비책으로 아날로그 방식의 중요성이 다시 언급되었습니다. 이는 과거에 주목받지 못했던 주식의 부활 가능성을 시사하는 내용으로 다루어졌습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -295,31 +136,13 @@
         ]
       },
       {
-        "name": "주가 부양",
-        "freq": 1,
-        "summary": "일본의 주가 부양 성공 사례가 언급되며, 국내 증시에도 시사하는 바가 있다는 분석이 나왔습니다. 우수한 경쟁력을 가진 기업임에도 불구하고 주가가 역사적 저점 수준에 머물러 있는 상황에 대한 논의가 있었습니다.",
-        "refs": [
-          9
-        ],
-        "reason": "일본의 주가 부양 성공 사례가 언급되며, 국내 증시에도 시사하는 바가 있다는 분석이 나왔습니다. 우수한 경쟁력을 가진 기업임에도 불구하고 주가가 역사적 저점 수준에 머물러 있는 상황에 대한 논의가 있었습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
-            "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
-            "channel_name": "슈카월드",
-            "published_at": "2026-12-23 19:08:50 KST"
-          }
-        ]
-      },
-      {
         "name": "미디어/방송",
         "freq": 1,
-        "summary": "영국 BBC가 재정적 위기에 직면했으며, 이를 세금으로 살려야 한다는 논의가 진행되었습니다. BBC 수신료 의무화 발표와 함께 BBC를 살리기 위한 다양한 입장과 의견이 제시되었습니다.",
+        "summary": "영국 BBC의 재정 위기 상황과 이를 해결하기 위한 수신료 의무화 방안에 대한 논의가 있었습니다. BBC를 살리기 위한 다양한 입장과 의견들이 제시되었습니다.",
         "refs": [
           8
         ],
-        "reason": "영국 BBC가 재정적 위기에 직면했으며, 이를 세금으로 살려야 한다는 논의가 진행되었습니다. BBC 수신료 의무화 발표와 함께 BBC를 살리기 위한 다양한 입장과 의견이 제시되었습니다.",
+        "reason": "영국 BBC의 재정 위기 상황과 이를 해결하기 위한 수신료 의무화 방안에 대한 논의가 있었습니다. BBC를 살리기 위한 다양한 입장과 의견들이 제시되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -329,17 +152,35 @@
             "published_at": "2026-12-24 19:46:20 KST"
           }
         ]
+      },
+      {
+        "name": "유통/백화점",
+        "freq": 1,
+        "summary": "국내 백화점 업계의 선두 주자인 신세계의 경쟁력 대비 낮은 주가 수준에 대한 분석이 있었습니다. 일본의 주가 부양 성공 사례를 언급하며 비교 분석했습니다.",
+        "refs": [
+          9
+        ],
+        "reason": "국내 백화점 업계의 선두 주자인 신세계의 경쟁력 대비 낮은 주가 수준에 대한 분석이 있었습니다. 일본의 주가 부양 성공 사례를 언급하며 비교 분석했습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
+            "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-23 19:08:50 KST"
+          }
+        ]
       }
     ],
     "top3_stocks": [
       {
         "name": "신세계",
         "freq": 1,
-        "summary": "국내 백화점 업계의 대표 기업인 신세계가 언급되었습니다. 해당 영상에서는 신세계의 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 이유에 대해 분석했습니다.",
+        "summary": "국내 백화점 업계의 선두 주자로 언급되었으며, 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 상황에 대한 분석이 이루어졌습니다.",
         "refs": [
           9
         ],
-        "reason": "국내 백화점 업계의 대표 기업인 신세계가 언급되었습니다. 해당 영상에서는 신세계의 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 이유에 대해 분석했습니다.",
+        "reason": "국내 백화점 업계의 선두 주자로 언급되었으며, 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 상황에 대한 분석이 이루어졌습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -358,11 +199,63 @@
       "stocks": [
         {
           "name": "OpenAI",
-          "freq": 1
+          "freq": 2
+        },
+        {
+          "name": "Ford",
+          "freq": 3
         },
         {
           "name": "SpaceX",
+          "freq": 2
+        },
+        {
+          "name": "Nvidia",
           "freq": 1
+        },
+        {
+          "name": "Delta",
+          "freq": 3
+        },
+        {
+          "name": "Trump Media",
+          "freq": 2
+        },
+        {
+          "name": "Pathmark",
+          "freq": 2
+        },
+        {
+          "name": "American Airlines",
+          "freq": 2
+        },
+        {
+          "name": "United",
+          "freq": 2
+        },
+        {
+          "name": "Orlando Health",
+          "freq": 2
+        },
+        {
+          "name": "SoftBank",
+          "freq": 2
+        },
+        {
+          "name": "Coinbase",
+          "freq": 1
+        },
+        {
+          "name": "Nexi",
+          "freq": 1
+        },
+        {
+          "name": "Apple",
+          "freq": 0
+        },
+        {
+          "name": "Microsoft",
+          "freq": 0
         }
       ],
       "sectors": [
@@ -371,23 +264,59 @@
           "freq": 2
         },
         {
+          "name": "Automotive",
+          "freq": 4
+        },
+        {
+          "name": "Cybersecurity",
+          "freq": 4
+        },
+        {
+          "name": "Aviation",
+          "freq": 4
+        },
+        {
           "name": "반도체",
           "freq": 1
         },
         {
-          "name": "부동산",
+          "name": "Fast Food",
           "freq": 2
         },
         {
-          "name": "암호화폐",
+          "name": "Restaurants",
+          "freq": 2
+        },
+        {
+          "name": "Cryptocurrency",
+          "freq": 2
+        },
+        {
+          "name": "Retail",
+          "freq": 2
+        },
+        {
+          "name": "Financial Services",
+          "freq": 2
+        },
+        {
+          "name": "Diamonds",
           "freq": 1
         },
         {
-          "name": "금융",
+          "name": "Healthcare",
           "freq": 1
         },
         {
-          "name": "자선",
+          "name": "Data Centers",
+          "freq": 1
+        },
+        {
+          "name": "방산",
+          "freq": 1
+        },
+        {
+          "name": "Oil & Gas",
           "freq": 1
         }
       ]
@@ -395,27 +324,43 @@
     "kr": {
       "stocks": [
         {
-          "name": "SK하이닉스",
-          "freq": 1
-        },
-        {
           "name": "삼성전자",
           "freq": 1
         },
         {
-          "name": "삼성생명",
+          "name": "SK하이닉스",
+          "freq": 1
+        },
+        {
+          "name": "DL이앤씨",
           "freq": 2
         },
         {
-          "name": "네이버클라우드",
-          "freq": 1
+          "name": "현대자동차",
+          "freq": 2
         },
         {
           "name": "대한항공",
           "freq": 1
         },
         {
-          "name": "OCI",
+          "name": "해태제과",
+          "freq": 1
+        },
+        {
+          "name": "탑텐",
+          "freq": 1
+        },
+        {
+          "name": "레고",
+          "freq": 1
+        },
+        {
+          "name": "네이버클라우드",
+          "freq": 1
+        },
+        {
+          "name": "혼다코리아",
           "freq": 1
         }
       ],
@@ -426,50 +371,58 @@
         },
         {
           "name": "AI",
-          "freq": 1
+          "freq": 2
+        },
+        {
+          "name": "식음료",
+          "freq": 3
+        },
+        {
+          "name": "사이버 보안",
+          "freq": 3
+        },
+        {
+          "name": "항공",
+          "freq": 2
+        },
+        {
+          "name": "건설",
+          "freq": 2
         },
         {
           "name": "부동산",
-          "freq": 3
+          "freq": 2
+        },
+        {
+          "name": "유통",
+          "freq": 2
+        },
+        {
+          "name": "제약/바이오",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
+          "freq": 2
         },
         {
           "name": "금융",
           "freq": 2
         },
         {
-          "name": "클라우드",
+          "name": "골프",
           "freq": 1
         },
         {
-          "name": "로봇",
+          "name": "신용평가",
           "freq": 1
         },
         {
-          "name": "주택연금",
+          "name": "의류",
           "freq": 1
         },
         {
-          "name": "사이버 보안",
-          "freq": 1
-        },
-        {
-          "name": "IT",
-          "freq": 1
-        },
-        {
-          "name": "소재",
-          "freq": 1
-        },
-        {
-          "name": "자동차",
-          "freq": 1
-        },
-        {
-          "name": "정유",
-          "freq": 1
-        },
-        {
-          "name": "희토류",
+          "name": "방산",
           "freq": 1
         }
       ]
