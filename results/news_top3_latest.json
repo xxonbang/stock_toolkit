@@ -1,66 +1,79 @@
 {
-  "generated_at": "2026-12-25 07:31 KST",
+  "generated_at": "2026-12-25 20:01 KST",
   "phase": 2,
   "us": {
     "top3_sectors": [
       {
         "name": "AI",
-        "reason": "OpenAI, Anthropic 등 AI 기업의 활동과 Nvidia의 AI 칩 수요 강세가 주목받고 있습니다 (총 4건).",
+        "reason": "AI 관련 기술 및 서비스에 대한 지속적인 관심이 나타남 (총 5건)",
         "us_news_refs": [
-          4,
-          10,
-          18,
-          20
+          5,
+          7,
+          8,
+          14,
+          19
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
-            "title_ko": "트럼프, AI 칩 중국 접근 제한 법안 서명; 베이징, 보복 경고",
+            "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+            "title_ko": "트럼프, 중국 AI 칩 접근 제한 법안 서명 예정; 베이징 보복 위협",
             "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-            "published_at": "2026-12-25 06:54:38 KST"
+            "published_at": "2026-12-25 18:30:21 KST"
+          },
+          {
+            "title": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
+            "title_ko": "중국, 새로운 미국 칩 수출 규제에 '결연한 대응' 경고",
+            "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
+            "published_at": "2026-12-25 17:49:48 KST"
+          },
+          {
+            "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+            "title_ko": "중국 위안화 약세, 미 칩 규제가 무역 전쟁 우려 자극",
+            "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
+            "published_at": "2026-12-25 17:07:09 KST"
           },
           {
             "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-            "title_ko": "OpenAI AI 에이전트 결혼식: '외계인의 마음'",
+            "title_ko": "OpenAI의 바이럴 AI 에이전트 결혼식 내부 공개: '이것은 외계인의 마음'",
             "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
             "published_at": "2026-12-25 06:03:00 KST"
           },
           {
             "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-            "title_ko": "SpaceX, AI 구축 최대 기여자… 수혜 주식은?",
+            "title_ko": "SpaceX, AI 구축에 최대 기여자 될 것 — 이 주식들 수혜 가능",
             "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
             "published_at": "2026-12-25 04:08:00 KST"
-          },
-          {
-            "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-            "title_ko": "AI, 부 등 연말 대화 소재",
-            "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-            "published_at": "2026-12-25 03:24:00 KST"
           }
         ]
       },
       {
         "name": "반도체",
-        "reason": "Super Micro, Nvidia 등 반도체 관련 기업들의 언급이 증가하며 관련 섹터에 대한 관심이 높아지고 있습니다 (총 3건).",
+        "reason": "반도체 산업 관련 소식이 주목받음 (총 3건)",
         "us_news_refs": [
-          3,
-          4,
-          40
+          5,
+          7,
+          8
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
-            "title_ko": "트럼프 서명할 중국 반도체 규제 법안 내용",
-            "url": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
-            "published_at": "2026-12-25 06:54:52 KST"
+            "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+            "title_ko": "트럼프, 중국 AI 칩 접근 제한 법안 서명 예정; 베이징 보복 위협",
+            "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+            "published_at": "2026-12-25 18:30:21 KST"
           },
           {
-            "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
-            "title_ko": "트럼프, AI 칩 중국 접근 제한 법안 서명; 베이징, 보복 경고",
-            "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-            "published_at": "2026-12-25 06:54:38 KST"
+            "title": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
+            "title_ko": "중국, 새로운 미국 칩 수출 규제에 '결연한 대응' 경고",
+            "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
+            "published_at": "2026-12-25 17:49:48 KST"
+          },
+          {
+            "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+            "title_ko": "중국 위안화 약세, 미 칩 규제가 무역 전쟁 우려 자극",
+            "url": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
+            "published_at": "2026-12-25 17:07:09 KST"
           }
         ]
       }
@@ -68,24 +81,24 @@
     "top3_stocks": [
       {
         "name": "OpenAI",
-        "reason": "AI 분야의 선도 기업으로서 관련 뉴스가 꾸준히 언급되고 있습니다 (총 1건).",
+        "reason": "AI 분야에서의 활동 및 발전이 주목받음 (총 2건)",
         "us_news_refs": [
-          10,
-          20
+          13,
+          14
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-            "title_ko": "OpenAI AI 에이전트 결혼식: '외계인의 마음'",
-            "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-            "published_at": "2026-12-25 06:03:00 KST"
+            "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+            "title_ko": "워렌 버핏 아니다: 250만 달러 부동산 매각, 연 15만 달러 임대 소득 어떻게 대체하나?",
+            "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+            "published_at": "2026-12-25 06:15:00 KST"
           },
           {
-            "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-            "title_ko": "AI, 부 등 연말 대화 소재",
-            "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-            "published_at": "2026-12-25 03:24:00 KST"
+            "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+            "title_ko": "OpenAI의 바이럴 AI 에이전트 결혼식 내부 공개: '이것은 외계인의 마음'",
+            "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+            "published_at": "2026-12-25 06:03:00 KST"
           }
         ]
       }
@@ -95,139 +108,160 @@
       "stocks": []
     },
     "collected": {
-      "news": 21
+      "news": 20
     }
   },
   "kr": {
     "top3_sectors": [
       {
-        "name": "제약바이오",
-        "reason": "대웅제약, 종근당, 유유제약 등 다수의 제약바이오 기업들이 언급되며 해당 섹터의 중요성이 부각되고 있습니다 (총 3건).",
+        "name": "부동산",
+        "reason": "부동산 시장 관련 규제 및 정책 변화에 대한 논의가 활발함 (총 3건)",
         "kr_news_refs": [
-          1,
-          2,
-          98
+          26,
+          52,
+          66
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "혁신형 제약 57개사 시대…내년 35곳 ‘생존 테스트’ 분수령 - 데일리팜",
+            "title": "“월급 200만원, 4년만에 자산 27억 됐습니다”…명품 좋아하던 여성, 돈불린 비법",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oR1lpNWNaWjVVMmZxNkI3VklYaElzOG1ZN2FnT1BtTUNLRnNsNEtFRUlaRDN1VG5CYkVianpNTFh4WnA5ZVN0ek1WTHBzZDNt?oc=5",
-            "published_at": "2026-12-25 04:15:26 KST"
+            "url": "https://www.mk.co.kr/news/society/12243055",
+            "published_at": "2026-12-25 18:16:32 KST"
           },
           {
-            "title": "노연홍 제약바이오협회장 \"약가개편 우려에도 혁신 멈춰선 안돼\" - 데일리팜",
+            "title": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RRXNMWW5BaU5EWEhieVJrdFRjYWZCUnBxMkh2UXVqYmo4TFh5cVZNbTNpOU9fbDBIUnpHYld1djgwLU9EMzBHQUhTM0Z4djVj?oc=5",
-            "published_at": "2026-12-25 04:10:42 KST"
+            "url": "https://www.mk.co.kr/news/realestate/12243041",
+            "published_at": "2026-12-25 17:34:09 KST"
           },
           {
-            "title": "의료용 대마 합법화 눈앞…희귀·난치 질환 치료제, 국산화 길 열리나 - 한겨레",
+            "title": "철강업 쇠퇴로 인구 줄어드는데…20년전 70만 도시계획 갇힌 포항",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ILV9iSjM1VWZtTWRibFdKZUxxaGhjUFY2ZldGd1UzRlB5c3JnTjBZLWQ0Unprb2stR2JCYW1mYWtZMnhCYmRmMlNFenJMZmtCWVVuWG1IN1NQd19ZeXpDRWlHRHczTUFjSUFDSE16U2JZZw?oc=5",
-            "published_at": "2026-12-24 20:48:00 KST"
+            "url": "https://www.mk.co.kr/news/society/12243024",
+            "published_at": "2026-12-25 17:32:45 KST"
           }
         ]
       },
       {
         "name": "반도체",
-        "reason": "삼성전자, SK하이닉스 등 주요 반도체 기업들의 언급과 함께 섹터 전반에 대한 관심이 지속되고 있습니다 (총 3건).",
+        "reason": "반도체 산업의 기술 발전 및 시장 전망에 대한 보도가 이어짐 (총 5건)",
         "kr_news_refs": [
-          14,
-          40,
-          50
+          23,
+          43,
+          54,
+          56,
+          58
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "트럼프 \"칩통제법 서명\" 中 \"단호대응\"…휴전연장 하루만에 갈등(종합)",
+            "title": "中 관영매체, 美반도체법에 \"中 기술혁신의 디딤돌 될 것\"(종합)",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261225003651071",
-            "published_at": "2026-12-25 07:02:13 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261225049351089",
+            "published_at": "2026-12-25 18:27:23 KST"
           },
           {
-            "title": "산타랠리 문턱서 美증시 한주간 반도체만 뒷걸음",
+            "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261225007600009",
-            "published_at": "2026-12-25 06:25:19 KST"
+            "url": "https://www.mk.co.kr/news/stock/12243051",
+            "published_at": "2026-12-25 17:46:10 KST"
           },
           {
-            "title": "서울대 학과순위 새로 쓰나…삼전닉스 반도체 계약학과 생긴다",
+            "title": "[단독] 車 5년경력 버리고 하이닉스 신입으로",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12242689",
-            "published_at": "2026-12-25 06:12:47 KST"
+            "url": "https://www.mk.co.kr/news/business/12243038",
+            "published_at": "2026-12-25 17:34:03 KST"
+          },
+          {
+            "title": "경제 3.8% 성장해도 고용창출 뚝",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12243035",
+            "published_at": "2026-12-25 17:34:01 KST"
+          },
+          {
+            "title": "무역휴전 하루만에 파열음 … 美中 반도체·희토류 전운",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/world/12243034",
+            "published_at": "2026-12-25 17:34:00 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "삼성전자",
-        "reason": "국내 대표 반도체 기업으로서 관련 섹터의 움직임과 함께 꾸준히 주목받고 있습니다 (총 2건).",
+        "name": "삼성생명",
+        "reason": "금융 시장 내에서의 역할 및 관련 이슈가 부각됨 (총 2건)",
         "kr_news_refs": [
-          50,
-          73
+          25,
+          29
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "서울대 학과순위 새로 쓰나…삼전닉스 반도체 계약학과 생긴다",
+            "title": "여자농구 삼성생명, 신한은행만 만나면 펄펄…공동 2위로 약진",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12242689",
-            "published_at": "2026-12-25 06:12:47 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261225053300007",
+            "published_at": "2026-12-25 18:21:54 KST"
           },
           {
-            "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+            "title": "[여자농구 용인전적] 삼성생명 70-66 신한은행",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/economy/12242401",
-            "published_at": "2026-12-25 05:00:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261225052700007",
+            "published_at": "2026-12-25 18:05:22 KST"
           }
         ]
       },
       {
         "name": "SK하이닉스",
-        "reason": "삼성전자와 함께 국내 반도체 산업을 이끄는 기업으로 관련 뉴스가 주목받고 있습니다 (총 2건).",
+        "reason": "반도체 산업의 주요 플레이어로서 기술 개발 및 시장 경쟁력에 대한 관심이 나타남 (총 3건)",
         "kr_news_refs": [
-          50,
-          73
+          43,
+          54,
+          68
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "서울대 학과순위 새로 쓰나…삼전닉스 반도체 계약학과 생긴다",
+            "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12242689",
-            "published_at": "2026-12-25 06:12:47 KST"
+            "url": "https://www.mk.co.kr/news/stock/12243051",
+            "published_at": "2026-12-25 17:46:10 KST"
           },
           {
-            "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+            "title": "[단독] 車 5년경력 버리고 하이닉스 신입으로",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/economy/12242401",
-            "published_at": "2026-12-25 05:00:00 KST"
+            "url": "https://www.mk.co.kr/news/business/12243038",
+            "published_at": "2026-12-25 17:34:03 KST"
+          },
+          {
+            "title": "\"하닉 1년차 성과급 4억이라는데\"… 공채 10명중 3명이 중고신입",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12243020",
+            "published_at": "2026-12-25 17:32:38 KST"
           }
         ]
       },
       {
-        "name": "Meta",
-        "reason": "기술주로서 AI 및 관련 생태계의 발전과 함께 언급되고 있습니다 (총 2건).",
+        "name": "삼성전자",
+        "reason": "반도체 부문에서의 성과 및 미래 전략에 대한 뉴스가 언급됨 (총 2건)",
         "kr_news_refs": [
-          4,
-          90
+          43,
+          53
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "메타 AI안경, 네덜란드서 판매 못 한다…\"사생활 침해 우려\" - 연합뉴스TV",
+            "title": "내년 삼전닉스 260조 주주환원 전망…코스피 수급 판이 바뀐다 [김태홍의 포트폴리오]",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lWWllbmpCMUdyUjhsLTJkTzZiRDU4bk1iTDltd19BV1R0QXRNMDZJX2FRd3p3M0x2aTlhZVQtMHI1bmlJNVN0cTRMMGFCT21sQTh2OUlYdkgyX2p1elZGa1F3dGdNSmM?oc=5",
-            "published_at": "2026-12-25 01:48:00 KST"
+            "url": "https://www.mk.co.kr/news/stock/12243051",
+            "published_at": "2026-12-25 17:46:10 KST"
           },
           {
-            "title": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
+            "title": "[단독] 'K팝 특훈' 삼성 휴머노이드, 내달 CES서 댄스 신고식",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261224171451098",
-            "published_at": "2026-12-25 01:31:19 KST"
+            "url": "https://www.mk.co.kr/news/it/12243042",
+            "published_at": "2026-12-25 17:34:09 KST"
           }
         ]
       }
@@ -244,12 +278,13 @@
     "top3_sectors": [
       {
         "name": "AI",
-        "freq": 2,
-        "summary": "AI 기술 발전과 관련된 이슈가 언급되었습니다. AI 해킹 공포로 인해 아날로그 기술의 부활 가능성이 제기되었으며, 이는 혼란스러운 시장 상황에서 위기를 기회로 만들 수 있는 요소로 분석되었습니다.",
+        "freq": 1,
+        "summary": "AI 기술의 발전으로 인한 해킹 공포가 부각되며, 이에 대한 반작용으로 아날로그 기술에 대한 관심이 다시 높아질 수 있다는 분석이 제시되었습니다. 이는 과거에 침체되었던 주식의 부활 가능성을 시사합니다.",
         "refs": [
-          9
+          10
         ],
-        "reason": "AI 기술 발전과 관련된 이슈가 언급되었습니다. AI 해킹 공포로 인해 아날로그 기술의 부활 가능성이 제기되었으며, 이는 혼란스러운 시장 상황에서 위기를 기회로 만들 수 있는 요소로 분석되었습니다.",
+        "reason": "AI 기술의 발전으로 인한 해킹 공포가 부각되며, 이에 대한 반작용으로 아날로그 기술에 대한 관심이 다시 높아질 수 있다는 분석이 제시되었습니다. 이는 과거에 침체되었던 주식의 부활 가능성을 시사합니다.",
+        "_weak_signal": true,
         "related_videos": [
           {
             "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
@@ -260,37 +295,13 @@
         ]
       },
       {
-        "name": "반도체",
-        "freq": 2,
-        "summary": "반도체 산업의 주요 기업인 삼성전자와 마이크론에 대한 언급이 있었습니다. 마이크론의 주가 상승과 비교하며 삼성전자의 1월 전망 및 2027년까지의 성장 가능성이 제기되었습니다.",
-        "refs": [
-          1,
-          7
-        ],
-        "reason": "반도체 산업의 주요 기업인 삼성전자와 마이크론에 대한 언급이 있었습니다. 마이크론의 주가 상승과 비교하며 삼성전자의 1월 전망 및 2027년까지의 성장 가능성이 제기되었습니다.",
-        "related_videos": [
-          {
-            "title": "마이크론 60% 뛸 때 6% 오른 삼전닉스, 배당락보다 1월 개장을 봐야 하는 이유ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=BTHD4Cxg1RE",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-24 21:00:22 KST"
-          },
-          {
-            "title": "삼성전자 1월 엄청난 일 터진다, 27년까지 정말 무섭게 오른다 (빈센트 위원)",
-            "url": "https://www.youtube.com/watch?v=89Bh5UKpGok",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-24 18:00:22 KST"
-          }
-        ]
-      },
-      {
-        "name": "유통",
+        "name": "주가 부양",
         "freq": 1,
-        "summary": "국내 백화점 기업인 신세계의 주가 상황에 대한 분석이 있었습니다. 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 근접한 점이 언급되었으며, 일본의 주가 부양 성공 사례와 비교하며 분석이 이루어졌습니다.",
+        "summary": "일본의 주가 부양 성공 사례가 언급되며, 국내 증시에도 시사하는 바가 있다는 분석이 나왔습니다. 우수한 경쟁력을 가진 기업임에도 불구하고 주가가 역사적 저점 수준에 머물러 있는 상황에 대한 논의가 있었습니다.",
         "refs": [
-          8
+          9
         ],
-        "reason": "국내 백화점 기업인 신세계의 주가 상황에 대한 분석이 있었습니다. 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 근접한 점이 언급되었으며, 일본의 주가 부양 성공 사례와 비교하며 분석이 이루어졌습니다.",
+        "reason": "일본의 주가 부양 성공 사례가 언급되며, 국내 증시에도 시사하는 바가 있다는 분석이 나왔습니다. 우수한 경쟁력을 가진 기업임에도 불구하고 주가가 역사적 저점 수준에 머물러 있는 상황에 대한 논의가 있었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -298,43 +309,37 @@
             "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
             "channel_name": "슈카월드",
             "published_at": "2026-12-23 19:08:50 KST"
+          }
+        ]
+      },
+      {
+        "name": "미디어/방송",
+        "freq": 1,
+        "summary": "영국 BBC가 재정적 위기에 직면했으며, 이를 세금으로 살려야 한다는 논의가 진행되었습니다. BBC 수신료 의무화 발표와 함께 BBC를 살리기 위한 다양한 입장과 의견이 제시되었습니다.",
+        "refs": [
+          8
+        ],
+        "reason": "영국 BBC가 재정적 위기에 직면했으며, 이를 세금으로 살려야 한다는 논의가 진행되었습니다. BBC 수신료 의무화 발표와 함께 BBC를 살리기 위한 다양한 입장과 의견이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
+            "url": "https://www.youtube.com/watch?v=k2h-JQkMhjQ",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-24 19:46:20 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "삼성전자",
-        "freq": 2,
-        "summary": "삼성전자의 1월 전망과 2027년까지의 높은 성장 가능성이 언급되었습니다. 마이크론의 주가 상승률과 비교하며 삼성전자의 잠재력에 대한 분석이 제시되었습니다.",
-        "refs": [
-          1,
-          7
-        ],
-        "reason": "삼성전자의 1월 전망과 2027년까지의 높은 성장 가능성이 언급되었습니다. 마이크론의 주가 상승률과 비교하며 삼성전자의 잠재력에 대한 분석이 제시되었습니다.",
-        "related_videos": [
-          {
-            "title": "마이크론 60% 뛸 때 6% 오른 삼전닉스, 배당락보다 1월 개장을 봐야 하는 이유ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=BTHD4Cxg1RE",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-24 21:00:22 KST"
-          },
-          {
-            "title": "삼성전자 1월 엄청난 일 터진다, 27년까지 정말 무섭게 오른다 (빈센트 위원)",
-            "url": "https://www.youtube.com/watch?v=89Bh5UKpGok",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-24 18:00:22 KST"
-          }
-        ]
-      },
-      {
         "name": "신세계",
         "freq": 1,
-        "summary": "신세계 백화점의 주가 상황이 언급되었습니다. 경쟁력 대비 역사적 저점 수준에 가까운 주가에 대한 분석과 함께 일본의 주가 부양 사례가 비교되었습니다.",
+        "summary": "국내 백화점 업계의 대표 기업인 신세계가 언급되었습니다. 해당 영상에서는 신세계의 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 이유에 대해 분석했습니다.",
         "refs": [
-          8
+          9
         ],
-        "reason": "신세계 백화점의 주가 상황이 언급되었습니다. 경쟁력 대비 역사적 저점 수준에 가까운 주가에 대한 분석과 함께 일본의 주가 부양 사례가 비교되었습니다.",
+        "reason": "국내 백화점 업계의 대표 기업인 신세계가 언급되었습니다. 해당 영상에서는 신세계의 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 이유에 대해 분석했습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -342,24 +347,6 @@
             "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
             "channel_name": "슈카월드",
             "published_at": "2026-12-23 19:08:50 KST"
-          }
-        ]
-      },
-      {
-        "name": "마이크론",
-        "freq": 1,
-        "summary": "마이크론의 주가 상승률이 60%에 달한다는 점이 언급되었습니다. 이는 삼성전자와 비교되는 지표로 활용되었습니다.",
-        "refs": [
-          1
-        ],
-        "reason": "마이크론의 주가 상승률이 60%에 달한다는 점이 언급되었습니다. 이는 삼성전자와 비교되는 지표로 활용되었습니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "마이크론 60% 뛸 때 6% 오른 삼전닉스, 배당락보다 1월 개장을 봐야 하는 이유ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=BTHD4Cxg1RE",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-24 21:00:22 KST"
           }
         ]
       }
@@ -374,65 +361,25 @@
           "freq": 1
         },
         {
-          "name": "J&J",
-          "freq": 1
-        },
-        {
           "name": "SpaceX",
-          "freq": 1
-        },
-        {
-          "name": "Ford",
-          "freq": 1
-        },
-        {
-          "name": "Western Gold",
-          "freq": 1
-        },
-        {
-          "name": "Dave",
-          "freq": 1
-        },
-        {
-          "name": "Walmart",
-          "freq": 1
-        },
-        {
-          "name": "Super Micro",
-          "freq": 1
-        },
-        {
-          "name": "Nvidia",
-          "freq": 1
-        },
-        {
-          "name": "Anthropic",
           "freq": 1
         }
       ],
       "sectors": [
         {
           "name": "AI",
-          "freq": 1
+          "freq": 2
         },
         {
           "name": "반도체",
           "freq": 1
         },
         {
-          "name": "바이오",
-          "freq": 1
+          "name": "부동산",
+          "freq": 2
         },
         {
-          "name": "재생에너지",
-          "freq": 1
-        },
-        {
-          "name": "자동차",
-          "freq": 1
-        },
-        {
-          "name": "석유",
+          "name": "암호화폐",
           "freq": 1
         },
         {
@@ -440,15 +387,7 @@
           "freq": 1
         },
         {
-          "name": "광업",
-          "freq": 1
-        },
-        {
-          "name": "로봇",
-          "freq": 1
-        },
-        {
-          "name": "Healthcare",
+          "name": "자선",
           "freq": 1
         }
       ]
@@ -456,85 +395,81 @@
     "kr": {
       "stocks": [
         {
-          "name": "삼성전자",
-          "freq": 1
-        },
-        {
           "name": "SK하이닉스",
           "freq": 1
         },
         {
-          "name": "Meta",
+          "name": "삼성전자",
+          "freq": 1
+        },
+        {
+          "name": "삼성생명",
           "freq": 2
         },
         {
-          "name": "대웅제약",
+          "name": "네이버클라우드",
           "freq": 1
         },
         {
-          "name": "종근당",
+          "name": "대한항공",
           "freq": 1
         },
         {
-          "name": "XPLR",
-          "freq": 1
-        },
-        {
-          "name": "유유제약",
-          "freq": 1
-        },
-        {
-          "name": "디플러스 기아",
-          "freq": 1
-        },
-        {
-          "name": "육일씨엔에쓰",
-          "freq": 1
-        },
-        {
-          "name": "DL이앤씨",
+          "name": "OCI",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "제약바이오",
-          "freq": 3
+          "name": "반도체",
+          "freq": 2
         },
         {
           "name": "AI",
           "freq": 1
         },
         {
-          "name": "반도체",
+          "name": "부동산",
+          "freq": 3
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "클라우드",
           "freq": 1
         },
         {
           "name": "로봇",
-          "freq": 2
-        },
-        {
-          "name": "전기차",
           "freq": 1
         },
         {
-          "name": "리튬",
+          "name": "주택연금",
           "freq": 1
         },
         {
-          "name": "재생에너지",
-          "freq": 1
-        },
-        {
-          "name": "의료기기",
-          "freq": 1
-        },
-        {
-          "name": "건강기능식품",
+          "name": "사이버 보안",
           "freq": 1
         },
         {
           "name": "IT",
+          "freq": 1
+        },
+        {
+          "name": "소재",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        },
+        {
+          "name": "정유",
+          "freq": 1
+        },
+        {
+          "name": "희토류",
           "freq": 1
         }
       ]
