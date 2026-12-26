@@ -1,97 +1,124 @@
 {
-  "generated_at": "2026-12-26 07:31 KST",
+  "generated_at": "2026-12-26 20:01 KST",
   "phase": 2,
   "us": {
     "top3_sectors": [
       {
-        "name": "Cybersecurity",
-        "reason": "사이버 보안 관련 기업들의 기술 개발 및 솔루션 제공 소식이 언급되었습니다 (총 4건)",
+        "name": "AI",
+        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 5건)",
         "us_news_refs": [
-          18,
+          15,
+          19,
+          21,
           26,
-          36,
-          48
+          31
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
-            "title_ko": "이탈리아 Nexi, 사이버 사고로 결제 데이터 해킹당해 - 회사 블로그",
-            "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-            "published_at": "2026-12-26 01:36:23 KST"
+            "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times",
+            "title_ko": "미국 칩 단속, 중국과의 AI 경쟁 시간 벌어줄 수도",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
+            "published_at": "2026-12-26 05:18:50 KST"
           },
           {
-            "title": "AI is accelerating cyberattacks. The playbook looks familiar - CNBC",
-            "title_ko": "AI, 사이버 공격 가속화. 수법은 익숙해 - CNBC",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
-            "published_at": "2026-12-25 21:00:01 KST"
+            "title": "Humanoid's factory robots are about to start 16-hour days in Germany - TechSpot",
+            "title_ko": "휴머노이드 공장 로봇, 독일서 16시간 근무 시작 예정",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGNmQkMtdEpNY3Y1MWNucWQ0eVd0V0VKLXlXaTJwWDJtYWo3MndmYm5kVVpLa193NWtzWmQ0LVBrLU1vdjRhTmcxOHh2alNtRUhaRzlqUDFQNmxSYU1yTzhzQzU2QzJ3MEhJSE1Ia2FwUUpSbUlYd0JPRm44UWtWY3EzNmdFTjFjY3U4d2lGZEJKX043?oc=5",
+            "published_at": "2026-12-26 02:11:00 KST"
           },
           {
-            "title": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says - WESH",
-            "title_ko": "올랜도 헬스, AI 기반 해킹 도구로부터 시스템 보호 중 - WESH",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVY5Nnh2Z29jaGVzdXRFaHVGRnJBbmtWcTFsTjNkdllPanRPNmF2S2JJU1NIWHFCT3VyQXE0SVc3c1VBdXdHdEptNXNEVGRFZkZKZTV1Q2tKLU4wdnR1LW9OTnJkNlNSOEhfZ0gwUWdkWGxNU052U255RHdaVFRwN1J2VFRfMFdvTzNnT214MVRGWUE?oc=5",
-            "published_at": "2026-12-25 13:30:00 KST"
+            "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+            "title_ko": "OpenAI, AI 에이전트 웨딩 사진 및 조사 결과 공개",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+            "published_at": "2026-12-26 01:54:36 KST"
           },
           {
-            "title": "'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC News - Breaking News, Latest News and Videos",
-            "title_ko": "‘훨씬 더 나쁜 일이 올 것’: 뉴욕시 관계자, AI 기반 사이버 공격에 대한 경고음 울려 - ABC News",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUh6X0QtRC1Zejd4eFlZZ1ZfdVB1VUZWM1N5RmtFblU4a1QyTUJuNEU0Y1AzbzlSaVJLV1dTQWQzVHRvWXF4em9WVDVzY1MtMzk2LXRZVy1sakpQRlF6UDE2TXdGcXRNOFpBeHdlb2taSlQtbnF2UEVLcC1udXNPN0JYdEl3bXhkdWlwbldXeE1QVjB4MktMdzVYYVbSAaIBQVVfeXFMT2lKNHhYNHJHR3pmRG5mSzVocHZWM181ZTJUd1BzRDAxSUd5UzFDS2xQdlBfRjRzUU9YNHF3NGRFZzR2bGlYbFF2dU1Pc3c5NEhhREktOFltNU9vT2RXcHltd1pwRXRQamltY2dqQ1lrcHdlcjJFWEQ2VVR4cjlsZVFNbkdWNGxhc0Q1eHhMQm9XdVYxSk9rRkhCeVFyVWRaTG9B?oc=5",
-            "published_at": "2026-12-25 06:44:14 KST"
+            "title": "How Infostealer Credentials Fuel ARTEX Attacks - InfoStealers",
+            "title_ko": "인포스틸러 자격 증명, ARTEX 공격 부추겨",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1pHRGNnVmtVMG00cTBYM3lRWXJUdUxXWGRyNXhyNkp5TVdwY0pleTU2aFR0WHBiaVdUd29lSGNkczZEQThQcG1tQVMwcjVhQXhBb1ZRWWVocXJGaDRzR0pCcWFFRnZuQUplREVyWHZTd24xeks4LUFFelB5Ml9hZC1qZHFNZFFRZXBQVw?oc=5",
+            "published_at": "2026-12-25 22:43:21 KST"
+          },
+          {
+            "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street - The Motley Fool",
+            "title_ko": "월가 분석가, 2027년 전 매수할 만한 50% 이상 상승 여력 주식 4개",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWZfZDVQNUJRal8wb2wzbWFHSzN6dldXaEwyaExEcUJZenRWTURYd21MTmdIUkxTN0VLMmNyZlp6dk5UY2h1dVZBbnhaVXVzSUVhaXVxNGVjVG9ybnBRRVNROWhOOElfNktHSzkwME1Fb05tbk93Wm1kQWVmZUZLVHVzd0tUbWlOQVlwUHVrUUJDQkNwMUkxcE1n?oc=5",
+            "published_at": "2026-12-25 19:12:01 KST"
           }
         ]
       },
       {
-        "name": "Aviation",
-        "reason": "델타, 아메리칸 에어라인 등 항공사들의 운항 및 실적 관련 소식이 주목받았습니다 (총 4건)",
+        "name": "반도체",
+        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 3건)",
         "us_news_refs": [
-          3,
-          22,
-          35
+          9,
+          15,
+          31
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Delta flight bound for Anchorage returns to MSP following engine issue - 5 EYEWITNESS NEWS",
-            "title_ko": "델타항공, 엔진 문제로 앵커리지행 항공기 회항 - 5 EYEWITNESS NEWS",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckVwajYwbUx2dUd2TGxoVy1OQ0FVRnRJQUhtamNqV3p0ZHFVOWtNNXlNRTJPcWhqNHNzOVZxVk44Z2pYMC1iY0FsY1k5QVExQUJoODdBb29RUEt1VzRxcU5zVkplZkhhZmgtMmNNUWlueVpja2RVOGJsQzR5TkRqb2ZzUjUxVHhVcjJvbmpHOF9hNjJHSVQtUWJHUjh5NFZYcm42d21fTFNNV1U?oc=5",
-            "published_at": "2026-12-26 03:41:56 KST"
+            "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’ - Gizmodo",
+            "title_ko": "트럼프, 칩 수출법안 서명 시사. 중국은 '대응책' 경고",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5",
+            "published_at": "2026-12-26 11:01:43 KST"
           },
           {
-            "title": "American Airlines Pilot Was Offered An Empty Row Away From A Screaming Toddler — He Stayed To Hold Her Baby Brother Instead - View from the Wing",
-            "title_ko": "아메리칸항공 조종사, 울고 있는 아기 옆 빈 좌석 제안받았으나 — 대신 아기 형제 안아주기로 - View from the Wing",
-            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbVFQbWhLMkxmQkIwSlZXdXJtdVJnTnRlTlpnTXdZVkwyLWVKaWU5aWhKNjVBNUM5LWhjNTAzN0g2dklvelVNVnd6T2NvdGFiM2tpUUVZc2VNeElnU2lPek1mcmJGcE1La0Jrak90bXl5NVVib19wUEhEZTJQWW1WUmNzazl5cDZvSU5IOUFBdTF6M2l5SnVoLTVBUllkUGNBRWZCMDB6bmhYM2RXVnRnWjZhTnViYkJqOXZfRmZNR2NNalRqWURuMTBsQWZTcVR5aWlwYzJwbE9WcVlva0MxMWtVNlc?oc=5",
-            "published_at": "2026-12-26 00:04:18 KST"
+            "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times",
+            "title_ko": "미국 칩 단속, 중국과의 AI 경쟁 시간 벌어줄 수도",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
+            "published_at": "2026-12-26 05:18:50 KST"
           },
           {
-            "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
-            "title_ko": "유나이티드항공 부기장, 비행 중 ‘기능 불능’ 상태; 승무원 덴버 착륙 지원 - Fox Business",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3dqUWdCNk9xd29CQnk0bzZTdUM3Ym9rUExab21GWV84Q1hIb0Jkc0hockk0TUw3YzU4R2RJbmhxbGduWmFXSXpiUW9qbDlMcVdaS3pESXRFUmtjSlJha21jWlBWS2FOZHIwMUVoczA1YmNzRDlVWmkwZlczdDRHQ2laWTYwcGNTX3EtVnRGQ2xBRGNINEhjc29KaTJ3eDZy0gGmAUFVX3lxTE1ROE1TeTd0WjJ5a0twMWFMckFUdjhaZENPanUtOUlPem1obzRCR3RQWFVkdm01OE04S1JpQUV4dkJoSllVc2toT3NWUzVoUGlGdFNKSWZ1UHVBYWY0QXllbFA2cEQ5Z2dnTXMtaTE1b1FRcmZ3THBMT3B0ZnVYMXNfSHpjUXJNZ1labldFeUotakdIQ3VxbzE5OUxSLXpaZEpHWWtWTmc?oc=5",
-            "published_at": "2026-12-25 14:00:58 KST"
+            "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street - The Motley Fool",
+            "title_ko": "월가 분석가, 2027년 전 매수할 만한 50% 이상 상승 여력 주식 4개",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWZfZDVQNUJRal8wb2wzbWFHSzN6dldXaEwyaExEcUJZenRWTURYd21MTmdIUkxTN0VLMmNyZlp6dk5UY2h1dVZBbnhaVXVzSUVhaXVxNGVjVG9ybnBRRVNROWhOOElfNktHSzkwME1Fb05tbk93Wm1kQWVmZUZLVHVzd0tUbWlOQVlwUHVrUUJDQkNwMUkxcE1n?oc=5",
+            "published_at": "2026-12-25 19:12:01 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "American Airlines",
-        "reason": "아메리칸 에어라인의 운항 및 실적 관련 소식이 언급되었습니다 (총 2건)",
+        "name": "Nvidia",
+        "reason": "AI 칩 수요와 빅테크 실적 발표 모멘텀이 주가에 반영됨 (총 2건)",
         "us_news_refs": [
-          22,
-          35
+          10,
+          15,
+          27,
+          31,
+          33
         ],
-        "_weak_signal": true,
         "related_news": [
           {
-            "title": "American Airlines Pilot Was Offered An Empty Row Away From A Screaming Toddler — He Stayed To Hold Her Baby Brother Instead - View from the Wing",
-            "title_ko": "아메리칸항공 조종사, 울고 있는 아기 옆 빈 좌석 제안받았으나 — 대신 아기 형제 안아주기로 - View from the Wing",
-            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbVFQbWhLMkxmQkIwSlZXdXJtdVJnTnRlTlpnTXdZVkwyLWVKaWU5aWhKNjVBNUM5LWhjNTAzN0g2dklvelVNVnd6T2NvdGFiM2tpUUVZc2VNeElnU2lPek1mcmJGcE1La0Jrak90bXl5NVVib19wUEhEZTJQWW1WUmNzazl5cDZvSU5IOUFBdTF6M2l5SnVoLTVBUllkUGNBRWZCMDB6bmhYM2RXVnRnWjZhTnViYkJqOXZfRmZNR2NNalRqWURuMTBsQWZTcVR5aWlwYzJwbE9WcVlva0MxMWtVNlc?oc=5",
-            "published_at": "2026-12-26 00:04:18 KST"
+            "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 - The Motley Fool",
+            "title_ko": "월가 최고 낙관론자 예측대로라면 Nvidia는 2027년 말 8.4조 달러 기업",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNDJaXzBxT0hndmJWdWVIWU1FUmZxRUZyNW1mcVRrZVhaNHZwLXVqenZIQWR3NFJ6cVUzUmZqZVNhYlB1bm9LTnBvaUpPVzBETXViRXhIT1JldHdidGwwRy1fUUU2aEZUZnR6b3NZSjJvekI3eWREaXVTTnhiZlhmZlFtQ0xCUUg4cEp2Zk5qQzBPb1drS3p6N3JqbzlzZ09reGxNY2R3dXQzTDByc1NNTW1LeTNLNDVselZ6LXNXbFdsNGo3U3hwRlNrTlF1WkhCNF9yb09YVTBzbzlDdW1V?oc=5",
+            "published_at": "2026-12-26 10:00:00 KST"
           },
           {
-            "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
-            "title_ko": "유나이티드항공 부기장, 비행 중 ‘기능 불능’ 상태; 승무원 덴버 착륙 지원 - Fox Business",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3dqUWdCNk9xd29CQnk0bzZTdUM3Ym9rUExab21GWV84Q1hIb0Jkc0hockk0TUw3YzU4R2RJbmhxbGduWmFXSXpiUW9qbDlMcVdaS3pESXRFUmtjSlJha21jWlBWS2FOZHIwMUVoczA1YmNzRDlVWmkwZlczdDRHQ2laWTYwcGNTX3EtVnRGQ2xBRGNINEhjc29KaTJ3eDZy0gGmAUFVX3lxTE1ROE1TeTd0WjJ5a0twMWFMckFUdjhaZENPanUtOUlPem1obzRCR3RQWFVkdm01OE04S1JpQUV4dkJoSllVc2toT3NWUzVoUGlGdFNKSWZ1UHVBYWY0QXllbFA2cEQ5Z2dnTXMtaTE1b1FRcmZ3THBMT3B0ZnVYMXNfSHpjUXJNZ1labldFeUotakdIQ3VxbzE5OUxSLXpaZEpHWWtWTmc?oc=5",
-            "published_at": "2026-12-25 14:00:58 KST"
+            "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times",
+            "title_ko": "미국 칩 단속, 중국과의 AI 경쟁 시간 벌어줄 수도",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5",
+            "published_at": "2026-12-26 05:18:50 KST"
+          },
+          {
+            "title": "Jensen Huang and the dark side of the founder myth - The Verge",
+            "title_ko": "젠슨 황과 창업자 신화의 어두운 면",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN25jeE5BY1NJWE1tcmItV1lyd1lVcTBVdWVpMGRMMkF4dWhKcXBhWDVVSmJ3OTRrZldack0zaTBkYmJmeEdPbTF6RDZkWl9BcmhsYVQ0ay1STDVWYkl4LTF0bVowS2pud3IxRHhmUGNxZElJNjF0X2dTSHdHT01GU2g4R3gtcDNlRDdDOVZ3?oc=5",
+            "published_at": "2026-12-25 21:00:00 KST"
+          },
+          {
+            "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street - The Motley Fool",
+            "title_ko": "월가 분석가, 2027년 전 매수할 만한 50% 이상 상승 여력 주식 4개",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaWZfZDVQNUJRal8wb2wzbWFHSzN6dldXaEwyaExEcUJZenRWTURYd21MTmdIUkxTN0VLMmNyZlp6dk5UY2h1dVZBbnhaVXVzSUVhaXVxNGVjVG9ybnBRRVNROWhOOElfNktHSzkwME1Fb05tbk93Wm1kQWVmZUZLVHVzd0tUbWlOQVlwUHVrUUJDQkNwMUkxcE1n?oc=5",
+            "published_at": "2026-12-25 19:12:01 KST"
+          },
+          {
+            "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell - The Motley Fool",
+            "title_ko": "2027년 전 매수할 '매그니피센트 7' 주식 1개, 매도할 주식 1개",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjhoMFRRU1JuMGpjRmg1YlJpODhYNGU0T25ob1NxcXkwSzdRNXhvSFBGeXRxSVQtdmdCR3pqRE8tRFE3cERtLVp0ZGxfLThyWlJnclhXcDZWV1JLZlFUakw3OEJ4X1FfYVA5aHdpb3AwX18yaFZabTZtNU9BSW9vX1EtaTVDUU92dEVVS290ZHVpMmZoWjdQc0w3V2M?oc=5",
+            "published_at": "2026-12-25 18:10:02 KST"
           }
         ]
       }
@@ -120,11 +147,11 @@
       {
         "name": "AI",
         "freq": 1,
-        "summary": "AI 기술 발전으로 인한 해킹 공포가 부각되며, 이에 대한 대비책으로 아날로그 방식의 중요성이 다시 언급되었습니다. 이는 과거에 주목받지 못했던 주식의 부활 가능성을 시사하는 내용으로 다루어졌습니다.",
+        "summary": "AI 기술의 발전으로 인한 해킹 위협이 부각되며, 이에 대한 대응으로 아날로그 방식의 중요성이 다시 언급되었습니다. 이는 과거에 주목받지 못했던 주식의 부활 가능성을 시사합니다.",
         "refs": [
           10
         ],
-        "reason": "AI 기술 발전으로 인한 해킹 공포가 부각되며, 이에 대한 대비책으로 아날로그 방식의 중요성이 다시 언급되었습니다. 이는 과거에 주목받지 못했던 주식의 부활 가능성을 시사하는 내용으로 다루어졌습니다.",
+        "reason": "AI 기술의 발전으로 인한 해킹 위협이 부각되며, 이에 대한 대응으로 아날로그 방식의 중요성이 다시 언급되었습니다. 이는 과거에 주목받지 못했던 주식의 부활 가능성을 시사합니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -136,58 +163,82 @@
         ]
       },
       {
-        "name": "미디어/방송",
+        "name": "반도체",
         "freq": 1,
-        "summary": "영국 BBC의 재정 위기 상황과 이를 해결하기 위한 수신료 의무화 방안에 대한 논의가 있었습니다. BBC를 살리기 위한 다양한 입장과 의견들이 제시되었습니다.",
+        "summary": "삼성전자와 SK하이닉스에 대한 투자 시점에 대한 경고가 있었습니다. 현재 시점에서 '물타기' 투자는 계좌에 큰 손실을 초래할 수 있다는 분석이 제시되었습니다.",
         "refs": [
-          8
+          3
         ],
-        "reason": "영국 BBC의 재정 위기 상황과 이를 해결하기 위한 수신료 의무화 방안에 대한 논의가 있었습니다. BBC를 살리기 위한 다양한 입장과 의견들이 제시되었습니다.",
+        "reason": "삼성전자와 SK하이닉스에 대한 투자 시점에 대한 경고가 있었습니다. 현재 시점에서 '물타기' 투자는 계좌에 큰 손실을 초래할 수 있다는 분석이 제시되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
-            "url": "https://www.youtube.com/watch?v=k2h-JQkMhjQ",
-            "channel_name": "슈카월드",
-            "published_at": "2026-12-24 19:46:20 KST"
+            "title": "삼성전자, SK하이닉스 지금 물타지마세요, 잘못하면 계좌 완전 털릴 겁니다 (김학주 교수)",
+            "url": "https://www.youtube.com/watch?v=EyXTb-3GzwI",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-26 18:00:06 KST"
           }
         ]
       },
       {
-        "name": "유통/백화점",
-        "freq": 1,
-        "summary": "국내 백화점 업계의 선두 주자인 신세계의 경쟁력 대비 낮은 주가 수준에 대한 분석이 있었습니다. 일본의 주가 부양 성공 사례를 언급하며 비교 분석했습니다.",
+        "name": "아프리카 투자",
+        "freq": 2,
+        "summary": "중국이 아프리카에 투자하는 행태와 아프리카에서 벌어지는 충격적인 상황에 대한 분석이 있었습니다. 테러 단체를 더 신뢰하는 현상이 언급되었습니다.",
         "refs": [
-          9
+          5,
+          6
         ],
-        "reason": "국내 백화점 업계의 선두 주자인 신세계의 경쟁력 대비 낮은 주가 수준에 대한 분석이 있었습니다. 일본의 주가 부양 성공 사례를 언급하며 비교 분석했습니다.",
-        "_weak_signal": true,
+        "reason": "중국이 아프리카에 투자하는 행태와 아프리카에서 벌어지는 충격적인 상황에 대한 분석이 있었습니다. 테러 단체를 더 신뢰하는 현상이 언급되었습니다.",
         "related_videos": [
           {
-            "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
-            "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
-            "channel_name": "슈카월드",
-            "published_at": "2026-12-23 19:08:50 KST"
+            "title": "중국은 역시... 투자 한다더니 아프리카에 한 짓 | 김성수 한양대학교 정치외교학과 교수 1부 [아프리카 익스프레스]",
+            "url": "https://www.youtube.com/watch?v=Y2iChhLOoI0",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-26 15:00:35 KST"
+          },
+          {
+            "title": "\"테러단체를 더 믿는다\" 지금 아프리카에서 벌어지는 충격적인 일 | 김성수 한양대학교 정치외교학과 교수 1부 [아프리카 익스프레스]",
+            "url": "https://www.youtube.com/watch?v=aPjyM-g7ADI",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-26 13:00:15 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "신세계",
+        "name": "삼성전자",
         "freq": 1,
-        "summary": "국내 백화점 업계의 선두 주자로 언급되었으며, 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 상황에 대한 분석이 이루어졌습니다.",
+        "summary": "삼성전자에 대한 투자 시점에 대한 경고가 있었습니다. 현재 시점에서 '물타기' 투자는 계좌에 큰 손실을 초래할 수 있다는 분석이 제시되었습니다.",
         "refs": [
-          9
+          3
         ],
-        "reason": "국내 백화점 업계의 선두 주자로 언급되었으며, 우수한 경쟁력에도 불구하고 주가가 역사적 저점 수준에 가까운 상황에 대한 분석이 이루어졌습니다.",
+        "reason": "삼성전자에 대한 투자 시점에 대한 경고가 있었습니다. 현재 시점에서 '물타기' 투자는 계좌에 큰 손실을 초래할 수 있다는 분석이 제시되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
-            "url": "https://www.youtube.com/watch?v=WLwaBQmWTgI",
-            "channel_name": "슈카월드",
-            "published_at": "2026-12-23 19:08:50 KST"
+            "title": "삼성전자, SK하이닉스 지금 물타지마세요, 잘못하면 계좌 완전 털릴 겁니다 (김학주 교수)",
+            "url": "https://www.youtube.com/watch?v=EyXTb-3GzwI",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-26 18:00:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 1,
+        "summary": "SK하이닉스에 대한 투자 시점에 대한 경고가 있었습니다. 현재 시점에서 '물타기' 투자는 계좌에 큰 손실을 초래할 수 있다는 분석이 제시되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "SK하이닉스에 대한 투자 시점에 대한 경고가 있었습니다. 현재 시점에서 '물타기' 투자는 계좌에 큰 손실을 초래할 수 있다는 분석이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 지금 물타지마세요, 잘못하면 계좌 완전 털릴 겁니다 (김학주 교수)",
+            "url": "https://www.youtube.com/watch?v=EyXTb-3GzwI",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-26 18:00:06 KST"
           }
         ]
       }
@@ -198,64 +249,64 @@
     "us": {
       "stocks": [
         {
-          "name": "OpenAI",
+          "name": "Nvidia",
           "freq": 2
         },
         {
           "name": "Ford",
-          "freq": 3
-        },
-        {
-          "name": "SpaceX",
           "freq": 2
         },
         {
-          "name": "Nvidia",
+          "name": "Tesla",
+          "freq": 2
+        },
+        {
+          "name": "SpaceX",
+          "freq": 1
+        },
+        {
+          "name": "Micron",
+          "freq": 2
+        },
+        {
+          "name": "OpenAI",
+          "freq": 1
+        },
+        {
+          "name": "United Airlines",
+          "freq": 1
+        },
+        {
+          "name": "Humanoid",
+          "freq": 1
+        },
+        {
+          "name": "Morgan Stanley",
+          "freq": 1
+        },
+        {
+          "name": "Broadcom",
+          "freq": 1
+        },
+        {
+          "name": "Ferrari",
+          "freq": 1
+        },
+        {
+          "name": "SoftBank",
           "freq": 1
         },
         {
           "name": "Delta",
-          "freq": 3
-        },
-        {
-          "name": "Trump Media",
-          "freq": 2
-        },
-        {
-          "name": "Pathmark",
-          "freq": 2
-        },
-        {
-          "name": "American Airlines",
-          "freq": 2
-        },
-        {
-          "name": "United",
-          "freq": 2
-        },
-        {
-          "name": "Orlando Health",
-          "freq": 2
-        },
-        {
-          "name": "SoftBank",
-          "freq": 2
-        },
-        {
-          "name": "Coinbase",
           "freq": 1
         },
         {
-          "name": "Nexi",
+          "name": "Citi",
           "freq": 1
         },
         {
-          "name": "Apple",
-          "freq": 0
-        },
-        {
-          "name": "Microsoft",
-          "freq": 0
+          "name": "Japan Airlines",
+          "freq": 1
         }
       ],
       "sectors": [
@@ -264,59 +315,59 @@
           "freq": 2
         },
         {
-          "name": "Automotive",
-          "freq": 4
-        },
-        {
-          "name": "Cybersecurity",
-          "freq": 4
-        },
-        {
-          "name": "Aviation",
-          "freq": 4
-        },
-        {
           "name": "반도체",
           "freq": 1
         },
         {
-          "name": "Fast Food",
+          "name": "다이아몬드",
           "freq": 2
         },
         {
-          "name": "Restaurants",
+          "name": "Energy",
           "freq": 2
         },
         {
-          "name": "Cryptocurrency",
-          "freq": 2
+          "name": "자동차",
+          "freq": 1
         },
         {
-          "name": "Retail",
-          "freq": 2
+          "name": "항공",
+          "freq": 1
         },
         {
-          "name": "Financial Services",
-          "freq": 2
+          "name": "로봇",
+          "freq": 1
         },
         {
-          "name": "Diamonds",
+          "name": "사이버 보안",
+          "freq": 1
+        },
+        {
+          "name": "금",
+          "freq": 1
+        },
+        {
+          "name": "천연가스",
+          "freq": 1
+        },
+        {
+          "name": "항공우주",
+          "freq": 1
+        },
+        {
+          "name": "식품",
+          "freq": 1
+        },
+        {
+          "name": "음악",
+          "freq": 1
+        },
+        {
+          "name": "채굴",
           "freq": 1
         },
         {
           "name": "Healthcare",
-          "freq": 1
-        },
-        {
-          "name": "Data Centers",
-          "freq": 1
-        },
-        {
-          "name": "방산",
-          "freq": 1
-        },
-        {
-          "name": "Oil & Gas",
           "freq": 1
         }
       ]
@@ -324,62 +375,74 @@
     "kr": {
       "stocks": [
         {
-          "name": "삼성전자",
+          "name": "SOOP",
           "freq": 1
         },
         {
-          "name": "SK하이닉스",
+          "name": "상상인증권",
           "freq": 1
         },
         {
-          "name": "DL이앤씨",
-          "freq": 2
-        },
-        {
-          "name": "현대자동차",
-          "freq": 2
-        },
-        {
-          "name": "대한항공",
+          "name": "정관장",
           "freq": 1
         },
         {
-          "name": "해태제과",
+          "name": "한국전력",
           "freq": 1
         },
         {
-          "name": "탑텐",
+          "name": "현대캐피탈",
           "freq": 1
         },
         {
-          "name": "레고",
+          "name": "아시아나항공",
           "freq": 1
         },
         {
-          "name": "네이버클라우드",
+          "name": "DB",
           "freq": 1
         },
         {
-          "name": "혼다코리아",
+          "name": "KB",
+          "freq": 1
+        },
+        {
+          "name": "하나은행",
+          "freq": 1
+        },
+        {
+          "name": "우리은행",
+          "freq": 1
+        },
+        {
+          "name": "KT",
+          "freq": 1
+        },
+        {
+          "name": "KCC",
+          "freq": 1
+        },
+        {
+          "name": "연세의료원",
+          "freq": 1
+        },
+        {
+          "name": "코리아헤럴드",
+          "freq": 1
+        },
+        {
+          "name": "예금보험공사",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "반도체",
-          "freq": 2
-        },
-        {
           "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "겨울 축제",
           "freq": 2
-        },
-        {
-          "name": "식음료",
-          "freq": 3
-        },
-        {
-          "name": "사이버 보안",
-          "freq": 3
         },
         {
           "name": "항공",
@@ -387,42 +450,50 @@
         },
         {
           "name": "건설",
-          "freq": 2
-        },
-        {
-          "name": "부동산",
-          "freq": 2
-        },
-        {
-          "name": "유통",
-          "freq": 2
-        },
-        {
-          "name": "제약/바이오",
-          "freq": 2
-        },
-        {
-          "name": "자동차",
-          "freq": 2
+          "freq": 1
         },
         {
           "name": "금융",
-          "freq": 2
-        },
-        {
-          "name": "골프",
           "freq": 1
         },
         {
-          "name": "신용평가",
+          "name": "교육",
           "freq": 1
         },
         {
-          "name": "의류",
+          "name": "농구",
           "freq": 1
         },
         {
-          "name": "방산",
+          "name": "배구",
+          "freq": 1
+        },
+        {
+          "name": "안전",
+          "freq": 1
+        },
+        {
+          "name": "연예",
+          "freq": 1
+        },
+        {
+          "name": "여행",
+          "freq": 1
+        },
+        {
+          "name": "유통",
+          "freq": 1
+        },
+        {
+          "name": "음식료",
+          "freq": 1
+        },
+        {
+          "name": "의료",
+          "freq": 1
+        },
+        {
+          "name": "인터넷 방송",
           "freq": 1
         }
       ]
