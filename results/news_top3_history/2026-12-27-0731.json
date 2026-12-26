@@ -1,0 +1,602 @@
+{
+  "generated_at": "2026-12-27 07:31 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 관련 기술 발전 및 기업들의 AI 칩 수요 강세가 지속적으로 주목받고 있습니다 (총 10건).",
+        "us_news_refs": [
+          2,
+          5,
+          11,
+          13,
+          15,
+          20,
+          28,
+          29,
+          41,
+          43
+        ],
+        "related_news": [
+          {
+            "title": "Study finds AI chatbots abandon safe medical advice when users push back - TechCrunch",
+            "title_ko": "AI 챗봇, 사용자 압박 시 안전한 의료 조언 포기 연구 결과",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
+            "published_at": "2026-12-27 03:25:12 KST"
+          },
+          {
+            "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+            "title_ko": "중국 실험실 다이아몬드 붐, 수요 감소로 글로벌 산업 압박",
+            "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+            "published_at": "2026-12-27 05:48:22 KST"
+          },
+          {
+            "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+            "title_ko": "“이것 때문에 밤에 잠 못 이룬다”: 악성 AI가 내 계좌와 전 재산을 털까?",
+            "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+            "published_at": "2026-12-27 03:45:00 KST"
+          },
+          {
+            "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+            "title_ko": "35년 친구, 타인 주택/모기지에 집착. 우정 끝내야 하나?",
+            "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+            "published_at": "2026-12-27 03:30:00 KST"
+          },
+          {
+            "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+            "title_ko": "“스트레스 심하다”: 아내 45만 달러 주택 구매 원해. 3자녀, 현금 8만 달러.",
+            "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+            "published_at": "2026-12-27 03:12:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "소매",
+        "reason": "소매 업종에서 주요 기업들의 실적 및 소비자 동향 관련 뉴스가 다수 언급되었습니다 (총 3건).",
+        "us_news_refs": [
+          32,
+          37,
+          39
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Costco’s $489 million windfall is showing up in shopping carts - TheStreet",
+            "title_ko": "Costco 4억 8,900만 달러 예상외 수익, 쇼핑 카트에 반영",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWpuRTVxYnZKY1V5Zy1Fdjh3U1pMdXZheFZBdnVaTGdaMEhRMXBYbmlra3c2WDJxd0JWZTJyMWtOVWt4MUlFakJscUZ5ZzNtOEpTTTAwY1NiWTJmM0lZOEM0MXJYLVBuY2JoUnNRenBBLTB5Nlc2d3ZxdWFyVFRyZ2tKTElwczNER3hPajZkc21IVUtwbEZxUkpTREc?oc=5",
+            "published_at": "2026-12-26 20:33:00 KST"
+          },
+          {
+            "title": "Amazon’s After-Christmas Deals Start at Just 34 Cents Apiece — Save on KitchenAid, Lodge, Rubbermaid, and More - Allrecipes",
+            "title_ko": "아마존 연말연시 세일, 34센트부터 시작. KitchenAid, Lodge 등 할인",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYm5kd2RzQXUxZTZIUW1HQ1I3eUV0U2R1WlBhWlRraE1xNENlZndLSXNfdC1QNWVmaXRVQWI5ZGJQVUNkdHd6eFNoa1JtSkF2T1RaYTAzTl93cndlNU1UdUY2U1F3ZkcyV1F1RzFHS0syWU5FR1FtTENqeHZNNVBRbUV4dWc4YU1zY3c?oc=5",
+            "published_at": "2026-12-26 18:30:00 KST"
+          },
+          {
+            "title": "Retailers are closing out 2026 with big price cuts — here's what's worth buying - Fox News",
+            "title_ko": "소매업체, 2026년 대폭 할인 종료. 구매 가치 있는 품목은?",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ldlN3UjZtMVI4LW4xbDc5N3FPdmFNQThCZktjc2hXbHBxUkZFT0x3QlBRbUZwVVFUYXRKLWxtTS1lVU9oUUtTSXdKVGt5RVRjaGlENXN3TUNsWjg?oc=5",
+            "published_at": "2026-12-26 18:00:24 KST"
+          }
+        ]
+      },
+      {
+        "name": "금융",
+        "reason": "금융 섹터 내 주요 기업들의 활동 및 시장 동향에 대한 보도가 있었습니다 (총 3건).",
+        "us_news_refs": [
+          22,
+          31,
+          40
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "JPMorgan Wouldn't Pay a Widow the $331 a Month From Her Late Husband's Pension. She Fought for 13 Years. Then Two Strangers Read About Her and Sent a Check for the Whole $53,000 - 24/7 Wall St.",
+            "title_ko": "JPMorgan, 미망인에게 월 331달러 연금 미지급. 13년 투쟁 후 2인 도움으로 5만 3천 달러 지급",
+            "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQTFh3aFlocU1kd0toQ3Q3VXROVGJlMVFVS0F3WURtb002TFh2Wldhc3ZfM2o1RWE0N2JFcmxVUzYzV0xRSVh5dVFMcGUyTnZOdk40TjRFMkk0dHdrQUF6Rl9XcjA4YnhEMWpXaFJNdm1Tak1WSGtaZ2NBd0VBVGZ1alEtUzA0ZW9JQXVRMnVNZmIwUTkyQkxSOE1JRDRqT1huV3hUcXhRUUwyQ2kxZ09oT0QxdkN3eGJ0Q1gtenN3b0Y5MjJHSTR3bDduNXI3dmpQQVVVM2huRHF5aDJvNWNQVlEzZ1ZyZ3JianAzVTZJaWpRS3R3LUZFUEYzdWk2dnFya0F6MDNEbkp2eGdtZmozN1FWeFRFeGdEelJibzE0Y183LVhIWTctb2tFT3V5THBtMVZOVTZNVHIybkFDVWFyMjZCSQ?oc=5",
+            "published_at": "2026-12-26 23:08:00 KST"
+          },
+          {
+            "title": "The identity thief may be after your 401(k), not your credit card - Fox News",
+            "title_ko": "신원 도용범, 신용카드 아닌 401(k) 노린다",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSURiZ1pJUEhleFJsRDRua0xzLXRrZUxUcy1uRDMzUFVwd1Zfa1lhMDliY1EtQnBkcTlkWWQ0eHFZVU9McnhydC1NT0lLWmZzYzhMeGVQaG4xRGMzY0tvX05iUFVuS211MldkTFl4SEhPSHRrYjg1REdxbmtIcDNPSG9Eb3o1OHg4cWtDc9IBkgFBVV95cUxQYV9iYXBxbUJnNTRnb2NHdmdqUWV4cm90aVlPdTRTbWw0allwd1duQVVTUmNXQ195Q0htSUVMRUJydVZmZkJZaGxiRmp4MEpQZXlfVUtWc3l3dEV0aFJJWjJLWWpOdmVLNDQyWUhHVW1SdkZSd1JTSXdnMlludmdudG1mTFJhZjdLNjVsYkhNN2FHdw?oc=5",
+            "published_at": "2026-12-26 20:34:29 KST"
+          },
+          {
+            "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs - The Hacker News",
+            "title_ko": "Nexi 해킹, 약 4만 2천 건 거래 카드 정보 노출, CVV 포함",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TlV2c2x0YzNCZXIzc09UWEFOMVlPX1E3LTlKdGVlclM0NmwzY0R2R2VFMWRmUDE5ck0xVFdmeVBGaWJiSkZUNFFjMzRPdC0wbjY1UWFiVnROVG9adE5JM0FWS0tBRUh6NFo0MU9SbGdEd3pXY2thOVJqNkNldw?oc=5",
+            "published_at": "2026-12-26 17:47:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세와 관련 기술 발전으로 인해 지속적인 주목을 받고 있습니다 (총 1건).",
+        "us_news_refs": [
+          3,
+          48
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now - The Motley Fool",
+            "title_ko": "예측: 지금 3,000달러 Nvidia 투자 시 1년 뒤 가치",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmNWcjBtNEJudHNRX01BSldHTW92a0JKSXFTV1NjMnJJd3FPclJFZEI4akFmRFc4NXBEb3JKM0hkaDNYX2V5a3ZHZzNucl9QXzJpeUZxWHNYYXlYMDM4SVVmRGQ0NzRvVFl4Wk1lQjFVdkxkMVZ0eTVLN04zb29vTW9YOERHUGtQaFJTU1BKRXZrWmhuVW9jV0Flb1JscVpaZXNUNDNLOVpWeUwtZW95RU9QNC1yRFBhSzNRbWt6cGVfZTlOWjFrSVdOeG5BN05IVkFfTWZ3?oc=5",
+            "published_at": "2026-12-27 02:01:01 KST"
+          },
+          {
+            "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’ - Gizmodo",
+            "title_ko": "트럼프, 칩 수출법 서명 약속. 중국은 '맞대응' 경고",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5",
+            "published_at": "2026-12-26 11:01:43 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "국내에서도 AI 기술 발전 및 관련 산업에 대한 관심이 높으며, 다양한 뉴스가 이를 반영하고 있습니다 (총 10건).",
+        "kr_news_refs": [
+          5,
+          13,
+          15,
+          20,
+          42,
+          45,
+          72,
+          91,
+          100
+        ],
+        "related_news": [
+          {
+            "title": "AI 비서가 건 전화, AI가 받는다…목소리 구분해 콜센터 부담↓",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261224144000017",
+            "published_at": "2026-12-27 07:15:00 KST"
+          },
+          {
+            "title": "[신년인터뷰] ⑭ 이철우 \"내년 AI·민생·세계화에 집중…신공항 부지부터 매입\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223147300053",
+            "published_at": "2026-12-27 07:10:36 KST"
+          },
+          {
+            "title": "[신년인터뷰] ⑫ 박수현 충남지사 \"물꼬 튼 202조원 메가프로젝트 속도\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261224110900063",
+            "published_at": "2026-12-27 07:10:32 KST"
+          },
+          {
+            "title": "[신년인터뷰] ⑦ 김상욱 울산시장 \"산업 AI 전환은 산업수도 사명\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261224075800057",
+            "published_at": "2026-12-27 07:10:22 KST"
+          },
+          {
+            "title": "[전남광주 새지도] ④ 교육통합 역량 모아 반도체·AI 지역인재 양성",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223089100054",
+            "published_at": "2026-12-27 07:00:09 KST"
+          }
+        ]
+      },
+      {
+        "name": "항공",
+        "reason": "항공 업계의 회복 및 관련 기업들의 활동에 대한 뉴스가 꾸준히 보도되고 있습니다 (총 3건).",
+        "kr_news_refs": [
+          2,
+          3,
+          10
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "미식축구장만한 공항 라운지…美항공사들 '큰손' 고객 유치 경쟁",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261227006800072",
+            "published_at": "2026-12-27 07:28:45 KST"
+          },
+          {
+            "title": "인천공항 '화물기 정비고' 운영 개시…중정비 거점 육성",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261224117400065",
+            "published_at": "2026-12-27 07:27:00 KST"
+          },
+          {
+            "title": "대한항공, 통합 원년 국내외 브랜드 평가 순위 잇따라 상승",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261223162900003",
+            "published_at": "2026-12-27 07:11:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "reason": "반도체 산업의 주요 기업 동향 및 기술 발전에 대한 뉴스가 언급되었습니다 (총 3건).",
+        "kr_news_refs": [
+          1,
+          45,
+          91
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "“매수 아닌 고배당 예금 가입” … 삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/economy/12242938",
+            "published_at": "2026-12-27 07:30:00 KST"
+          },
+          {
+            "title": "[전남광주 새지도] ① 낙후의 역사 단절…800조 반도체로 산업 대변혁",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261222102700054",
+            "published_at": "2026-12-27 07:00:06 KST"
+          },
+          {
+            "title": "내년 HBM '엔비디아 과반' 깨진다…삼성, 주도권 잡기 승부수",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261226042700003",
+            "published_at": "2026-12-27 06:05:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 1,
+        "summary": "AI 기술 발전으로 인한 해킹 공포가 부각되며, 이에 대한 반작용으로 아날로그 기술 및 관련 주식의 부활 가능성이 언급되었습니다. 혼란스러운 시장 상황에서 AI 관련 기술의 변화가 새로운 투자 기회를 제공할 수 있다는 시각이 제시되었습니다.",
+        "refs": [
+          10
+        ],
+        "reason": "AI 기술 발전으로 인한 해킹 공포가 부각되며, 이에 대한 반작용으로 아날로그 기술 및 관련 주식의 부활 가능성이 언급되었습니다. 혼란스러운 시장 상황에서 AI 관련 기술의 변화가 새로운 투자 기회를 제공할 수 있다는 시각이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
+            "url": "https://www.youtube.com/watch?v=xvRHYoNfc4M",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-22 20:46:16 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 1,
+        "summary": "삼성전자와 SK하이닉스에 대한 투자 전략으로 '물타기'를 신중해야 한다는 의견이 제시되었습니다. 현재 시점에서 잘못된 투자 결정은 계좌에 큰 손실을 초래할 수 있다는 경고가 포함되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "삼성전자와 SK하이닉스에 대한 투자 전략으로 '물타기'를 신중해야 한다는 의견이 제시되었습니다. 현재 시점에서 잘못된 투자 결정은 계좌에 큰 손실을 초래할 수 있다는 경고가 포함되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 지금 물타지마세요, 잘못하면 계좌 완전 털릴 겁니다 (김학주 교수)",
+            "url": "https://www.youtube.com/watch?v=EyXTb-3GzwI",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-26 18:00:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "아프리카 투자",
+        "freq": 2,
+        "summary": "중국이 아프리카에 투자하는 행태와 아프리카에서 벌어지는 충격적인 상황에 대한 분석이 이루어졌습니다. 테러 단체를 더 신뢰하는 현상이 언급되며, 아프리카 지역의 투자 환경에 대한 우려가 제기되었습니다.",
+        "refs": [
+          5,
+          6
+        ],
+        "reason": "중국이 아프리카에 투자하는 행태와 아프리카에서 벌어지는 충격적인 상황에 대한 분석이 이루어졌습니다. 테러 단체를 더 신뢰하는 현상이 언급되며, 아프리카 지역의 투자 환경에 대한 우려가 제기되었습니다.",
+        "related_videos": [
+          {
+            "title": "중국은 역시... 투자 한다더니 아프리카에 한 짓 | 김성수 한양대학교 정치외교학과 교수 1부 [아프리카 익스프레스]",
+            "url": "https://www.youtube.com/watch?v=Y2iChhLOoI0",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-26 15:00:35 KST"
+          },
+          {
+            "title": "\"테러단체를 더 믿는다\" 지금 아프리카에서 벌어지는 충격적인 일 | 김성수 한양대학교 정치외교학과 교수 1부 [아프리카 익스프레스]",
+            "url": "https://www.youtube.com/watch?v=aPjyM-g7ADI",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-26 13:00:15 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 1,
+        "summary": "삼성전자에 대한 투자 전략으로 '물타기'를 신중해야 한다는 의견이 제시되었습니다. 현재 시점에서 잘못된 투자 결정은 계좌에 큰 손실을 초래할 수 있다는 경고가 포함되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "삼성전자에 대한 투자 전략으로 '물타기'를 신중해야 한다는 의견이 제시되었습니다. 현재 시점에서 잘못된 투자 결정은 계좌에 큰 손실을 초래할 수 있다는 경고가 포함되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 지금 물타지마세요, 잘못하면 계좌 완전 털릴 겁니다 (김학주 교수)",
+            "url": "https://www.youtube.com/watch?v=EyXTb-3GzwI",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-26 18:00:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 1,
+        "summary": "SK하이닉스에 대한 투자 전략으로 '물타기'를 신중해야 한다는 의견이 제시되었습니다. 현재 시점에서 잘못된 투자 결정은 계좌에 큰 손실을 초래할 수 있다는 경고가 포함되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "SK하이닉스에 대한 투자 전략으로 '물타기'를 신중해야 한다는 의견이 제시되었습니다. 현재 시점에서 잘못된 투자 결정은 계좌에 큰 손실을 초래할 수 있다는 경고가 포함되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자, SK하이닉스 지금 물타지마세요, 잘못하면 계좌 완전 털릴 겁니다 (김학주 교수)",
+            "url": "https://www.youtube.com/watch?v=EyXTb-3GzwI",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-26 18:00:06 KST"
+          }
+        ]
+      },
+      {
+        "name": "BBC",
+        "freq": 1,
+        "summary": "영국 BBC가 재정적 위기에 처했으며, 세금으로 살려야 한다는 논의가 진행되고 있습니다. 전국민 대상 BBC 수신료 의무화 발표와 함께 BBC의 존립에 대한 여러 입장과 의견이 제시되었습니다.",
+        "refs": [
+          9
+        ],
+        "reason": "영국 BBC가 재정적 위기에 처했으며, 세금으로 살려야 한다는 논의가 진행되고 있습니다. 전국민 대상 BBC 수신료 의무화 발표와 함께 BBC의 존립에 대한 여러 입장과 의견이 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "위기의 영국 BBC , 세금으로 살려야 한다?",
+            "url": "https://www.youtube.com/watch?v=k2h-JQkMhjQ",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-24 19:46:20 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "SpaceX",
+          "freq": 2
+        },
+        {
+          "name": "Tesla",
+          "freq": 2
+        },
+        {
+          "name": "PepsiCo",
+          "freq": 2
+        },
+        {
+          "name": "Costco",
+          "freq": 2
+        },
+        {
+          "name": "Anthropic",
+          "freq": 1
+        },
+        {
+          "name": "Nexi",
+          "freq": 2
+        },
+        {
+          "name": "Walmart",
+          "freq": 2
+        },
+        {
+          "name": "Amazon",
+          "freq": 2
+        },
+        {
+          "name": "Six Flags",
+          "freq": 2
+        },
+        {
+          "name": "Micron",
+          "freq": 1
+        },
+        {
+          "name": "Coca-Cola",
+          "freq": 1
+        },
+        {
+          "name": "JPMorgan",
+          "freq": 1
+        },
+        {
+          "name": "Apple",
+          "freq": 1
+        },
+        {
+          "name": "Rogers Communications",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "항공",
+          "freq": 3
+        },
+        {
+          "name": "소매",
+          "freq": 3
+        },
+        {
+          "name": "금융",
+          "freq": 3
+        },
+        {
+          "name": "다이아몬드",
+          "freq": 2
+        },
+        {
+          "name": "테마파크",
+          "freq": 2
+        },
+        {
+          "name": "Healthcare",
+          "freq": 2
+        },
+        {
+          "name": "개인금융",
+          "freq": 2
+        },
+        {
+          "name": "주택",
+          "freq": 2
+        },
+        {
+          "name": "사이버 보안",
+          "freq": 2
+        },
+        {
+          "name": "음료",
+          "freq": 2
+        },
+        {
+          "name": "여행",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        },
+        {
+          "name": "스포츠",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "삼성전자",
+          "freq": 1
+        },
+        {
+          "name": "SK하이닉스",
+          "freq": 1
+        },
+        {
+          "name": "대한항공",
+          "freq": 1
+        },
+        {
+          "name": "이삭토스트",
+          "freq": 1
+        },
+        {
+          "name": "삼성",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 6
+        },
+        {
+          "name": "항공",
+          "freq": 3
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "부동산",
+          "freq": 2
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "패션",
+          "freq": 2
+        },
+        {
+          "name": "편의점",
+          "freq": 1
+        },
+        {
+          "name": "지방이전",
+          "freq": 1
+        },
+        {
+          "name": "관광",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        },
+        {
+          "name": "철강",
+          "freq": 1
+        },
+        {
+          "name": "식품",
+          "freq": 1
+        },
+        {
+          "name": "의료",
+          "freq": 1
+        },
+        {
+          "name": "IT",
+          "freq": 1
+        },
+        {
+          "name": "물류",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
