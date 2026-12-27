@@ -1,219 +1,113 @@
 {
-  "generated_at": "2026-12-27 20:01 KST",
+  "generated_at": "2026-12-28 07:31 KST",
   "phase": 2,
   "us": {
     "top3_sectors": [
       {
-        "name": "Cybersecurity",
-        "reason": "사이버 보안 솔루션에 대한 지속적인 수요와 관련 기업들의 실적 발표가 주목받고 있습니다. (총 4건)",
+        "name": "은퇴",
+        "reason": "은퇴 관련 논의가 시장에서 주목받으며 관련 섹터에 대한 관심이 증가했습니다 (총 3건)",
         "us_news_refs": [
-          1,
+          2,
           9,
-          16,
-          18,
-          28
+          10
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters",
-            "title_ko": "AI 해킹, 50개 이상 중국 결제 기업 타격",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
-            "published_at": "2026-12-27 14:35:44 KST"
+            "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+            "title_ko": "노후 대비 '영원한 집' 안전하게 만드는 데 3만 5천 달러 지출",
+            "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+            "published_at": "2026-12-28 06:54:00 KST"
           },
           {
-            "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-            "title_ko": "AI 해킹, 50개 이상 중국 결제 기업 타격",
-            "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-            "published_at": "2026-12-27 14:36:19 KST"
+            "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+            "title_ko": "2026년 가장 인기 있었던 Moneyist 칼럼은 Walmart 직원 70대 남성 글",
+            "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+            "published_at": "2026-12-28 02:00:00 KST"
           },
           {
-            "title": "Coinbase Hit as Hackers Take ‘Small Amount’ of Corporate Cash - Yahoo Finance",
-            "title_ko": "코인베이스, 해커들 '소액' 기업 자금 탈취에 타격 - Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVVwN2VubHRXLUdyWmxxY050eUZlWVVRajlpbzZlZDRjNkp4NVhGRXNnelBZZ2Z5aW9kaVJUaEVZaVRuSEQyOE8xanZBT1lGcU1jbG5LeXVBWnQ2ekQ4MmVLSk5FNW5SUjc1bFV1bjg0Rlp1STQxbkoyd05pbGlubEZvTlJ1X2RkbmlXdWFodXRmbEJCSU5ycWIxdHY0aU0?oc=5",
-            "published_at": "2026-12-27 06:42:25 KST"
-          },
-          {
-            "title": "Large Research Publisher Offline Due To Cybersecurity Incident - Forbes",
-            "title_ko": "대형 연구 출판사, 사이버 보안 사고로 오프라인 - Forbes",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNME54S3d5NldDbExaaFg4dEg5UGptay12UjFjRjRvY1B6c3FTcGwzREpWZDRURUxHZzdHT3BXUTBWa0puYVlheGZVdUM2UU1YMlI2a1N1M240SUdHZmlKdnpiaEI1OFZDV2pfQzVyRXFFLVJTdHY2cEZodk9hWFBScWxBOTVWZjN6TDhpY1FxTUpEZWtHMWlScUZLM1RHa0daVXVEUU5nd2tYSTEzNFBnTEtXUGFpUQ?oc=5",
-            "published_at": "2026-12-27 04:13:28 KST"
-          },
-          {
-            "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack - BleepingComputer",
-            "title_ko": "올랜도 헬스, AI 기반 ARTEX 사이버 공격으로 인한 혼란 확인 - BleepingComputer",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlRxdExvdVpZb0M2dGV2YVhlaWFUc0lDR280eVpfbGNYSjFXVzZUV2t0RE1fUEtpNzFOdkNoZmtGMUp3S20tVk9sbEVkMlM1bDV6dVhUYmYxbTVfZEdleTl0c3ZQdUlON0o2LW9fTzdfLU03bGhMcWRQUkctZ1c5M0hqQV84UWVrd21jRTF4blJXYVBXSGdDYWxsQTZYN0lWbkE?oc=5",
-            "published_at": "2026-12-27 01:49:38 KST"
+            "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+            "title_ko": "월 4천 달러 수입, 14만 6천 달러 부채. 69세, 어떻게 벗어날까?",
+            "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+            "published_at": "2026-12-28 01:45:00 KST"
           }
         ]
       },
       {
         "name": "AI",
-        "reason": "AI 칩 수요 증가와 관련 기술 발전이 시장의 관심을 끌고 있으며, AI 기반 서비스 확장이 기대됩니다. (총 3건)",
+        "reason": "AI 기술 발전과 관련 기업들의 성과가 시장의 주요 관심사로 부상했습니다 (총 3건)",
         "us_news_refs": [
-          1,
           3,
-          7,
-          9,
-          15,
-          17,
-          19,
-          28,
-          29,
-          48
-        ],
-        "related_news": [
-          {
-            "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters",
-            "title_ko": "AI 해킹, 50개 이상 중국 결제 기업 타격",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
-            "published_at": "2026-12-27 14:35:44 KST"
-          },
-          {
-            "title": "Bohemiax AI Announces Framework for AI-Assisted Trading and Financial Market Analysis",
-            "title_ko": "Bohemiax AI, AI 기반 거래 및 시장 분석 프레임워크 발표",
-            "url": "https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
-            "published_at": "2026-12-27 19:34:43 KST"
-          },
-          {
-            "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-            "title_ko": "“워렌 버핏 아니다” 250만 달러 부동산 매각 후 월 15만 달러 임대 수입 대체법",
-            "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-            "published_at": "2026-12-27 15:27:00 KST"
-          },
-          {
-            "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-            "title_ko": "AI 해킹, 50개 이상 중국 결제 기업 타격",
-            "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-            "published_at": "2026-12-27 14:36:19 KST"
-          },
-          {
-            "title": "China threatens retaliation over US AI chip export bill - NewsNation",
-            "title_ko": "중국, 미국 AI 칩 수출 법안에 보복 위협 - NewsNation",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-            "published_at": "2026-12-27 06:47:43 KST"
-          }
-        ]
-      },
-      {
-        "name": "반도체",
-        "reason": "AI 반도체 수요 강세와 함께 메모리 시장 회복 기대감이 반영되며 관련 기업들이 주목받고 있습니다. (총 1건)",
-        "us_news_refs": [
-          13,
-          15,
-          36
+          6,
+          16
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
-            "title_ko": "SK하이닉스, 삼성과 경쟁 심화 속 HBM4E 칩 생산 시작 - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
-            "published_at": "2026-12-27 09:42:33 KST"
+            "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+            "title_ko": "Google, 암호화 위험 줄이기 위해 Gemini 안전 기능 출시",
+            "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+            "published_at": "2026-12-28 06:42:39 KST"
           },
           {
-            "title": "China threatens retaliation over US AI chip export bill - NewsNation",
-            "title_ko": "중국, 미국 AI 칩 수출 법안에 보복 위협 - NewsNation",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-            "published_at": "2026-12-27 06:47:43 KST"
+            "title": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+            "title_ko": "San Francisco Tribune, AI 실험에서 생산으로 전환 이끄는 10개 기업 선정",
+            "url": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+            "published_at": "2026-12-28 03:40:28 KST"
           },
           {
-            "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now - MarketWatch",
-            "title_ko": "S&P 500 이익 성장, Nvidia와 Micron 통해 이루어져 - MarketWatch",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5",
-            "published_at": "2026-12-26 22:01:00 KST"
+            "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+            "title_ko": "“이것 때문에 밤에 잠 못 이룬다”: AI가 내 은행 계좌와 전 재산을 훔칠까?",
+            "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+            "published_at": "2026-12-28 00:30:00 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "Tesla",
-        "reason": "전기차 시장에서의 경쟁 심화와 신기술 도입에 대한 논의가 주가에 영향을 미치고 있습니다. (총 3건)",
+        "name": "Alphabet",
+        "reason": "AI 기술 발전과 관련된 Alphabet의 성과가 시장에서 주목받았습니다 (총 2건)",
         "us_news_refs": [
-          22,
-          27
+          3,
+          6
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point - Yahoo Finance",
-            "title_ko": "테슬라, 2027년 전 사이버캡 일반인에게 공개, 약세론자들 논점 상실 - Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkxVRjNwdDVkUFJ1Q3g5b3FOOV9VbjVFOEpFcjN2T3AtOE83TW54MzJRanlyNGNDcGE2anhzQW9NVWtoN3A1ZDR3aEVFOGtrQ0s5T0FSRElHbkpTMUdkcmNxU0J0cWNGd2t1ZF9ra2dYR3lNZlZPWDRVMjZicE01NnBzOGxfMlhzM0RPdWdMQzBpX1NyakFrQmlHRHNYd0E?oc=5",
-            "published_at": "2026-12-27 03:06:48 KST"
+            "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+            "title_ko": "Google, 암호화 위험 줄이기 위해 Gemini 안전 기능 출시",
+            "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+            "published_at": "2026-12-28 06:42:39 KST"
           },
           {
-            "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation - Teslarati",
-            "title_ko": "테슬라 FSD, 그록을 전문 운전사로, 차고 안내 기능 추가 - Teslarati",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaFAzVnBfNWI4NnUyNDh4WUo4UmZnTlJNNnVNa0VtYnVVaTl6Y295LUp5QW1XSURSMVhfWEJjanYwX29xS1Y3R0NTbGlRaUdERDhUUnhJdjJCOWtRQW5RZWFVVVhfWTRDdEd2LTRwWE5QN0R6TXJEUzRJcWZpZ1ZObVpSM25DZw?oc=5",
-            "published_at": "2026-12-27 01:56:39 KST"
+            "title": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+            "title_ko": "San Francisco Tribune, AI 실험에서 생산으로 전환 이끄는 10개 기업 선정",
+            "url": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+            "published_at": "2026-12-28 03:40:28 KST"
           }
         ]
       },
       {
-        "name": "Nvidia",
-        "reason": "AI 칩 수요 강세와 빅테크 기업들의 투자 확대에 힘입어 관련주가 주목받고 있습니다. (총 2건)",
+        "name": "Bank of America",
+        "reason": "금융 섹터 내에서 Bank of America에 대한 뉴스가 언급되었습니다 (총 2건)",
         "us_news_refs": [
-          15,
-          25,
-          36,
-          43
+          8,
+          13
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "China threatens retaliation over US AI chip export bill - NewsNation",
-            "title_ko": "중국, 미국 AI 칩 수출 법안에 보복 위협 - NewsNation",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-            "published_at": "2026-12-27 06:47:43 KST"
+            "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+            "title_ko": "BofA, 미국 인구 통계 변화 가속화에 따른 5가지 시장 기회 제시",
+            "url": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+            "published_at": "2026-12-28 02:34:52 KST"
           },
           {
-            "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now - The Motley Fool",
-            "title_ko": "예측: 지금 3,000달러 Nvidia 투자, 12개월 후 가치 - The Motley Fool",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmNWcjBtNEJudHNRX01BSldHTW92a0JKSXFTV1NjMnJJd3FPclJFZEI4akFmRFc4NXBEb3JKM0hkaDNYX2V5a3ZHZzNucl9QXzJpeUZxWHNYYXlYMDM4SVVmRGQ0NzRvVFl4Wk1lQjFVdkxkMVZ0eTVLN04zb29vTW9YOERHUGtQaFJTU1BKRXZrWmhuVW9jV0Flb1JscVpaZXNUNDNLOVpWeUwtZW95RU9QNC1yRFBhSzNRbWt6cGVfZTlOWjFrSVdOeG5BN05IVkFfTWZ3?oc=5",
-            "published_at": "2026-12-27 02:01:01 KST"
-          },
-          {
-            "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now - MarketWatch",
-            "title_ko": "S&P 500 이익 성장, Nvidia와 Micron 통해 이루어져 - MarketWatch",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5",
-            "published_at": "2026-12-26 22:01:00 KST"
-          },
-          {
-            "title": "Donald Trump Says ‘I Don’t Want to Preside over a Depression’ When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang’s Return - Yahoo Finance",
-            "title_ko": "트럼프, Nvidia CEO 젠슨 황 복귀 지지 관련 '잘못된 말' 질문에 '불황 통치 원치 않아' - Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ3hUbDJRWmdmc08yMVIzYlpJRzhuSUV6LXN6WmNZUkhpZEcyUU9jWmlxdzAzbWh2NXI3SktzWUJ3dFhxWk9aMDNWVDQ1VmJYSEVyQkZvbU14X0hVMnBDaXBOSm0yMWN5YnE0VVhPenNHbVdMSHpmN19TekpZR0x5aDZGS1ZPZmNBOUw0YWloSWhuZw?oc=5",
-            "published_at": "2026-12-26 19:45:05 KST"
-          }
-        ]
-      },
-      {
-        "name": "Amazon",
-        "reason": "클라우드 서비스 성장과 전자상거래 시장에서의 입지 강화가 긍정적인 영향을 미치고 있습니다. (총 2건)",
-        "us_news_refs": [
-          33,
-          42,
-          46
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "It Turns Out That Amazon Dropped “Artificial” Because It Didn’t Want to Trash Its Business Partners at OpenAI - Futurism",
-            "title_ko": "아마존, OpenAI 사업 파트너 망치기 싫어 '인공' 삭제 - Futurism",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHlxR09DSFpBNENENkNyM1NhQVl4Z1VNUXJhbGJFYVpZbUdxT3JscDMxVzhOeFhqc29XbTB4OE1JT0xtWGtZMFMzT1JnSFZTUW5UUlVDRTQzSjZlRkRCTVVzc05xdzhZMlpBZnlySFVMMTRCN3hxQmFFMkhhc18zWGdkT1liS2hodnNFZ2hUM2hhZXA5WXJLUlhkRUp1RnYzdjZV?oc=5",
-            "published_at": "2026-12-26 23:50:00 KST"
-          },
-          {
-            "title": "Amazon, Nordstrom, Brooklinen, Oh My: These After Christmas Deals Are 50% Off Or More - HuffPost",
-            "title_ko": "아마존, 노드스트롬, 브룩리넨 등: 크리스마스 후 딜 50% 이상 할인 - HuffPost",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2hVa21LYVA2VVBDOC1BSjZ5NkpHMWJSbFBFS0YzVWVVVjQ4MXhGR3EzS25wWTJJMmpwWTk4VFpXMXI2b1Y4VEpPaE1BT0hWOXZHcTBGVW5qLUE2SG92Um80TnAwUHpLMEpHaTczWlBsNVZya0txSnkwS0FLUFFrYWhvVXc1ai1CYTlSM3RReHlhRDUzUnZMMjRpekY3aU56WEwza3RqNXZtUmtW0gGyAUFVX3lxTFBWdV94SlBxQXBEVTdaV3k0RnNSZktIbWk2ekRNRDNBZlo3cUZyalRYcXdpaThTWkFscUpsOGUtWTVjcTlyMUh2S0pkcUVQV0d6V3VOUHRpSkpqV0NJWUNqeDdwR1k2cDBsTVZRNzdnVmdzWVpEaEg3MkpVMUcySE9KRkZCMmwyVWJzeUxURGxuQkEybkZIdk5UeVlFZ2dCNlpnaFBDczZhRmZOVHRfYVBfNXc?oc=5",
-            "published_at": "2026-12-26 20:30:17 KST"
-          },
-          {
-            "title": "Amazon’s After-Christmas Deals Start at Just 34 Cents Apiece — Save on KitchenAid, Lodge, Rubbermaid, and More - Allrecipes",
-            "title_ko": "아마존, 주방용품 등 크리스마스 후 딜 34센트부터 시작 - Allrecipes",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYm5kd2RzQXUxZTZIUW1HQ1I3eUV0U2R1WlBhWlRraE1xNENlZndLSXNfdC1QNWVmaXRVQWI5ZGJQVUNkdHd6eFNoa1JtSkF2T1RaYTAzTl93cndlNU1UdUY2U1F3ZkcyV1F1RzFHS0syWU5FR1FtTENqeHZNNVBRbUV4dWc4YU1zY3c?oc=5",
-            "published_at": "2026-12-26 18:30:00 KST"
+            "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+            "title_ko": "Bank of America, 2027년 미국 소비재 주식 최고 종목 선정",
+            "url": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+            "published_at": "2026-12-28 01:26:26 KST"
           }
         ]
       }
@@ -223,210 +117,63 @@
       "stocks": []
     },
     "collected": {
-      "news": 50
+      "news": 20
     }
   },
   "kr": {
     "top3_sectors": [
       {
         "name": "AI",
-        "reason": "국내 기업들의 AI 기술 개발 및 서비스 확장에 대한 기대감이 시장에서 부각되고 있습니다. (총 2건)",
+        "reason": "AI 기술 발전과 관련된 기업들의 움직임이 시장에서 언급되었습니다 (총 3건)",
         "kr_news_refs": [
           2,
-          7,
-          15,
-          30,
-          81
+          11,
+          30
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "'모두의 AI' 기능 확대·답변 오류 개선‥KT에서도 KTX 예매 - MBC 뉴스",
+            "title": "북한 해커들, 챗GPT·제미나이 등 미국 AI로 4억 달러 훔쳤다 - 문화일보",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PTnIwckdqVUhRbHJ4U0JJSE8zcFdEU0c2Q2dfTXd0VGxLUzNtUWJLNEtMT3ZmS19saHVCRlp0T3kzSU9BTU9kVzRNVHNiendQa2lzd21zWjFYUGlUUDNlSzJVcEVMZXMxTDlHM21zZTdKX0VNYWfSAXZBVV95cUxPakJ1X0ZJSUVGOXJuWTJSUFU4bG1BZzZUWXZ3Z01xaWZ5R1J3QzU2RUNNeUNkNW5hbmo2MENZMUVmNERlZ0VScFAwbXBZYXpEeFhqUGp3SFA3N1pKNlowYXU2MVpLeUU0RXNzVFZMdkZzNE80V2RR?oc=5",
-            "published_at": "2026-12-27 18:22:00 KST"
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91OUNCUUFuaWlNc1htLUZnczZGdE1zWWhJYXhuVXNtTldOT1BTaWVPVkZLTVVwbHNJVEg5ZjZLMWhyQzZrT2pjaGxjX0UtWHJp?oc=5",
+            "published_at": "2026-12-28 06:01:43 KST"
           },
           {
-            "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 - 지디넷코리아",
+            "title": "AI가 인터넷 암호 풀까…구글도 제미나이 수학 연구 제한",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wbnBNU0pMQjdGQzRJMDBOZ3ZFSHMyS1o2ZGswWlNoUloxd1RrUTFROGljNUFodUJmLVNCeDBJOHBLMDlITU9iVDB6eUowOWNobUhBTWpB?oc=5",
-            "published_at": "2026-12-27 17:11:36 KST"
+            "url": "https://www.mk.co.kr/news/it/12243830",
+            "published_at": "2026-12-28 07:16:41 KST"
           },
           {
-            "title": "기하급수적 '자기개선'‥당겨진 인류 멸망 시계 [분석 이 뉴스] - MBC 뉴스",
+            "title": "강남미래교육센터, 로봇·천문·AI 방학특강 수강생 모집",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sZ3N4b3VVWlpObE9TNGtYTDh6MktlZVd2ckVWd0JuSy1VeGJNaXJQeHZIdF82N2JwbHBUU3R6T2tIV0NhS19hX3kyNzJLTkg5VU1PVkNueDVVZF81cnlNQ3g4b2lkRThWU20wVmNRQ05qWHI4Y0HSAXZBVV95cUxQWDRHX3Noa3FEWkFxT3diUmY0S1VNbi1yZ3hpbHlIeEhhN0ZmOWRkN1dsbVBjWG02bW0tNTRwc2tqTkFXQUZ6dU1BUXJEb3lOOHNrMFF1eG1Kbk5tUHlOVnpQTjVkT3VFVjRFVTZYRFctSWhJSHhR?oc=5",
-            "published_at": "2026-12-27 14:20:42 KST"
-          },
-          {
-            "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261227055900083",
-            "published_at": "2026-12-27 19:11:46 KST"
-          },
-          {
-            "title": "세차장에 걸어가라던 '모두의 AI'…답변 오류 개선 나서",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261227046500017",
-            "published_at": "2026-12-27 17:39:45 KST"
-          }
-        ]
-      },
-      {
-        "name": "반도체",
-        "reason": "글로벌 반도체 시장 회복 기대감과 함께 국내 주요 반도체 기업들의 실적 개선 가능성이 주목받고 있습니다. (총 1건)",
-        "kr_news_refs": [
-          3,
-          8,
-          10,
-          97
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
-            "published_at": "2026-12-27 17:53:00 KST"
-          },
-          {
-            "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 - 지디넷코리아",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5",
-            "published_at": "2026-12-27 17:11:05 KST"
-          },
-          {
-            "title": "대구 제조업 경기전망 62…전 분기보다 16p 하락 - 마켓인",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TcTZ5dWEwbDliVmh1ZnpzOGZHQXBSWU95TzRYOWhsWWhhLUhEalZkUk92TGljc2Zzd2hnbEpkdjdsS25ET1dLclJDck1SNkdpbkg0c1ltMEZDMl8weHNyLTNEZFYxY2s2N1lyZWhYN1RjWkU?oc=5",
-            "published_at": "2026-12-27 16:22:39 KST"
-          },
-          {
-            "title": "하이닉스 HBM4E 승부수 … 12단 대신 8단 '조기 양산'",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12243742",
-            "published_at": "2026-12-27 17:19:21 KST"
-          }
-        ]
-      },
-      {
-        "name": "Cybersecurity",
-        "reason": "디지털 전환 가속화에 따른 사이버 보안 위협 증가로 관련 솔루션 및 서비스에 대한 수요가 꾸준히 언급되고 있습니다. (총 3건)",
-        "kr_news_refs": [
-          3,
-          13,
-          37
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
-            "published_at": "2026-12-27 17:53:00 KST"
-          },
-          {
-            "title": "네이버클라우드 해킹에 공공기관 200여곳 영향 - 연합인포맥스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wUG5HbkVlQXI0MDZKQ00tUXp1V1VlRkFXYzVtUmhzaVpPU3Jiem9YaDNac1U5NHVncThMNFFva2duY1FITW92LVNKM3o4TnljeFd3MmFka0NGbUg3MjBWOUdqQ3R6VlREMDQ1ejZlQUw?oc=5",
-            "published_at": "2026-12-27 14:56:44 KST"
-          },
-          {
-            "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261227055700017",
-            "published_at": "2026-12-27 19:01:34 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261228010800004",
+            "published_at": "2026-12-28 07:08:22 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "삼성전자",
-        "reason": "AI 반도체 시장에서의 경쟁력 강화와 메모리 업황 개선 기대감이 주가에 긍정적인 영향을 미치고 있습니다. (총 2건)",
+        "name": "대웅제약",
+        "reason": "대웅제약의 실적 및 사업 관련 뉴스가 시장에서 주목받았습니다 (총 3건)",
         "kr_news_refs": [
           3,
-          8,
-          31,
-          66
-        ],
-        "related_news": [
-          {
-            "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출 - 한겨레",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKM091N2RGdVgta3RpWTJkT2hvMmFuVUVNN2RnbHJfZWZPSTNrMkZFNWRwbG1xWFp1NWttZDJ3emUtUXN2QVNJZGRvSGZVMGl3WjEtUGdCQ2pPR1dLalctS0ZkZ3ppYlk0ODg0WGo5RElKQQ?oc=5",
-            "published_at": "2026-12-27 17:53:00 KST"
-          },
-          {
-            "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 - 지디넷코리아",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5",
-            "published_at": "2026-12-27 17:11:05 KST"
-          },
-          {
-            "title": "삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261227055200001",
-            "published_at": "2026-12-27 19:10:56 KST"
-          },
-          {
-            "title": "“삼전닉스 취업이 대수야?”…연고대 반도체학과 60% 등록포기한 이유",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/society/12243763",
-            "published_at": "2026-12-27 18:01:11 KST"
-          }
-        ]
-      },
-      {
-        "name": "SK하이닉스",
-        "reason": "고대역폭 메모리(HBM) 수요 증가와 AI 반도체 시장 성장에 따른 수혜가 기대되고 있습니다. (총 1건)",
-        "kr_news_refs": [
-          10,
-          79,
-          97
+          8
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "대구 제조업 경기전망 62…전 분기보다 16p 하락 - 마켓인",
+            "title": "혁신형 신규 9개사, 약가인하 숨통…플래리스 최대 250억 방어 - 데일리팜",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TcTZ5dWEwbDliVmh1ZnpzOGZHQXBSWU95TzRYOWhsWWhhLUhEalZkUk92TGljc2Zzd2hnbEpkdjdsS25ET1dLclJDck1SNkdpbkg0c1ltMEZDMl8weHNyLTNEZFYxY2s2N1lyZWhYN1RjWkU?oc=5",
-            "published_at": "2026-12-27 16:22:39 KST"
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PcmRHdm5IcHJmLWlRcmVtS0dvMjh6VUw0LVduZkQ1eWdFYXJuTVZ4cTExc0IwQmllR2lmM1d5aFBlNC1CSUpTcDVrX3EyX1dyZ201UTBR?oc=5",
+            "published_at": "2026-12-28 06:00:55 KST"
           },
           {
-            "title": "“매수 아닌 고배당 예금 가입”…삼전닉스 반토막으로 흘린 눈물 닦아주는 ETF [이번주 찜할 ETF]",
+            "title": "세월도 함께 담았다…65년 우루사, 추억의 한정판 출시 - 데일리팜",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/stock/12243757",
-            "published_at": "2026-12-27 17:43:46 KST"
-          },
-          {
-            "title": "하이닉스 HBM4E 승부수 … 12단 대신 8단 '조기 양산'",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12243742",
-            "published_at": "2026-12-27 17:19:21 KST"
-          }
-        ]
-      },
-      {
-        "name": "토스",
-        "reason": "핀테크 산업의 성장과 함께 간편 결제 및 금융 서비스 확대에 대한 기대감이 반영되고 있습니다. (총 1건)",
-        "kr_news_refs": [
-          37,
-          85
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261227055700017",
-            "published_at": "2026-12-27 19:01:34 KST"
-          },
-          {
-            "title": "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해 - 연합인포맥스",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzY2RpbnUyRUZzV3NuZW1FUlZJVGlKNnRzTTJuS29CamlDcHVvRWtieVozZ2FDOWdfdk8xOU5RcDlMcTZGOGQ3ajFwN1hwSVNLQ1F4RUNWak9oTVh0U3RkMmljbFVQSW9yOU9yeHlLQmzSAXRBVV95cUxPQ1pKdHNIV2djZ2FEYTlxYlc5N2FkMjBsMG1Ldnp6V2Zpb3BFMmVjcVYzSEJkUGNBdVo0dDFmVTNBYndCMVB5MERfZUNObmpyNVRsbzFkRlhZZkw2YTd1QzJaNHZ3M0MzWVRzWFJwbUdxSmxHZw?oc=5",
-            "published_at": "2026-12-27 17:34:27 KST"
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hc0F5dFg5aDNYQnFDdVlROFhQTnFfRGoxblZIQ2wtVlJVS01QWV8teHhrOGdHeDM0Yng0bVAwODQyNlB3ckYzYThub2FLemRs?oc=5",
+            "published_at": "2026-12-28 03:15:16 KST"
           }
         ]
       }
@@ -442,39 +189,23 @@
   "youtube": {
     "top3_sectors": [
       {
-        "name": "AI",
-        "freq": 2,
-        "summary": "AI 기술 발전이 주식 시장의 중요한 변화를 이끌고 있으며, AI 관련 주식에 대한 주목도가 높아지고 있습니다. AI 버블 가능성에 대한 논의도 제기되고 있습니다.",
-        "refs": [
-          1,
-          6
-        ],
-        "reason": "AI 기술 발전이 주식 시장의 중요한 변화를 이끌고 있으며, AI 관련 주식에 대한 주목도가 높아지고 있습니다. AI 버블 가능성에 대한 논의도 제기되고 있습니다.",
-        "related_videos": [
-          {
-            "title": "27년 주목할 주식들의 공통점(보고서)/CES 중요한 변화, 주목할 주식들/AI바이오 때문에 원숭이 주식이 뜬다?/올해 시장을 크게 이긴 다우의 개 주식들",
-            "url": "https://www.youtube.com/watch?v=7JdJ-NyUZ2Q",
-            "channel_name": "소수몽키",
-            "published_at": "2026-12-27 19:44:32 KST"
-          },
-          {
-            "title": "“AI 버블 확률 30%에서 70%로” 월가 석학이 1년 만에 생각을 바꾼 이유 | 오웬 라몬트 아카디안자산운용 수석부사장 [주말인터뷰]",
-            "url": "https://www.youtube.com/watch?v=Oc5Bdnnr-Ws",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-27 15:00:17 KST"
-          }
-        ]
-      },
-      {
         "name": "반도체",
-        "freq": 2,
-        "summary": "삼성전자와 SK하이닉스 등 주요 반도체 기업들의 주가 전망 및 투자 전략에 대한 분석이 제시되었습니다. 보유 주식에 대한 매도 또는 보유 결정에 대한 논의가 포함되었습니다.",
+        "freq": 4,
+        "summary": "SK하이닉스의 HBM4E 개발 완료 및 8단 조기 양산 소식이 언급되었습니다. 또한, 삼성전자와 SK하이닉스에 대한 매도 또는 보유 여부에 대한 논의가 있었습니다. AI 해킹 공포로 인해 아날로그 기술이 주목받을 가능성에 대한 언급도 있었습니다.",
         "refs": [
           2,
-          5
+          3,
+          6,
+          10
         ],
-        "reason": "삼성전자와 SK하이닉스 등 주요 반도체 기업들의 주가 전망 및 투자 전략에 대한 분석이 제시되었습니다. 보유 주식에 대한 매도 또는 보유 결정에 대한 논의가 포함되었습니다.",
+        "reason": "SK하이닉스의 HBM4E 개발 완료 및 8단 조기 양산 소식이 언급되었습니다. 또한, 삼성전자와 SK하이닉스에 대한 매도 또는 보유 여부에 대한 논의가 있었습니다. AI 해킹 공포로 인해 아날로그 기술이 주목받을 가능성에 대한 언급도 있었습니다.",
         "related_videos": [
+          {
+            "title": "7세대 경쟁 본격화...하이닉스, HBM4E 개발 완료, 8단 조기 양산 | 중국, 내년 태양광·리튬배터리 생산 능력 조정 | 정프로, 이주호, 권순우, 장우진 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=G4q8l0-1m88",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-28 05:29:27 KST"
+          },
           {
             "title": "삼성전자 30만대, SK하이닉스 200만원대, 물렸으면, 꼭 '이렇게' 하세요 (김현준 대표)",
             "url": "https://www.youtube.com/watch?v=Do9-kMwekdg",
@@ -486,38 +217,99 @@
             "url": "https://www.youtube.com/watch?v=c1BJkrMF_hw",
             "channel_name": "김작가 TV",
             "published_at": "2026-12-27 15:15:07 KST"
+          },
+          {
+            "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
+            "url": "https://www.youtube.com/watch?v=xvRHYoNfc4M",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-22 20:46:16 KST"
           }
         ]
       },
       {
-        "name": "바이오",
-        "freq": 1,
-        "summary": "AI 기술과 바이오 산업의 연관성이 언급되며, AI 바이오 관련 주식이 주목받을 가능성이 제기되었습니다.",
+        "name": "AI",
+        "freq": 2,
+        "summary": "앤트로픽이 시가총액 6위에 등극하며 AI 기업의 성장이 언급되었습니다. 또한, AI 해킹 공포가 아날로그 기술의 부활 가능성을 제기하는 이슈로 다뤄졌습니다.",
         "refs": [
-          1
+          1,
+          10
         ],
-        "reason": "AI 기술과 바이오 산업의 연관성이 언급되며, AI 바이오 관련 주식이 주목받을 가능성이 제기되었습니다.",
+        "reason": "앤트로픽이 시가총액 6위에 등극하며 AI 기업의 성장이 언급되었습니다. 또한, AI 해킹 공포가 아날로그 기술의 부활 가능성을 제기하는 이슈로 다뤄졌습니다.",
+        "related_videos": [
+          {
+            "title": "산타랠리가 시작된 뉴욕증시?...앤트로픽, 스페이스X 꺾고 시가총액 6위 등극 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=s1Caoa0lxbc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-28 07:14:36 KST"
+          },
+          {
+            "title": "AI 해킹 공포에 아날로그가 다시 뜬다? 망한 줄 알았던 주식의 부활일까",
+            "url": "https://www.youtube.com/watch?v=xvRHYoNfc4M",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-22 20:46:16 KST"
+          }
+        ]
+      },
+      {
+        "name": "태양광",
+        "freq": 1,
+        "summary": "중국의 내년 태양광 생산 능력 조정 계획이 언급되었습니다.",
+        "refs": [
+          2
+        ],
+        "reason": "중국의 내년 태양광 생산 능력 조정 계획이 언급되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "27년 주목할 주식들의 공통점(보고서)/CES 중요한 변화, 주목할 주식들/AI바이오 때문에 원숭이 주식이 뜬다?/올해 시장을 크게 이긴 다우의 개 주식들",
-            "url": "https://www.youtube.com/watch?v=7JdJ-NyUZ2Q",
-            "channel_name": "소수몽키",
-            "published_at": "2026-12-27 19:44:32 KST"
+            "title": "7세대 경쟁 본격화...하이닉스, HBM4E 개발 완료, 8단 조기 양산 | 중국, 내년 태양광·리튬배터리 생산 능력 조정 | 정프로, 이주호, 권순우, 장우진 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=G4q8l0-1m88",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-28 05:29:27 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "삼성전자",
-        "freq": 2,
-        "summary": "삼성전자의 주가 전망 및 보유 전략에 대한 분석이 제시되었습니다. 30만 원대 주가 언급과 함께 매도 또는 보유에 대한 전문가 의견이 포함되었습니다.",
+        "name": "SK하이닉스",
+        "freq": 4,
+        "summary": "HBM4E 개발 완료 및 8단 조기 양산 소식이 전해졌습니다. 또한, 해당 종목의 매도 또는 보유에 대한 전문가의 의견이 제시되었습니다.",
         "refs": [
           2,
-          5
+          3,
+          6
         ],
-        "reason": "삼성전자의 주가 전망 및 보유 전략에 대한 분석이 제시되었습니다. 30만 원대 주가 언급과 함께 매도 또는 보유에 대한 전문가 의견이 포함되었습니다.",
+        "reason": "HBM4E 개발 완료 및 8단 조기 양산 소식이 전해졌습니다. 또한, 해당 종목의 매도 또는 보유에 대한 전문가의 의견이 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "7세대 경쟁 본격화...하이닉스, HBM4E 개발 완료, 8단 조기 양산 | 중국, 내년 태양광·리튬배터리 생산 능력 조정 | 정프로, 이주호, 권순우, 장우진 [오늘아침 라이브]",
+            "url": "https://www.youtube.com/watch?v=G4q8l0-1m88",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-28 05:29:27 KST"
+          },
+          {
+            "title": "삼성전자 30만대, SK하이닉스 200만원대, 물렸으면, 꼭 '이렇게' 하세요 (김현준 대표)",
+            "url": "https://www.youtube.com/watch?v=Do9-kMwekdg",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-27 18:00:02 KST"
+          },
+          {
+            "title": "삼성전자, SK하이닉스 당장 팔까? 버틸까? 욕먹을 각오하고 말씀드립니다 (빈센트 위원)",
+            "url": "https://www.youtube.com/watch?v=c1BJkrMF_hw",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-27 15:15:07 KST"
+          }
+        ]
+      },
+      {
+        "name": "삼성전자",
+        "freq": 3,
+        "summary": "해당 종목의 매도 또는 보유에 대한 전문가의 의견이 제시되었습니다. 또한, 30만대 가격에 대한 언급이 있었습니다.",
+        "refs": [
+          3,
+          6
+        ],
+        "reason": "해당 종목의 매도 또는 보유에 대한 전문가의 의견이 제시되었습니다. 또한, 30만대 가격에 대한 언급이 있었습니다.",
         "related_videos": [
           {
             "title": "삼성전자 30만대, SK하이닉스 200만원대, 물렸으면, 꼭 '이렇게' 하세요 (김현준 대표)",
@@ -534,26 +326,20 @@
         ]
       },
       {
-        "name": "SK하이닉스",
-        "freq": 2,
-        "summary": "SK하이닉스의 주가 전망 및 보유 전략에 대한 분석이 제시되었습니다. 200만 원대 주가 언급과 함께 매도 또는 보유에 대한 전문가 의견이 포함되었습니다.",
+        "name": "앤트로픽",
+        "freq": 1,
+        "summary": "시가총액 6위에 등극하며 AI 기업으로서의 성장이 언급되었습니다.",
         "refs": [
-          2,
-          5
+          1
         ],
-        "reason": "SK하이닉스의 주가 전망 및 보유 전략에 대한 분석이 제시되었습니다. 200만 원대 주가 언급과 함께 매도 또는 보유에 대한 전문가 의견이 포함되었습니다.",
+        "reason": "시가총액 6위에 등극하며 AI 기업으로서의 성장이 언급되었습니다.",
+        "_weak_signal": true,
         "related_videos": [
           {
-            "title": "삼성전자 30만대, SK하이닉스 200만원대, 물렸으면, 꼭 '이렇게' 하세요 (김현준 대표)",
-            "url": "https://www.youtube.com/watch?v=Do9-kMwekdg",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-27 18:00:02 KST"
-          },
-          {
-            "title": "삼성전자, SK하이닉스 당장 팔까? 버틸까? 욕먹을 각오하고 말씀드립니다 (빈센트 위원)",
-            "url": "https://www.youtube.com/watch?v=c1BJkrMF_hw",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-27 15:15:07 KST"
+            "title": "산타랠리가 시작된 뉴욕증시?...앤트로픽, 스페이스X 꺾고 시가총액 6위 등극 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
+            "url": "https://www.youtube.com/watch?v=s1Caoa0lxbc",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-28 07:14:36 KST"
           }
         ]
       }
@@ -564,125 +350,45 @@
     "us": {
       "stocks": [
         {
-          "name": "Nvidia",
+          "name": "Alphabet",
           "freq": 2
         },
         {
-          "name": "Tesla",
-          "freq": 3
-        },
-        {
-          "name": "SpaceX",
+          "name": "Bank of America",
           "freq": 2
         },
         {
-          "name": "SK Hynix",
-          "freq": 3
-        },
-        {
-          "name": "Micron",
-          "freq": 2
-        },
-        {
-          "name": "Coinbase",
-          "freq": 2
-        },
-        {
-          "name": "Amazon",
-          "freq": 2
-        },
-        {
-          "name": "UBS",
-          "freq": 1
-        },
-        {
-          "name": "Bohemiax AI",
-          "freq": 1
-        },
-        {
-          "name": "Apple",
-          "freq": 1
-        },
-        {
-          "name": "Nordstrom",
-          "freq": 1
-        },
-        {
-          "name": "Brooklinen",
-          "freq": 1
-        },
-        {
-          "name": "PepsiCo",
-          "freq": 1
-        },
-        {
-          "name": "Ripple",
-          "freq": 1
-        },
-        {
-          "name": "XRP",
+          "name": "Walmart",
           "freq": 1
         }
       ],
       "sectors": [
         {
           "name": "AI",
-          "freq": 3
+          "freq": 1
         },
         {
-          "name": "Cybersecurity",
-          "freq": 4
+          "name": "은퇴",
+          "freq": 3
         },
         {
           "name": "반도체",
           "freq": 1
         },
         {
-          "name": "Payment Systems",
-          "freq": 2
-        },
-        {
-          "name": "Cryptocurrency",
-          "freq": 2
-        },
-        {
-          "name": "Automotive",
-          "freq": 2
-        },
-        {
-          "name": "Satellite Internet",
-          "freq": 2
-        },
-        {
-          "name": "Retail",
-          "freq": 2
-        },
-        {
-          "name": "바이오",
+          "name": "주택",
           "freq": 1
         },
         {
-          "name": "Trading",
+          "name": "소비재",
           "freq": 1
         },
         {
-          "name": "Financial Markets",
+          "name": "금융",
           "freq": 1
         },
         {
-          "name": "Healthcare",
-          "freq": 1
-        },
-        {
-          "name": "Energy",
-          "freq": 1
-        },
-        {
-          "name": "Aviation",
-          "freq": 1
-        },
-        {
-          "name": "Quantum Computing",
+          "name": "보안",
           "freq": 1
         }
       ]
@@ -690,125 +396,53 @@
     "kr": {
       "stocks": [
         {
-          "name": "삼성전자",
-          "freq": 2
+          "name": "대웅제약",
+          "freq": 3
         },
         {
-          "name": "SK하이닉스",
+          "name": "다원시스",
           "freq": 1
         },
         {
-          "name": "KT",
+          "name": "삼성에피스",
           "freq": 1
         },
         {
-          "name": "SKT",
+          "name": "종근당",
           "freq": 1
         },
         {
-          "name": "Kakao",
-          "freq": 1
-        },
-        {
-          "name": "포스코인터내셔널",
-          "freq": 1
-        },
-        {
-          "name": "한국거래소",
-          "freq": 1
-        },
-        {
-          "name": "LG CNS",
-          "freq": 1
-        },
-        {
-          "name": "토스",
-          "freq": 1
-        },
-        {
-          "name": "대동",
-          "freq": 1
-        },
-        {
-          "name": "남부발전",
-          "freq": 1
-        },
-        {
-          "name": "현대모비스",
-          "freq": 1
-        },
-        {
-          "name": "삼성화재",
-          "freq": 1
-        },
-        {
-          "name": "한국가스공사",
-          "freq": 1
-        },
-        {
-          "name": "신한은행",
+          "name": "우루사",
           "freq": 1
         }
       ],
       "sectors": [
         {
           "name": "AI",
-          "freq": 2
+          "freq": 1
         },
         {
           "name": "반도체",
           "freq": 1
         },
         {
-          "name": "Cybersecurity",
-          "freq": 3
-        },
-        {
-          "name": "Real Estate",
+          "name": "바이오",
           "freq": 2
         },
         {
-          "name": "Cloud Computing",
+          "name": "가상자산",
+          "freq": 2
+        },
+        {
+          "name": "부동산",
           "freq": 1
         },
         {
-          "name": "Automotive",
+          "name": "기술",
           "freq": 1
         },
         {
-          "name": "Biotechnology",
-          "freq": 1
-        },
-        {
-          "name": "Cryptocurrency",
-          "freq": 1
-        },
-        {
-          "name": "Agriculture",
-          "freq": 1
-        },
-        {
-          "name": "Energy",
-          "freq": 1
-        },
-        {
-          "name": "Finance",
-          "freq": 1
-        },
-        {
-          "name": "Retail",
-          "freq": 1
-        },
-        {
-          "name": "Food & Beverage",
-          "freq": 1
-        },
-        {
-          "name": "Logistics",
-          "freq": 1
-        },
-        {
-          "name": "Telecommunications",
+          "name": "수출",
           "freq": 1
         }
       ]
