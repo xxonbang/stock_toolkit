@@ -1,0 +1,347 @@
+{
+  "generated_at": "2026-12-29 07:31 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [],
+    "top3_stocks": [],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 22
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "reason": "AI 섹터는 2건의 보도에서 언급되며, 관련 종목들의 움직임이 주목받고 있습니다 (총 2건).",
+        "kr_news_refs": [
+          6,
+          17,
+          22,
+          36
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[의약품정책 랜덤박스] AI 시대에 대처하는 약사의 직능 - 약사공론",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mYjU2aGxfSVRKb3VRd01CRHdyR3p6QUZWQXNERFVGNTc5cGhqRjNxN3hhVm5NZ1dncU1ySVdUWGVSX0RiNFBXOTctMEJEb29zN1hfTW1LVHpJSHhDRUFiX3Y1RWFuV09NOWUtdw?oc=5",
+            "published_at": "2026-12-29 05:47:00 KST"
+          },
+          {
+            "title": "[신년인터뷰] ⑭ 임종식 경북교육감 \"AI 활용해 학생 맞춤형 교육 실현\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261224104800053",
+            "published_at": "2026-12-29 07:10:36 KST"
+          },
+          {
+            "title": "[신년인터뷰] ⑨ 안민석 경기도교육감 \"초등 교내 AI 전면 금지 기준 논의\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261228116100061",
+            "published_at": "2026-12-29 07:10:27 KST"
+          },
+          {
+            "title": "[인&아웃] AI 아포칼립스",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261228101100546",
+            "published_at": "2026-12-29 07:00:25 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "2027년에 새롭게 떠오를 주도주로 AI 관련 종목들이 언급되었습니다. AI 분야의 혼란을 예언한 전문가의 분석과 함께 특정 기업에 돈이 몰릴 것이라는 전망이 제시되었습니다.",
+        "refs": [
+          3,
+          5
+        ],
+        "reason": "2027년에 새롭게 떠오를 주도주로 AI 관련 종목들이 언급되었습니다. AI 분야의 혼란을 예언한 전문가의 분석과 함께 특정 기업에 돈이 몰릴 것이라는 전망이 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들",
+            "url": "https://www.youtube.com/watch?v=IeMPzoozkAw",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-28 22:12:35 KST"
+          },
+          {
+            "title": "반도체 다음 주도주 '여기서' 나옵니다. 2027 주식시장, 특정 기업에 돈이 몰립니다 (특집 콘텐츠 - 김광석, 박정호)",
+            "url": "https://www.youtube.com/watch?v=7pEexuGJmFA",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-28 20:00:38 KST"
+          }
+        ]
+      },
+      {
+        "name": "반도체",
+        "freq": 2,
+        "summary": "반도체 섹터가 다음 주도주가 될 가능성이 언급되었습니다. 특정 기업에 자금이 집중될 것이라는 분석과 함께 관련 산업의 동향이 다뤄졌습니다.",
+        "refs": [
+          5,
+          8
+        ],
+        "reason": "반도체 섹터가 다음 주도주가 될 가능성이 언급되었습니다. 특정 기업에 자금이 집중될 것이라는 분석과 함께 관련 산업의 동향이 다뤄졌습니다.",
+        "related_videos": [
+          {
+            "title": "반도체 다음 주도주 '여기서' 나옵니다. 2027 주식시장, 특정 기업에 돈이 몰립니다 (특집 콘텐츠 - 김광석, 박정호)",
+            "url": "https://www.youtube.com/watch?v=7pEexuGJmFA",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-28 20:00:38 KST"
+          },
+          {
+            "title": "삼성전자 조짐 심상치 않아요, 2027년 1월 엄청난 일 터진다? (김현준 대표)",
+            "url": "https://www.youtube.com/watch?v=iS68K5BDhnc",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-28 19:00:17 KST"
+          }
+        ]
+      },
+      {
+        "name": "국내 증시",
+        "freq": 2,
+        "summary": "국내 주식 시장에서 현금 비중을 유지하며 다음 주도주를 기다려야 한다는 의견이 제시되었습니다. 또한, 공공기관 지방 이전 결정과 이에 대한 기관들의 반발이 언급되었습니다.",
+        "refs": [
+          4,
+          6
+        ],
+        "reason": "국내 주식 시장에서 현금 비중을 유지하며 다음 주도주를 기다려야 한다는 의견이 제시되었습니다. 또한, 공공기관 지방 이전 결정과 이에 대한 기관들의 반발이 언급되었습니다.",
+        "related_videos": [
+          {
+            "title": "밀리면 물타기 금지! 현금 30% 쥐고 기다려야 할 다음 주도주는?ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
+            "url": "https://www.youtube.com/watch?v=JnauvRhi4ks",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-28 21:00:09 KST"
+          },
+          {
+            "title": "174개 공공기관 지방이전 결정, 총력투쟁을 선언한 기관들",
+            "url": "https://www.youtube.com/watch?v=zsuGJDe4qgg",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-28 19:36:39 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 1,
+        "summary": "2027년 1월에 삼성전자와 관련하여 큰 변화가 있을 것이라는 예측이 제기되었습니다. 해당 종목에 대한 마지막 기회가 될 수 있다는 언급이 있었습니다.",
+        "refs": [
+          8
+        ],
+        "reason": "2027년 1월에 삼성전자와 관련하여 큰 변화가 있을 것이라는 예측이 제기되었습니다. 해당 종목에 대한 마지막 기회가 될 수 있다는 언급이 있었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자 조짐 심상치 않아요, 2027년 1월 엄청난 일 터진다? (김현준 대표)",
+            "url": "https://www.youtube.com/watch?v=iS68K5BDhnc",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-28 19:00:17 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "Terawulf",
+          "freq": 1
+        },
+        {
+          "name": "L.B. Foster",
+          "freq": 1
+        },
+        {
+          "name": "CV Sciences",
+          "freq": 1
+        },
+        {
+          "name": "XBP Global",
+          "freq": 1
+        },
+        {
+          "name": "Amazon",
+          "freq": 1
+        },
+        {
+          "name": "Pantages Capital Acquisition",
+          "freq": 1
+        },
+        {
+          "name": "American Airlines",
+          "freq": 1
+        },
+        {
+          "name": "Gulf Resources",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "Healthcare",
+          "freq": 2
+        },
+        {
+          "name": "데이터 센터",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "항공",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        },
+        {
+          "name": "금",
+          "freq": 1
+        },
+        {
+          "name": "브롬",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "한미약품",
+          "freq": 2
+        },
+        {
+          "name": "OCI홀딩스",
+          "freq": 1
+        },
+        {
+          "name": "대명에너지",
+          "freq": 1
+        },
+        {
+          "name": "HD현대에너지솔루션",
+          "freq": 1
+        },
+        {
+          "name": "파이온엑스",
+          "freq": 1
+        },
+        {
+          "name": "그리드위즈",
+          "freq": 1
+        },
+        {
+          "name": "CJ제일제당",
+          "freq": 1
+        },
+        {
+          "name": "포스코",
+          "freq": 1
+        },
+        {
+          "name": "삼성바이오로직스",
+          "freq": 1
+        },
+        {
+          "name": "애드바이오텍",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 2
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "부동산",
+          "freq": 2
+        },
+        {
+          "name": "제약/바이오",
+          "freq": 2
+        },
+        {
+          "name": "2차전지",
+          "freq": 2
+        },
+        {
+          "name": "태양광",
+          "freq": 2
+        },
+        {
+          "name": "보험",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
+          "freq": 1
+        },
+        {
+          "name": "철강",
+          "freq": 1
+        },
+        {
+          "name": "석유화학",
+          "freq": 1
+        },
+        {
+          "name": "로봇",
+          "freq": 1
+        },
+        {
+          "name": "의약품",
+          "freq": 1
+        },
+        {
+          "name": "의료기기",
+          "freq": 1
+        },
+        {
+          "name": "금융",
+          "freq": 1
+        },
+        {
+          "name": "건축자재",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
