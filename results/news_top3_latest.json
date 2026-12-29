@@ -1,53 +1,154 @@
 {
-  "generated_at": "2026-12-29 07:31 KST",
+  "generated_at": "2026-12-29 20:01 KST",
   "phase": 2,
   "us": {
-    "top3_sectors": [],
-    "top3_stocks": [],
+    "top3_sectors": [
+      {
+        "name": "Bitcoin",
+        "reason": "비트코인 관련 뉴스가 3건으로 가장 높은 빈도를 기록하며 시장의 관심을 반영합니다.",
+        "us_news_refs": [
+          37,
+          41,
+          42
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Strategy Pauses Bitcoin Buying, Repurchases $243 Million of Preferred Shares - Bloomberg.com",
+            "title_ko": "Strategy, 비트코인 매수 중단, 우선주 2억 4,300만 달러 재매입",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdjZNbFJzQTRUa0ZlVmtra3lqX0NRbUFMQXZqcWQ0Zng0Z1IyYlc2aE80b1hvZnZlTXUxYjJHOFUyUUVyaTQ2c3ItcUl2WVZ2RXFuRV9aS0hGQmVQM0dfWWhUQ3Y3X1V4M3Fpb1RRX1RmRkVPSTViVUZ3b1JXaEtFWWVKWTNvTGdMNmI0WnQ4MUhoNUhuTlJtdG9YcTV3ZVJSWXg3Tll2aklpRUdYNVRZd1JfV0p3SWZQdkp4bG45dUxuLWs3?oc=5",
+            "published_at": "2026-12-29 06:05:27 KST"
+          },
+          {
+            "title": "How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts - CoinDesk",
+            "title_ko": "SEC, 비트코인(BTC), 스테이블코인, 토큰화 자산을 중개 계좌에 포함시키려 해",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHU1WTVGU2F5WlJ2VWhzUkExNjJpQURQdHJSam93VHZsbEgyTjE0V0lyY2xBc3pucmRzVDA4azkzeFFpTWhySHF0ZXlEdURoOFZjMXUtdFdzNDZUNUNmWVJnMVR2UEpUbVBNdkU2Zm1pSEgtNUNkVjBHbjE0YXlLeTdSeXp6UUJReGpYNXM5bXBtcEI2ZHJERF9qTUhVb2h5aWxxQXlWRUdncWZYUUFnczctckdtRm1rcHBjb1hlSUtDbjVzVkU3Q3dYeGltT3h2OEdvc0dn?oc=5",
+            "published_at": "2026-12-29 05:34:24 KST"
+          },
+          {
+            "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop - CoinDesk",
+            "title_ko": "미국, 쿠바 군사 타격 개시. 비트코인과 금 하락",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGZXbkZkWW90eDRTbWFOTVhxeHNmR3RYUjdJa0EycEdEYW5SZERjeEtrd0x0MWNOY3RHR0ZfZktPNkRLVlVCeEtKZng0ZjExVEtlY2JYYWF2NWs2WUEteFhMNm1ldHdHc1ZPYW5KVEJNaEtJVkNaOGx2eDZJVktlRHFVWENmeVVPZGc?oc=5",
+            "published_at": "2026-12-29 05:25:55 KST"
+          }
+        ]
+      },
+      {
+        "name": "Cybersecurity",
+        "reason": "사이버 보안 관련 뉴스가 2건으로, 디지털 환경에서의 보안 중요성이 부각되고 있습니다.",
+        "us_news_refs": [
+          7,
+          32,
+          45
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?",
+            "title_ko": "AI, 금융 기업 사이버 위험 높여, 소비자에게는?",
+            "url": "https://www.investing.com/news/stock-market-news/explaineras-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers-5104356",
+            "published_at": "2026-12-29 19:42:29 KST"
+          },
+          {
+            "title": "AI’s gift to workers in 2027 could be more security holes to patch - TechCrunch",
+            "title_ko": "AI, 2027년 근로자에게 더 많은 보안 구멍 선물 가능성",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUE1TEx0cWVTTE90MlFOdXdoTnVELUVCWXlrbXlUSUh3X1dHVk1WSWFqUEhIMWN4Zk4yenlyVThabEhlU2JjVFVwbmVjME40UDhhUGJ1cE5reGxiRGNSZE5aNGNMNi1fMS1pb0RvLXRtYXNnV3BxVkRfZHNIYXdHeUFfX1pTWFo4Tzg0WHA0aWhjNHk0eExYcnFfUmcwOFZvU0E?oc=5",
+            "published_at": "2026-12-29 07:30:28 KST"
+          },
+          {
+            "title": "Springer Nature websites offline for days after cyberattack - Science | AAAS",
+            "title_ko": "Springer Nature 웹사이트, 사이버 공격 후 며칠간 오프라인",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTmpYWDhybkplZnIzR29FdS04THA0SVc2R1Jrel9ZSl9uTzVVZEhuMmpaSG90RU5IeW1HWm1nT2xHUnJLXzRpX0ZiMkNXTFFnSk9ZTEh5Ymh4RDEyUldlWG9Mam9GQUE3bzFFMEl5enNQOF96eGVpNWZnTmxFUnZNck93Nm9ja0p1ZmxqajJfMEhkQVZfS05sSmVrZw?oc=5",
+            "published_at": "2026-12-29 03:18:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Anthropic",
+        "reason": "AI 분야의 주요 기업인 Anthropic 관련 뉴스가 3건으로, AI 기술 발전 및 경쟁 구도에 대한 높은 관심을 나타냅니다.",
+        "us_news_refs": [
+          4,
+          40
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Anthropic shuts down Claude device-scanning test, admits it went too far - Cybernews",
+            "title_ko": "Anthropic, Claude 기기 스캔 테스트 중단, 과했다고 인정",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZDNEak96dk9mRHJYWlhkdS0xa1dkdjVBTTFKd1o1SFFQdTRlbEpORE55eG9JbGZtR3NPUmJnUGlMMzBUR1ltUmlRMFFhbzRhUi1JWDR4M2dVVjN5aTFPLWF1NU5iNHRlX1NMYzRsd21seHZuMEJNS2NxYnZDNkRVcVhZZw?oc=5",
+            "published_at": "2026-12-29 16:35:00 KST"
+          },
+          {
+            "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+            "title_ko": "전 OpenAI, Anthropic 연구원, 안전 기준 완화 노력 상세 공개",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+            "published_at": "2026-12-29 05:49:47 KST"
+          }
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "reason": "AI 분야의 선두 주자인 OpenAI에 대한 뉴스가 2건으로, 관련 기술 개발 및 사업 확장 동향을 보여줍니다.",
+        "us_news_refs": [
+          29,
+          40
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Investors Finally Start to Question if OpenAI Is Worth Its Trillion Dollar Valuation - Gizmodo",
+            "title_ko": "투자자들, OpenAI의 조 단위 가치 의문 제기 시작",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSlFXeHR0SU1xdzZoaGk5MHJDbTBmMnNaSjZqRmZqd3NRR01kM1JMTTV1M2diZFpWRFRiNFpNeWR6Y0dKckFlVW8xVDBnR2xMZ201ajJwNVV4djRua0ljOTJYNERLNVdVY2Vfbml4TFBlMlBwVUFKOVZ6RTdrMEJqUnpxMEVfdkhzNUk5aDV6NmRHYzZpenJ5Ni1GcWwtYTlBUURZekYxLVRmWVpTYS03X05VSEdNUQ?oc=5",
+            "published_at": "2026-12-29 08:00:17 KST"
+          },
+          {
+            "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+            "title_ko": "전 OpenAI, Anthropic 연구원, 안전 기준 완화 노력 상세 공개",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+            "published_at": "2026-12-29 05:49:47 KST"
+          }
+        ]
+      }
+    ],
     "outlook": {
       "sectors": [],
       "stocks": []
     },
     "collected": {
-      "news": 22
+      "news": 50
     }
   },
   "kr": {
     "top3_sectors": [
       {
-        "name": "AI",
-        "reason": "AI 섹터는 2건의 보도에서 언급되며, 관련 종목들의 움직임이 주목받고 있습니다 (총 2건).",
+        "name": "개인정보 유출",
+        "reason": "개인정보 유출 관련 뉴스가 3건으로, 데이터 보안 및 개인정보 보호에 대한 사회적 경각심을 보여줍니다.",
         "kr_news_refs": [
-          6,
-          17,
-          22,
-          36
+          5,
+          45,
+          55
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "[의약품정책 랜덤박스] AI 시대에 대처하는 약사의 직능 - 약사공론",
+            "title": "오뚜기도 해킹 피해…고객 개인정보 1,621건 유출 - 연합뉴스TV",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mYjU2aGxfSVRKb3VRd01CRHdyR3p6QUZWQXNERFVGNTc5cGhqRjNxN3hhVm5NZ1dncU1ySVdUWGVSX0RiNFBXOTctMEJEb29zN1hfTW1LVHpJSHhDRUFiX3Y1RWFuV09NOWUtdw?oc=5",
-            "published_at": "2026-12-29 05:47:00 KST"
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IOF9JdzJadmNrcko3Uk1uTHJHVHF3cUFPaUxDN25ZSjlUa3ZsNW1vd3FZMTB3OEhJX1NpTjhmakpLZkpiQUdMcWdUNDQ0SW83SVhFa3cyRUotbGh1UzU5MlU5RHVlREk?oc=5",
+            "published_at": "2026-12-29 16:54:00 KST"
           },
           {
-            "title": "[신년인터뷰] ⑭ 임종식 경북교육감 \"AI 활용해 학생 맞춤형 교육 실현\"",
+            "title": "[속보]법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261224104800053",
-            "published_at": "2026-12-29 07:10:36 KST"
+            "url": "https://www.mk.co.kr/news/society/12245382",
+            "published_at": "2026-12-29 18:43:25 KST"
           },
           {
-            "title": "[신년인터뷰] ⑨ 안민석 경기도교육감 \"초등 교내 AI 전면 금지 기준 논의\"",
+            "title": "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261228116100061",
-            "published_at": "2026-12-29 07:10:27 KST"
-          },
-          {
-            "title": "[인&아웃] AI 아포칼립스",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261228101100546",
-            "published_at": "2026-12-29 07:00:25 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261229170300004",
+            "published_at": "2026-12-29 18:30:45 KST"
           }
         ]
       }
@@ -64,74 +165,61 @@
   "youtube": {
     "top3_sectors": [
       {
-        "name": "AI",
+        "name": "반도체",
         "freq": 2,
-        "summary": "2027년에 새롭게 떠오를 주도주로 AI 관련 종목들이 언급되었습니다. AI 분야의 혼란을 예언한 전문가의 분석과 함께 특정 기업에 돈이 몰릴 것이라는 전망이 제시되었습니다.",
+        "summary": "삼성전자 이익 전망 하향에도 불구하고 AI 수익화에서 반도체의 새로운 상승 동력을 찾고 있다는 분석이 있습니다. AI 관련 기술 발전이 반도체 산업에 긍정적인 영향을 미칠 수 있다는 시각이 제시되었습니다.",
         "refs": [
-          3,
           5
         ],
-        "reason": "2027년에 새롭게 떠오를 주도주로 AI 관련 종목들이 언급되었습니다. AI 분야의 혼란을 예언한 전문가의 분석과 함께 특정 기업에 돈이 몰릴 것이라는 전망이 제시되었습니다.",
+        "reason": "삼성전자 이익 전망 하향에도 불구하고 AI 수익화에서 반도체의 새로운 상승 동력을 찾고 있다는 분석이 있습니다. AI 관련 기술 발전이 반도체 산업에 긍정적인 영향을 미칠 수 있다는 시각이 제시되었습니다.",
         "related_videos": [
+          {
+            "title": "삼성전자 이익 전망 하향에도…AI 수익화에서 찾은 반도체의 새로운 상승 동력| 홍선애, 장우진 금시공 대표 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=Hs_AC2b3mEw",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-29 18:03:07 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "AI 수익화에서 반도체의 새로운 상승 동력을 찾을 수 있다는 분석이 있습니다. 또한, 2027년에 새롭게 떠오를 주식들 중 AI 관련 종목들이 언급될 가능성이 시사되었습니다.",
+        "refs": [
+          5,
+          8
+        ],
+        "reason": "AI 수익화에서 반도체의 새로운 상승 동력을 찾을 수 있다는 분석이 있습니다. 또한, 2027년에 새롭게 떠오를 주식들 중 AI 관련 종목들이 언급될 가능성이 시사되었습니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자 이익 전망 하향에도…AI 수익화에서 찾은 반도체의 새로운 상승 동력| 홍선애, 장우진 금시공 대표 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=Hs_AC2b3mEw",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-29 18:03:07 KST"
+          },
           {
             "title": "AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들",
             "url": "https://www.youtube.com/watch?v=IeMPzoozkAw",
             "channel_name": "소수몽키",
             "published_at": "2026-12-28 22:12:35 KST"
-          },
-          {
-            "title": "반도체 다음 주도주 '여기서' 나옵니다. 2027 주식시장, 특정 기업에 돈이 몰립니다 (특집 콘텐츠 - 김광석, 박정호)",
-            "url": "https://www.youtube.com/watch?v=7pEexuGJmFA",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-28 20:00:38 KST"
           }
         ]
       },
       {
-        "name": "반도체",
-        "freq": 2,
-        "summary": "반도체 섹터가 다음 주도주가 될 가능성이 언급되었습니다. 특정 기업에 자금이 집중될 것이라는 분석과 함께 관련 산업의 동향이 다뤄졌습니다.",
+        "name": "금",
+        "freq": 1,
+        "summary": "미국채를 매도하고 금을 매수해야 한다는 분석이 있습니다. 특정 시점부터 금값이 다시 상승할 것이라는 전망이 제시되었습니다.",
         "refs": [
-          5,
-          8
+          4
         ],
-        "reason": "반도체 섹터가 다음 주도주가 될 가능성이 언급되었습니다. 특정 기업에 자금이 집중될 것이라는 분석과 함께 관련 산업의 동향이 다뤄졌습니다.",
+        "reason": "미국채를 매도하고 금을 매수해야 한다는 분석이 있습니다. 특정 시점부터 금값이 다시 상승할 것이라는 전망이 제시되었습니다.",
+        "_weak_signal": true,
         "related_videos": [
           {
-            "title": "반도체 다음 주도주 '여기서' 나옵니다. 2027 주식시장, 특정 기업에 돈이 몰립니다 (특집 콘텐츠 - 김광석, 박정호)",
-            "url": "https://www.youtube.com/watch?v=7pEexuGJmFA",
+            "title": "금값 '이때부터' 다시 오른다, 미국채 던지고 금을 쓸어담는다 (홍익희 교수)",
+            "url": "https://www.youtube.com/watch?v=xPhup2FdkmU",
             "channel_name": "김작가 TV",
-            "published_at": "2026-12-28 20:00:38 KST"
-          },
-          {
-            "title": "삼성전자 조짐 심상치 않아요, 2027년 1월 엄청난 일 터진다? (김현준 대표)",
-            "url": "https://www.youtube.com/watch?v=iS68K5BDhnc",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-28 19:00:17 KST"
-          }
-        ]
-      },
-      {
-        "name": "국내 증시",
-        "freq": 2,
-        "summary": "국내 주식 시장에서 현금 비중을 유지하며 다음 주도주를 기다려야 한다는 의견이 제시되었습니다. 또한, 공공기관 지방 이전 결정과 이에 대한 기관들의 반발이 언급되었습니다.",
-        "refs": [
-          4,
-          6
-        ],
-        "reason": "국내 주식 시장에서 현금 비중을 유지하며 다음 주도주를 기다려야 한다는 의견이 제시되었습니다. 또한, 공공기관 지방 이전 결정과 이에 대한 기관들의 반발이 언급되었습니다.",
-        "related_videos": [
-          {
-            "title": "밀리면 물타기 금지! 현금 30% 쥐고 기다려야 할 다음 주도주는?ㅣ명민준, 서수진, 유창희 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=JnauvRhi4ks",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-28 21:00:09 KST"
-          },
-          {
-            "title": "174개 공공기관 지방이전 결정, 총력투쟁을 선언한 기관들",
-            "url": "https://www.youtube.com/watch?v=zsuGJDe4qgg",
-            "channel_name": "슈카월드",
-            "published_at": "2026-12-28 19:36:39 KST"
+            "published_at": "2026-12-29 19:00:30 KST"
           }
         ]
       }
@@ -140,18 +228,18 @@
       {
         "name": "삼성전자",
         "freq": 1,
-        "summary": "2027년 1월에 삼성전자와 관련하여 큰 변화가 있을 것이라는 예측이 제기되었습니다. 해당 종목에 대한 마지막 기회가 될 수 있다는 언급이 있었습니다.",
+        "summary": "삼성전자의 이익 전망이 하향 조정되었으나, AI 수익화에서 반도체의 새로운 상승 동력을 찾을 수 있다는 분석이 있습니다.",
         "refs": [
-          8
+          5
         ],
-        "reason": "2027년 1월에 삼성전자와 관련하여 큰 변화가 있을 것이라는 예측이 제기되었습니다. 해당 종목에 대한 마지막 기회가 될 수 있다는 언급이 있었습니다.",
+        "reason": "삼성전자의 이익 전망이 하향 조정되었으나, AI 수익화에서 반도체의 새로운 상승 동력을 찾을 수 있다는 분석이 있습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "삼성전자 조짐 심상치 않아요, 2027년 1월 엄청난 일 터진다? (김현준 대표)",
-            "url": "https://www.youtube.com/watch?v=iS68K5BDhnc",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-28 19:00:17 KST"
+            "title": "삼성전자 이익 전망 하향에도…AI 수익화에서 찾은 반도체의 새로운 상승 동력| 홍선애, 장우진 금시공 대표 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=Hs_AC2b3mEw",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-29 18:03:07 KST"
           }
         ]
       }
@@ -162,39 +250,63 @@
     "us": {
       "stocks": [
         {
+          "name": "Anthropic",
+          "freq": 3
+        },
+        {
+          "name": "OpenAI",
+          "freq": 2
+        },
+        {
+          "name": "CXMT",
+          "freq": 2
+        },
+        {
+          "name": "IONQ",
+          "freq": 2
+        },
+        {
           "name": "Nvidia",
           "freq": 1
         },
         {
-          "name": "Terawulf",
+          "name": "ProQR Therapeutics",
           "freq": 1
         },
         {
-          "name": "L.B. Foster",
+          "name": "SpaceX",
           "freq": 1
         },
         {
-          "name": "CV Sciences",
+          "name": "Compass Pathways",
           "freq": 1
         },
         {
-          "name": "XBP Global",
+          "name": "ExxonMobil",
           "freq": 1
         },
         {
-          "name": "Amazon",
+          "name": "Taylor Swift",
           "freq": 1
         },
         {
-          "name": "Pantages Capital Acquisition",
+          "name": "Børns",
           "freq": 1
         },
         {
-          "name": "American Airlines",
+          "name": "Frost Bank",
           "freq": 1
         },
         {
-          "name": "Gulf Resources",
+          "name": "Elizabeth Holmes",
+          "freq": 1
+        },
+        {
+          "name": "Carter’s",
+          "freq": 1
+        },
+        {
+          "name": "Waymo",
           "freq": 1
         }
       ],
@@ -204,35 +316,59 @@
           "freq": 1
         },
         {
-          "name": "반도체",
-          "freq": 1
+          "name": "Cybersecurity",
+          "freq": 2
+        },
+        {
+          "name": "Bitcoin",
+          "freq": 3
+        },
+        {
+          "name": "Oil",
+          "freq": 2
+        },
+        {
+          "name": "Memory Chips",
+          "freq": 2
         },
         {
           "name": "Healthcare",
           "freq": 2
         },
         {
-          "name": "데이터 센터",
+          "name": "EVs",
           "freq": 1
         },
         {
-          "name": "Energy",
+          "name": "Real Estate",
           "freq": 1
         },
         {
-          "name": "항공",
+          "name": "Retail",
           "freq": 1
         },
         {
-          "name": "자동차",
+          "name": "Driverless Vehicles",
           "freq": 1
         },
         {
-          "name": "금",
+          "name": "Biotechnology",
           "freq": 1
         },
         {
-          "name": "브롬",
+          "name": "Sporting Goods",
+          "freq": 1
+        },
+        {
+          "name": "Banking",
+          "freq": 1
+        },
+        {
+          "name": "Taxation",
+          "freq": 1
+        },
+        {
+          "name": "Airlines",
           "freq": 1
         }
       ]
@@ -240,35 +376,23 @@
     "kr": {
       "stocks": [
         {
-          "name": "한미약품",
+          "name": "JW중외제약",
           "freq": 2
         },
         {
-          "name": "OCI홀딩스",
-          "freq": 1
-        },
-        {
-          "name": "대명에너지",
-          "freq": 1
+          "name": "올릭스",
+          "freq": 2
         },
         {
           "name": "HD현대에너지솔루션",
-          "freq": 1
+          "freq": 2
         },
         {
-          "name": "파이온엑스",
-          "freq": 1
+          "name": "오뚜기",
+          "freq": 2
         },
         {
-          "name": "그리드위즈",
-          "freq": 1
-        },
-        {
-          "name": "CJ제일제당",
-          "freq": 1
-        },
-        {
-          "name": "포스코",
+          "name": "NAVER",
           "freq": 1
         },
         {
@@ -276,29 +400,61 @@
           "freq": 1
         },
         {
-          "name": "애드바이오텍",
+          "name": "Kakao",
+          "freq": 1
+        },
+        {
+          "name": "프리티",
+          "freq": 1
+        },
+        {
+          "name": "큐라클",
+          "freq": 1
+        },
+        {
+          "name": "이해진",
+          "freq": 1
+        },
+        {
+          "name": "신동빈",
+          "freq": 1
+        },
+        {
+          "name": "담철곤",
+          "freq": 1
+        },
+        {
+          "name": "김호연",
+          "freq": 1
+        },
+        {
+          "name": "이명희",
+          "freq": 1
+        },
+        {
+          "name": "구본학",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "AI",
+          "name": "개인정보 유출",
+          "freq": 3
+        },
+        {
+          "name": "한식",
           "freq": 2
         },
         {
-          "name": "반도체",
-          "freq": 1
-        },
-        {
-          "name": "부동산",
+          "name": "비만 치료제",
           "freq": 2
         },
         {
-          "name": "제약/바이오",
+          "name": "황반변성 치료제",
           "freq": 2
         },
         {
-          "name": "2차전지",
+          "name": "주식 투자",
           "freq": 2
         },
         {
@@ -306,31 +462,11 @@
           "freq": 2
         },
         {
-          "name": "보험",
-          "freq": 1
+          "name": "부동산",
+          "freq": 2
         },
         {
-          "name": "자동차",
-          "freq": 1
-        },
-        {
-          "name": "철강",
-          "freq": 1
-        },
-        {
-          "name": "석유화학",
-          "freq": 1
-        },
-        {
-          "name": "로봇",
-          "freq": 1
-        },
-        {
-          "name": "의약품",
-          "freq": 1
-        },
-        {
-          "name": "의료기기",
+          "name": "소상공인 지원",
           "freq": 1
         },
         {
@@ -338,7 +474,27 @@
           "freq": 1
         },
         {
-          "name": "건축자재",
+          "name": "무역 범죄",
+          "freq": 1
+        },
+        {
+          "name": "AI 교육",
+          "freq": 1
+        },
+        {
+          "name": "첨단 전략 산업",
+          "freq": 1
+        },
+        {
+          "name": "GMO 표시",
+          "freq": 1
+        },
+        {
+          "name": "반도체",
+          "freq": 1
+        },
+        {
+          "name": "프랜차이즈",
           "freq": 1
         }
       ]
