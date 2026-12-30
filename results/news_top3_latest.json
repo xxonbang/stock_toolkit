@@ -1,29 +1,127 @@
 {
-  "generated_at": "2026-12-30 07:31 KST",
+  "generated_at": "2026-12-30 20:01 KST",
   "phase": 2,
   "us": {
-    "top3_sectors": [],
-    "top3_stocks": [
+    "top3_sectors": [
       {
-        "name": "Trump",
-        "reason": "정치적 인물과 관련된 뉴스가 2건 언급되었습니다 (총 2건)",
+        "name": "Fed Minutes",
+        "reason": "미국 연준 의사록 공개와 관련된 논의가 시장 전반에 영향을 미치며 주목받았습니다 (총 5건)",
         "us_news_refs": [
           1,
-          23
+          3,
+          7,
+          39
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Judge says paid access to Trump’s social media posts likely unconstitutional",
-            "title_ko": "트럼프 소셜 미디어 유료 접근, 위헌 가능성 시사",
-            "url": "https://www.investing.com/news/economic-indicators/judge-says-paid-access-to-trumps-social-media-posts-likely-unconstitutional-5106722",
-            "published_at": "2026-12-30 07:12:15 KST"
+            "title": "World stocks, dollar steady ahead of Fed minutes - Reuters",
+            "title_ko": "세계 주식, 달러, Fed 의사록 앞두고 안정 - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+            "published_at": "2026-12-30 19:28:09 KST"
           },
           {
-            "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-            "title_ko": "트럼프, 1월 1일 캐나다 차량·부품 관세 50% 인상 가능성",
-            "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-            "published_at": "2026-12-28 22:00:41 KST"
+            "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC",
+            "title_ko": "산타 랠리 주춤, 트레이더들 Fed 의사록 대비: 실시간 업데이트 - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+            "published_at": "2026-12-30 17:36:38 KST"
+          },
+          {
+            "title": "Dollar hovers near 22-month high before minutes, on track for decade-best year",
+            "title_ko": "달러, 의사록 앞두고 22개월 최고치 근접, 연간 최고치 기록 중",
+            "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+            "published_at": "2026-12-30 19:53:03 KST"
+          },
+          {
+            "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
+            "title_ko": "2027년 연준의 주요 과제: 인플레이션부터 금리까지 - CBS News",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
+            "published_at": "2026-12-30 04:29:14 KST"
+          }
+        ]
+      },
+      {
+        "name": "Dollar",
+        "reason": "달러화의 움직임과 관련된 분석 및 전망이 시장에서 중요하게 다루어졌습니다 (총 3건)",
+        "us_news_refs": [
+          1,
+          7,
+          14
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "World stocks, dollar steady ahead of Fed minutes - Reuters",
+            "title_ko": "세계 주식, 달러, Fed 의사록 앞두고 안정 - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+            "published_at": "2026-12-30 19:28:09 KST"
+          },
+          {
+            "title": "Dollar hovers near 22-month high before minutes, on track for decade-best year",
+            "title_ko": "달러, 의사록 앞두고 22개월 최고치 근접, 연간 최고치 기록 중",
+            "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+            "published_at": "2026-12-30 19:53:03 KST"
+          },
+          {
+            "title": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
+            "title_ko": "영국 파운드, 달러 강세 및 Fed 금리 인상 베팅에 52주 최저치 기록",
+            "url": "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186",
+            "published_at": "2026-12-30 19:32:09 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Nvidia",
+        "reason": "AI 칩 수요와 관련된 지속적인 관심이 Nvidia의 주가에 영향을 미치고 있습니다 (총 1건)",
+        "us_news_refs": [
+          3,
+          24,
+          34
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates - CNBC",
+            "title_ko": "산타 랠리 주춤, 트레이더들 Fed 의사록 대비: 실시간 업데이트 - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5",
+            "published_at": "2026-12-30 17:36:38 KST"
+          },
+          {
+            "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario - The Motley Fool",
+            "title_ko": "예측: 지금 Nvidia 1만 달러 투자, 최상의 시나리오 시 2027년 말까지 이만큼 될 수도 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObU9Kb000NTZYRk5US2FPYkhsaG5ocWdzal9sNVRkdVNnamkxQm82dUpCRlVTWk9Pekh1ZkpDZXdtczR5NWJtbkZlR0xYT1MyT1lxTDJta0ZLUWF5QWFVSUVRLWtOX3hSMjdlbE5PN2xuTkVjdEhnUi1FMzlRdWtDQWRCeE8tUUlHWEdXVHN2NzlFT2k3RzF3eFNNN3pfM25BTkd4dGpoNlFOdDlGZUpKMWxhNFJQbUFkSFNURWxTLUZDWUZMWlVrMk1DbEpjbnU1UlRESW42bjBvd3NyQ2wwbE80eGtGVE85VThoVV9qejB3Zw?oc=5",
+            "published_at": "2026-12-30 10:12:00 KST"
+          },
+          {
+            "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading - WSJ",
+            "title_ko": "미국 주식, 국채 수익률 상승 및 거래량 적어 하락 - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
+            "published_at": "2026-12-30 06:35:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "Kering",
+        "reason": "명품 산업 내 Kering의 실적 및 전망에 대한 분석이 있었습니다 (총 2건)",
+        "us_news_refs": [
+          8,
+          40
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Kering shares hit as Gucci owner seeks to stem damage after CEO calls clients ’crazies’",
+            "title_ko": "구찌 모기업 Kering, CEO '미친 고객' 발언 후 손실 막기 위해 주가 하락",
+            "url": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
+            "published_at": "2026-12-30 19:48:18 KST"
+          },
+          {
+            "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event - Financial Times",
+            "title_ko": "구찌 행사서 Kering 최고 경영진, '최고급 고객들은 어떤 질병이 있어야 한다'고 발언 - Financial Times",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMHh5VnllZ0hCaThZVDdzczloN0hhVVZncTgySmxDbThSRFlla3BQZ21pNEFSUkZIMUZIZnFBSlVnX1p2eWFTRXpqeHo5RzNvNk9BVzFOS2tiaEItbmVDSVFCSG9DYTVDNVRyZDBKMlZqQmJLX0JFdk1HdTRzUURVU2lkM0U?oc=5",
+            "published_at": "2026-12-30 04:28:17 KST"
           }
         ]
       }
@@ -33,80 +131,171 @@
       "stocks": []
     },
     "collected": {
-      "news": 23
+      "news": 50
     }
   },
   "kr": {
     "top3_sectors": [
       {
-        "name": "관광",
-        "reason": "관광 산업 관련 긍정적인 소식들이 다수 보도되며 주목받았습니다 (총 4건)",
+        "name": "반도체",
+        "reason": "국내 반도체 산업의 동향과 관련 기업들의 움직임이 시장에서 중요하게 다루어졌습니다 (총 3건)",
         "kr_news_refs": [
-          11,
-          41,
-          45,
-          46
+          3,
+          67,
+          69,
+          75,
+          79
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "[신년인터뷰] 진병영 함양군수 \"달라지는 여건, 성장 기회로 삼을 것\"",
+            "title": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준 - 연합뉴스",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261229078700052",
-            "published_at": "2026-12-30 07:10:40 KST"
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obEJkc1pwVXhmWU9QTnhsS1pqZHkwUkUtclEwZGpncDRuQVpYTEdRbm1YaGgzWWNSeVNmRGU5QmgwYUVDRGRldF9WQklsVnlqdFNnU2xiZFVIbUXSAWBBVV95cUxQOFVId3NfTjJhOUYyZ2tzZTRmcm52TjlDSVVmVmdaa0pCeWtWdHVEXzRqWUVvb19OZlJFdnJEekZicFlpdjBwc0JpS0NwY2lQN3p5MUZSVmlUQ0RyRjcwYTM?oc=5",
+            "published_at": "2026-12-30 17:48:36 KST"
           },
           {
-            "title": "[신년인터뷰] 정명희 부산 북구청장 \"화명생태공원, 대표 야간 관광명소로\"",
+            "title": "반도체 호황에 1조弗 시대 열었지만…中企엔 낙수효과 '미미' - 한국무역협회-KITA.NET",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261229107800051",
-            "published_at": "2026-12-30 07:10:08 KST"
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1JtckpFREMxNXNTd1JkTXFSSEYwT1k0TGw2Q056ZHJsX3NiSlY0TTlTRDFoV2tReVh3YW96bEtack5ubUtJU2RWTmhpMW53eVZHWXUyYmpiemhHd3JYa2VOYXl2WGF2NW5QUW8tYjB0eTRLX0xtVzZIMlRMZktaMVp0LTY3M1ViTnJOZVZGQ1BOZEpGRW5RNFJOeUlKQk0xLTNVMDkwLTgyRFZham5pYnVoUjdxdC14czNmQUEwU2tOc1hqVmxsNjFxbEZGSGJka1ZPbkl3?oc=5",
+            "published_at": "2026-12-30 18:08:31 KST"
           },
           {
-            "title": "[신년인터뷰] 강철호 부산 동구청장 \"북항을 관광명소로 육성\"",
+            "title": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261229117100051",
-            "published_at": "2026-12-30 07:10:03 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261230165800054",
+            "published_at": "2026-12-30 18:07:45 KST"
           },
           {
-            "title": "[신년인터뷰] 공한수 부산 서구청장 \"의료·관광산업 육성해 일자리 창출\"",
+            "title": "K반도체도 5년뒤 중국에 잡힌다…기술분야 10개중 9개 뒤처져 [2027 신년기획]",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261228123800051",
-            "published_at": "2026-12-30 07:10:02 KST"
+            "url": "https://www.mk.co.kr/news/business/12246353",
+            "published_at": "2026-12-30 18:02:52 KST"
+          },
+          {
+            "title": "삼양그룹, 반도체·바이오 소재 키워 화학사업 체질 바꾼다",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12246352",
+            "published_at": "2026-12-30 17:59:36 KST"
           }
         ]
       },
       {
-        "name": "AI",
-        "reason": "AI 기술 및 관련 기업에 대한 뉴스가 3건 언급되었습니다 (총 3건)",
+        "name": "부동산",
+        "reason": "부동산 시장의 변화와 관련된 소식이 시장에서 꾸준히 언급되었습니다 (총 4건)",
         "kr_news_refs": [
-          1,
-          2,
-          34
+          5,
+          11,
+          12
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "구글, 성탄절 해킹으로 ‘제미나이 4’ 코드 유출…“FBI 수사 착수” - KBS 뉴스",
+            "title": "[속보]서초구, 반포현대에 재초환 부담금 부과···1인당 2억1850만원 - 경향신문",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cjdjdFN2dWRLOU9aczVkbk1RTlhVRFMxc0x0ZFQxZlhldTlRd1NBU3R4YjRTa01JWWdsMFk0czAtemVOUGszTzdhWHAxcXphVnQyaF9LYVVsWDQ?oc=5",
-            "published_at": "2026-12-30 06:39:00 KST"
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFQUhTOFdRV1dRTjk2ZE1odVN0Qm1zaENqOTZ5NmV3SV9oRmFUTG55YjBrVm9mMm1wNk03RzJQWjdEYk81UkdkcFVMUTJ5NkxESUlCLWlrN2l4QdIBX0FVX3lxTE51bEE0LXV0YWdvZmN1NTItU1RySHN3dm90RmsxNzd2aVZzZlRBOFE2OUhyOEFka3l5LXhnOWNLNXh6YllBSVZLY3RhNmRlTWZnQzVyVzRkeXhZWGVmWEhJ?oc=5",
+            "published_at": "2026-12-30 16:45:00 KST"
           },
           {
-            "title": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락 - 연합인포맥스",
+            "title": "“같은 아파트 같은 평형인데 5억원 차이라니”…내년 임대차 ‘갱신 쇼크’ 오나 - 매일경제",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bnNIVHU5MktselY4YUhULXlrUVdhbk9OYy04WWNySXFmdFVROV8tSlVyQm5uNnNUZnFPS1ZHZHhWeC1JMTBjZHRPZFVCUHZKWWZvMmZsQTZZXzk0LUR5ZVFxYmNFQjQ0LXQzQThhdEU?oc=5",
-            "published_at": "2026-12-30 06:38:58 KST"
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54T2NBRzQzbl90YU5OU2tXdExnamE4M3MtZThsVzN2YVE4Q01zbm9sVjBZYWRGMUlodFBtNGdfd1FNOGVYZ182YW91R0pfMnFDenlsWg?oc=5",
+            "published_at": "2026-12-30 14:45:38 KST"
           },
           {
-            "title": "[신년인터뷰] 장기수 천안시장 \"미래 성장동력 확보·AI 대전환 주력\"",
+            "title": "15억 아파트 산 청년, 부모 지원금은 얼마?…집값 비쌀수록 커지는 ‘부모 찬스’ - JTBC",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261228040600063",
-            "published_at": "2026-12-30 07:10:14 KST"
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzd2R0YW5KaWlsejh6a2VxYVRqeFVrM2RDeDZZd2NZODRzbXRKRmxzUmlZY0Jpa2tDUEFzZlBTYjBRRnZCVHJuRWx3U1pTUzRNcHBJNw?oc=5",
+            "published_at": "2026-12-30 14:31:49 KST"
+          }
+        ]
+      },
+      {
+        "name": "바이오/헬스케어",
+        "reason": "바이오 및 헬스케어 분야의 기업들과 관련된 소식이 시장의 관심을 받았습니다 (총 3건)",
+        "kr_news_refs": [
+          6,
+          13,
+          79
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "올릭스, 황반변성 후보물질 OLX301A 미국 임상 2a상 IND 승인 - MEDI:GATE NEWS",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBYkZGYzVjc0k1eEZ6Y2JNYWNsYmVvOF9jQXRGRGd5SmVZY3RPb2F0S2Q2QndQelB6NHFfNHNHb2ZyUkx4aERrSUg2RmZLdVNjc1FsSVJLTQ?oc=5",
+            "published_at": "2026-12-30 16:24:00 KST"
+          },
+          {
+            "title": "삼성바이오 임단협 1년 만에 타결...임금 6.2% 인상 - YTN",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0ydkpxRlJ0eURDQnhXREU1U1ZGczhubl8tekJmTldOLWRaT0FPWHdKeUFUaFo5RGdqRkNNUjBvMzNBXzRyaXcwOFNENkYxWTMtUzN4a0V2ejgwWXQ1dWc?oc=5",
+            "published_at": "2026-12-30 14:13:00 KST"
+          },
+          {
+            "title": "삼양그룹, 반도체·바이오 소재 키워 화학사업 체질 바꾼다",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/business/12246352",
+            "published_at": "2026-12-30 17:59:36 KST"
           }
         ]
       }
     ],
-    "top3_stocks": [],
+    "top3_stocks": [
+      {
+        "name": "YTN",
+        "reason": "YTN의 매각 및 경영권 관련 이슈가 시장에서 주목받았습니다 (총 3건)",
+        "kr_news_refs": [
+          27,
+          30,
+          47
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "YTN '유진 체제' 2년10개월 만에 원점…지분 39.17% 어디로",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261230170300005",
+            "published_at": "2026-12-30 19:06:23 KST"
+          },
+          {
+            "title": "방미통위 'YTN 최대주주' 자격 직권취소…유진, 법적대응 예고(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261230138653017",
+            "published_at": "2026-12-30 18:59:02 KST"
+          },
+          {
+            "title": "尹 정부가 승인한 YTN 민영화 뒤집혔다…방미통위 취소 의결에 유진 “법적 대응”",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/politics/12246360",
+            "published_at": "2026-12-30 18:26:53 KST"
+          }
+        ]
+      },
+      {
+        "name": "삼성전자",
+        "reason": "삼성전자의 반도체 사업 및 신규 기술 관련 소식이 시장에서 중요하게 다루어졌습니다 (총 2건)",
+        "kr_news_refs": [
+          1,
+          3
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "2026년을 빛낸 삼성디스플레이의 혁신 기술 6 - 삼성디스플레이 뉴스룸",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zNkY0ZnRnMXYzeWs4VTNHNW5ydEFNNHA3R1JCbm1xRkx5ZEdJSVg5ZktCRmhPTWtyTHl0S0NTZXE0XzBSa0RhTmFnSFd0QQ?oc=5",
+            "published_at": "2026-12-30 19:33:15 KST"
+          },
+          {
+            "title": "올해 수익률 1위는 원유…코스피, 급등락에도 주요국중 최고수준 - 연합뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obEJkc1pwVXhmWU9QTnhsS1pqZHkwUkUtclEwZGpncDRuQVpYTEdRbm1YaGgzWWNSeVNmRGU5QmgwYUVDRGRldF9WQklsVnlqdFNnU2xiZFVIbUXSAWBBVV95cUxQOFVId3NfTjJhOUYyZ2tzZTRmcm52TjlDSVVmVmdaa0pCeWtWdHVEXzRqWUVvb19OZlJFdnJEekZicFlpdjBwc0JpS0NwY2lQN3p5MUZSVmlUQ0RyRjcwYTM?oc=5",
+            "published_at": "2026-12-30 17:48:36 KST"
+          }
+        ]
+      }
+    ],
     "outlook": {
       "sectors": [],
       "stocks": []
@@ -118,20 +307,51 @@
   "youtube": {
     "top3_sectors": [
       {
-        "name": "AI",
-        "freq": 2,
-        "summary": "CES 2027의 주인공이 바뀔 수 있으며, AI 분야에서 새로운 주도주가 등장할 가능성이 언급되었습니다. 또한, AI 관련 기술의 발전과 함께 예상치 못한 이슈(예: 코드 해킹 도난)도 발생할 수 있음을 시사합니다.",
+        "name": "반도체",
+        "freq": 3,
+        "summary": "2026년 말 반도체 섹터의 약세가 시장을 흔들었으며, 2027년 삼전닉스(삼성전자와 SK하이닉스를 포함하는 것으로 추정)의 반등 가능성이 언급되었습니다. 또한, 연초에도 반도체 관련 이슈가 이어질 수 있다는 전망이 나왔습니다.",
         "refs": [
           1,
-          4
+          3,
+          6
         ],
-        "reason": "CES 2027의 주인공이 바뀔 수 있으며, AI 분야에서 새로운 주도주가 등장할 가능성이 언급되었습니다. 또한, AI 관련 기술의 발전과 함께 예상치 못한 이슈(예: 코드 해킹 도난)도 발생할 수 있음을 시사합니다.",
+        "reason": "2026년 말 반도체 섹터의 약세가 시장을 흔들었으며, 2027년 삼전닉스(삼성전자와 SK하이닉스를 포함하는 것으로 추정)의 반등 가능성이 언급되었습니다. 또한, 연초에도 반도체 관련 이슈가 이어질 수 있다는 전망이 나왔습니다.",
         "related_videos": [
           {
-            "title": "마이크론 등 반도체 약세 지속...구글, Gemini 코드 2종 해킹 도난 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=vQYYJl-vueE",
+            "title": "[26.12.30 오후 방송 전체보기] 코스피는 울고, 코스닥은 웃었다...폐장일까지 반도체 약세에 시장 흔들",
+            "url": "https://www.youtube.com/watch?v=xPqFJYy6ICw",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-30 07:21:32 KST"
+            "published_at": "2026-12-30 19:14:38 KST"
+          },
+          {
+            "title": "이익 전망 추가 하향 가능성에도 2027년 삼전닉스의 반등을 기대하는 이유ㅣ홍선애, 손인준 유진투자증권 연구위원 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=t-hOECqL_lM",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-30 19:00:33 KST"
+          },
+          {
+            "title": "[12월 30일 마감시황] 바이오·2차전지 순환매 연초에도 이어질까…보안 ETF 경계와 삼성전자 실적보다 중요한 '2월 9일'ㅣ홍선애, 장우진, 김장열 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=MNEuPLE47c4",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-30 17:16:57 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "CES 2027에서 AI가 새로운 주도주 등장의 강력한 신호가 될 수 있다는 분석이 나왔습니다. 또한, AI 대혼란을 예언한 전문가가 2027년에 새롭게 떠오를 주식들을 제시했습니다.",
+        "refs": [
+          8,
+          9
+        ],
+        "reason": "CES 2027에서 AI가 새로운 주도주 등장의 강력한 신호가 될 수 있다는 분석이 나왔습니다. 또한, AI 대혼란을 예언한 전문가가 2027년에 새롭게 떠오를 주식들을 제시했습니다.",
+        "related_videos": [
+          {
+            "title": "CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까",
+            "url": "https://www.youtube.com/watch?v=p_g2IAvye2A",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-29 22:23:15 KST"
           },
           {
             "title": "AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들[재업로드]",
@@ -142,100 +362,82 @@
         ]
       },
       {
-        "name": "반도체",
+        "name": "2차전지",
         "freq": 1,
-        "summary": "마이크론 등 주요 반도체 기업들의 약세가 지속되고 있다는 점이 언급되었습니다. 이는 반도체 시장 전반의 흐름에 대한 부정적인 시각을 반영합니다.",
+        "summary": "2026년 말 바이오 섹터와 함께 2차전지 섹터의 순환매가 연초에도 이어질지에 대한 논의가 있었습니다.",
         "refs": [
-          1
+          6
         ],
-        "reason": "마이크론 등 주요 반도체 기업들의 약세가 지속되고 있다는 점이 언급되었습니다. 이는 반도체 시장 전반의 흐름에 대한 부정적인 시각을 반영합니다.",
+        "reason": "2026년 말 바이오 섹터와 함께 2차전지 섹터의 순환매가 연초에도 이어질지에 대한 논의가 있었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "마이크론 등 반도체 약세 지속...구글, Gemini 코드 2종 해킹 도난 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=vQYYJl-vueE",
+            "title": "[12월 30일 마감시황] 바이오·2차전지 순환매 연초에도 이어질까…보안 ETF 경계와 삼성전자 실적보다 중요한 '2월 9일'ㅣ홍선애, 장우진, 김장열 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=MNEuPLE47c4",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-30 07:21:32 KST"
-          }
-        ]
-      },
-      {
-        "name": "주식 시장 전략",
-        "freq": 2,
-        "summary": "손실이 발생한 종목에 묶여 있지 않고, 내년 시장에서 살아남기 위한 주도주 중심의 대응 전략이 중요하다고 강조되었습니다. 시장 회복 신호와 관련된 예산 규모에 대한 논의도 있었습니다.",
-        "refs": [
-          5,
-          6
-        ],
-        "reason": "손실이 발생한 종목에 묶여 있지 않고, 내년 시장에서 살아남기 위한 주도주 중심의 대응 전략이 중요하다고 강조되었습니다. 시장 회복 신호와 관련된 예산 규모에 대한 논의도 있었습니다.",
-        "related_videos": [
-          {
-            "title": "손실 난 종목에 끌려다니지 마라…내년 장 살아남는 '주도주 30%' 대응 전략ㅣ명민준, 서수진, 이지환 [주린이 구조대]",
-            "url": "https://www.youtube.com/watch?v=QlaU8QPpTmU",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-29 21:00:17 KST"
-          },
-          {
-            "title": "쏟아지는 돈줄과 '역대급 규모' 예산.. 주식시장에 회복 신호 될까? (주식프리미어리그 | 강관우 대표)",
-            "url": "https://www.youtube.com/watch?v=VdkVLCyALpY",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-29 20:00:19 KST"
+            "published_at": "2026-12-30 17:16:57 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "마이크론",
-        "freq": 1,
-        "summary": "마이크론을 포함한 반도체 기업들의 약세가 지속되고 있다는 내용이 언급되었습니다. 이는 해당 종목의 현재 시장 상황에 대한 부정적인 분석을 나타냅니다.",
-        "refs": [
-          1
-        ],
-        "reason": "마이크론을 포함한 반도체 기업들의 약세가 지속되고 있다는 내용이 언급되었습니다. 이는 해당 종목의 현재 시장 상황에 대한 부정적인 분석을 나타냅니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "마이크론 등 반도체 약세 지속...구글, Gemini 코드 2종 해킹 도난 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=vQYYJl-vueE",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-30 07:21:32 KST"
-          }
-        ]
-      },
-      {
-        "name": "구글",
-        "freq": 1,
-        "summary": "구글의 Gemini 코드 2종이 해킹 도난당했다는 사건이 언급되었습니다. 이는 기술 기업의 보안 이슈와 관련된 내용입니다.",
-        "refs": [
-          1
-        ],
-        "reason": "구글의 Gemini 코드 2종이 해킹 도난당했다는 사건이 언급되었습니다. 이는 기술 기업의 보안 이슈와 관련된 내용입니다.",
-        "_weak_signal": true,
-        "related_videos": [
-          {
-            "title": "마이크론 등 반도체 약세 지속...구글, Gemini 코드 2종 해킹 도난 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=vQYYJl-vueE",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-30 07:21:32 KST"
-          }
-        ]
-      },
-      {
         "name": "삼성전자",
-        "freq": 1,
-        "summary": "삼성 갤럭시북이 언급되었습니다. 다만, 해당 영상에서는 구체적인 분석이나 전망보다는 상품 소개의 맥락으로 등장했습니다.",
+        "freq": 2,
+        "summary": "2027년 삼성전자(삼전닉스)의 반등 가능성이 언급되었으며, 2월 9일 삼성전자 실적보다 중요한 이슈가 있을 수 있다는 분석이 나왔습니다.",
         "refs": [
-          1
+          3,
+          6
         ],
-        "reason": "삼성 갤럭시북이 언급되었습니다. 다만, 해당 영상에서는 구체적인 분석이나 전망보다는 상품 소개의 맥락으로 등장했습니다.",
+        "reason": "2027년 삼성전자(삼전닉스)의 반등 가능성이 언급되었으며, 2월 9일 삼성전자 실적보다 중요한 이슈가 있을 수 있다는 분석이 나왔습니다.",
+        "related_videos": [
+          {
+            "title": "이익 전망 추가 하향 가능성에도 2027년 삼전닉스의 반등을 기대하는 이유ㅣ홍선애, 손인준 유진투자증권 연구위원 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=t-hOECqL_lM",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-30 19:00:33 KST"
+          },
+          {
+            "title": "[12월 30일 마감시황] 바이오·2차전지 순환매 연초에도 이어질까…보안 ETF 경계와 삼성전자 실적보다 중요한 '2월 9일'ㅣ홍선애, 장우진, 김장열 [클로징벨 라이브]",
+            "url": "https://www.youtube.com/watch?v=MNEuPLE47c4",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-30 17:16:57 KST"
+          }
+        ]
+      },
+      {
+        "name": "SK하이닉스",
+        "freq": 1,
+        "summary": "2027년 삼전닉스(삼성전자와 SK하이닉스를 포함하는 것으로 추정)의 반등 가능성이 언급되었습니다.",
+        "refs": [
+          3
+        ],
+        "reason": "2027년 삼전닉스(삼성전자와 SK하이닉스를 포함하는 것으로 추정)의 반등 가능성이 언급되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "마이크론 등 반도체 약세 지속...구글, Gemini 코드 2종 해킹 도난 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-            "url": "https://www.youtube.com/watch?v=vQYYJl-vueE",
+            "title": "이익 전망 추가 하향 가능성에도 2027년 삼전닉스의 반등을 기대하는 이유ㅣ홍선애, 손인준 유진투자증권 연구위원 [여의도 인사이트]",
+            "url": "https://www.youtube.com/watch?v=t-hOECqL_lM",
             "channel_name": "삼프로TV",
-            "published_at": "2026-12-30 07:21:32 KST"
+            "published_at": "2026-12-30 19:00:33 KST"
+          }
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "freq": 1,
+        "summary": "영상 제목에 직접적으로 언급되지는 않았으나, 반도체 섹터의 약세 및 반등 논의와 관련하여 Nvidia의 동향이 간접적으로 다뤄졌을 가능성이 있습니다.",
+        "refs": [
+          1
+        ],
+        "reason": "영상 제목에 직접적으로 언급되지는 않았으나, 반도체 섹터의 약세 및 반등 논의와 관련하여 Nvidia의 동향이 간접적으로 다뤄졌을 가능성이 있습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "[26.12.30 오후 방송 전체보기] 코스피는 울고, 코스닥은 웃었다...폐장일까지 반도체 약세에 시장 흔들",
+            "url": "https://www.youtube.com/watch?v=xPqFJYy6ICw",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-30 19:14:38 KST"
           }
         ]
       }
@@ -246,85 +448,125 @@
     "us": {
       "stocks": [
         {
-          "name": "Trump",
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "Kering",
           "freq": 2
         },
         {
-          "name": "Anavex Life Sciences",
+          "name": "Moderna",
+          "freq": 2
+        },
+        {
+          "name": "Apple",
           "freq": 1
         },
         {
-          "name": "Datadog",
+          "name": "PANW",
           "freq": 1
         },
         {
-          "name": "Aptiv",
+          "name": "RBLX",
           "freq": 1
         },
         {
-          "name": "Starbucks",
+          "name": "FTNT",
           "freq": 1
         },
         {
-          "name": "American Airlines",
+          "name": "Oracle",
           "freq": 1
         },
         {
-          "name": "Globe Life",
+          "name": "Alphabet",
           "freq": 1
         },
         {
-          "name": "Ascend Wellness",
+          "name": "SpaceX",
           "freq": 1
         },
         {
-          "name": "Blackstone Infrastructure Strategies",
+          "name": "Fortinet",
           "freq": 1
         },
         {
-          "name": "Transcat",
+          "name": "Micron",
+          "freq": 1
+        },
+        {
+          "name": "Hyundai",
+          "freq": 1
+        },
+        {
+          "name": "Kia",
+          "freq": 1
+        },
+        {
+          "name": "Johnson & Johnson",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "항공",
-          "freq": 2
-        },
-        {
-          "name": "금융",
-          "freq": 2
-        },
-        {
-          "name": "부동산",
-          "freq": 2
-        },
-        {
           "name": "AI",
-          "freq": 1
+          "freq": 2
+        },
+        {
+          "name": "Fed Minutes",
+          "freq": 5
         },
         {
           "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "Minimum Wage",
+          "freq": 3
+        },
+        {
+          "name": "TSA",
+          "freq": 3
+        },
+        {
+          "name": "Flights",
+          "freq": 3
+        },
+        {
+          "name": "Dollar",
+          "freq": 3
+        },
+        {
+          "name": "Oil",
+          "freq": 3
+        },
+        {
+          "name": "Luxury Goods",
+          "freq": 2
+        },
+        {
+          "name": "Cybersecurity",
           "freq": 1
         },
         {
-          "name": "Healthcare",
+          "name": "Real Estate",
           "freq": 1
         },
         {
-          "name": "소프트웨어",
+          "name": "Financial Services",
           "freq": 1
         },
         {
-          "name": "자동차",
+          "name": "Cryptocurrency",
           "freq": 1
         },
         {
-          "name": "소비재",
+          "name": "Electric Vehicles",
           "freq": 1
         },
         {
-          "name": "의료",
+          "name": "Robotics",
           "freq": 1
         }
       ]
@@ -332,77 +574,105 @@
     "kr": {
       "stocks": [
         {
-          "name": "Alphabet",
-          "freq": 1
+          "name": "올릭스",
+          "freq": 3
         },
         {
-          "name": "SK하이닉스",
-          "freq": 1
+          "name": "YTN",
+          "freq": 3
         },
         {
           "name": "삼성전자",
+          "freq": 2
+        },
+        {
+          "name": "SK하이닉스",
+          "freq": 2
+        },
+        {
+          "name": "삼성바이오로직스",
+          "freq": 2
+        },
+        {
+          "name": "두나무",
           "freq": 1
         },
         {
-          "name": "프리티",
+          "name": "엘앤에프",
+          "freq": 1
+        },
+        {
+          "name": "고려아연",
+          "freq": 1
+        },
+        {
+          "name": "삼양그룹",
+          "freq": 1
+        },
+        {
+          "name": "한미반도체",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "관광",
-          "freq": 4
+          "name": "반도체",
+          "freq": 3
         },
         {
           "name": "AI",
           "freq": 1
         },
         {
-          "name": "기술주",
+          "name": "부동산",
+          "freq": 4
+        },
+        {
+          "name": "바이오/헬스케어",
+          "freq": 3
+        },
+        {
+          "name": "핀테크",
           "freq": 2
         },
         {
-          "name": "제조업",
+          "name": "콜센터",
           "freq": 2
         },
         {
-          "name": "우주항공",
-          "freq": 2
-        },
-        {
-          "name": "의료",
-          "freq": 2
-        },
-        {
-          "name": "반도체",
+          "name": "화장품",
           "freq": 1
         },
         {
-          "name": "방산",
+          "name": "임대차 시장",
           "freq": 1
         },
         {
-          "name": "IT",
-          "freq": 1
-        },
-        {
-          "name": "금융",
-          "freq": 1
-        },
-        {
-          "name": "모빌리티",
-          "freq": 1
-        },
-        {
-          "name": "바이오",
-          "freq": 1
-        },
-        {
-          "name": "식품",
+          "name": "주택 시장",
           "freq": 1
         },
         {
           "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "IT/기술",
+          "freq": 1
+        },
+        {
+          "name": "2차전지",
+          "freq": 1
+        },
+        {
+          "name": "미디어/방송",
+          "freq": 1
+        },
+        {
+          "name": "스마트팜",
+          "freq": 1
+        },
+        {
+          "name": "소매 판매",
           "freq": 1
         }
       ]
