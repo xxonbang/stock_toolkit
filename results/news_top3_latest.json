@@ -1,186 +1,185 @@
 {
-  "generated_at": "2026-12-31 20:01 KST",
+  "generated_at": "2027-01-01 07:31 KST",
   "phase": 2,
   "us": {
-    "top3_sectors": [],
+    "top3_sectors": [
+      {
+        "name": "은퇴 계획",
+        "reason": "은퇴 계획 관련 논의가 다수 포함되어 있으며, 이는 투자 전략 및 자산 관리에 대한 시장의 관심을 나타냅니다 (총 5건).",
+        "us_news_refs": [
+          13,
+          18,
+          19,
+          20,
+          21
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+            "title_ko": "사회보장 미래, Dolly Parton 부동산, 대학생 은퇴 커뮤니티 입주: 2026년 인기 은퇴 스토리",
+            "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+            "published_at": "2027-01-01 05:59:00 KST"
+          },
+          {
+            "title": "How the stock market has been transformed heading into 2027",
+            "title_ko": "2027년 진입하며 변화된 주식 시장의 모습",
+            "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+            "published_at": "2027-01-01 03:16:00 KST"
+          },
+          {
+            "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+            "title_ko": "은퇴자들, 401(k) 고갈 두려워. 그런데 왜 우리는 월급을 무한대로 여기나?",
+            "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+            "published_at": "2027-01-01 03:15:00 KST"
+          },
+          {
+            "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+            "title_ko": "올해 가장 인기 있었던 Moneyist 편지는 70대 Walmart 근로자로부터",
+            "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+            "published_at": "2027-01-01 03:00:00 KST"
+          },
+          {
+            "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+            "title_ko": "적게 일하고 싶지만 은퇴할 준비는 안 됐나? 전환하는 방법은?",
+            "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+            "published_at": "2027-01-01 02:57:00 KST"
+          }
+        ]
+      }
+    ],
     "top3_stocks": [],
     "outlook": {
       "sectors": [],
       "stocks": []
     },
     "collected": {
-      "news": 21
+      "news": 22
     }
   },
   "kr": {
     "top3_sectors": [
       {
-        "name": "석유/에너지",
-        "reason": "석유 및 에너지 관련 섹터가 5건의 뉴스에서 언급되며 높은 빈도를 기록했습니다 (총 5건).",
+        "name": "금융",
+        "reason": "금융 섹터는 금리 변동 및 투자 전략에 대한 다양한 논의가 포함되어 시장의 주목을 받고 있습니다 (총 5건).",
         "kr_news_refs": [
-          1,
-          44,
-          66,
-          68,
-          69,
-          70
+          10,
+          28,
+          70,
+          71,
+          72,
+          73
         ],
         "related_news": [
           {
-            "title": "휘발유 최고가격제 내일부터 해제…등유·경유 ‘유지’ - KBS 뉴스",
+            "title": "[뚫는AI 막는AI] ② 금융 '철통보안' 흔들…송금·결제도 안심 못해",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9keXVyb3lWLThCM3BfVmtjSHNZa081alFkMGdqdFdKZ1lSa291QXh1YzN1bjkzXzJfRE1aNE95Z2JUSTEwdjRUNUFKT0JYYV9LbUwzQUVfTnk3QmpETXJZOXQ3U1M2QQ?oc=5",
-            "published_at": "2026-12-31 19:05:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261230171700002",
+            "published_at": "2027-01-01 07:13:02 KST"
           },
           {
-            "title": "휘발유 최고가격제 1월 1일부로 해제…가격 더 내려갈 듯(종합)",
+            "title": "주식 수 줄었지만 지분율 그대로…가업상속공제 유지될까 [바른 상속·기업승계 리포트]",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261231135451003",
-            "published_at": "2026-12-31 18:47:43 KST"
+            "url": "https://www.mk.co.kr/news/society/12247015",
+            "published_at": "2027-01-01 07:00:00 KST"
           },
           {
-            "title": "기름값 급등 막아준 방패 최고가격제…손실보전은 해결할 과제",
+            "title": "[5대 금융회장 전망] ⑥ \"올해도 순익 성장…배당·자사주 소각 확대\"",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261231127700003",
-            "published_at": "2026-12-31 18:00:10 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261231164400002",
+            "published_at": "2027-01-01 06:01:07 KST"
           },
           {
-            "title": "휘발유값 1780원대 하락 전망 … 소비자 체감까진 2~3주 걸릴듯",
+            "title": "[5대 금융회장 전망] ⑤ 생산적 금융 90조 공급…증안펀드 확대엔 신중",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/economy/12247195",
-            "published_at": "2026-12-31 18:00:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261231151800002",
+            "published_at": "2027-01-01 06:01:05 KST"
           },
           {
-            "title": "휘발유 최고가격제 10개월만에 푼다",
+            "title": "[5대 금융회장 전망] ④ AI 해킹의 진화…\"고객 금융자산 피해 우려\"",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12247230",
-            "published_at": "2026-12-31 18:00:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261231163200002",
+            "published_at": "2027-01-01 06:01:05 KST"
           }
         ]
       },
       {
         "name": "AI",
-        "reason": "AI 관련 섹터가 2건의 뉴스에서 언급되었습니다 (총 2건).",
+        "reason": "AI 기술의 발전과 산업 적용에 대한 지속적인 관심이 두드러지며, 관련 기업들의 성장 가능성이 부각됩니다 (총 2건).",
         "kr_news_refs": [
-          5,
+          6,
           7,
+          8,
+          9,
+          10,
           12,
-          87,
-          90
+          40
         ],
-        "_weak_signal": true,
         "related_news": [
           {
-            "title": "'진짜 사람이 만들었습니다'…돈 주고 '인간 인증서' 뗀다 - 한국경제",
+            "title": "[뚫는AI 막는AI] ⑥ 공격에도 멈추지 않는 사회를 만들려면",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0djNlV0hGNV9PSlJXamlKbU9HSzNsRG5iNjNLQ2RTN1RvSFlLMmhLajlJSGN5R2FFM29yRnB3Q0FiNGJCaUhBV0J6QlY1eFJKbDBVbmtxMmpmdw?oc=5",
-            "published_at": "2026-12-31 17:08:55 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261229095300091",
+            "published_at": "2027-01-01 07:13:05 KST"
           },
           {
-            "title": "저커버그가 영입한 ‘29살 천재’ 메타 AI 수장 “인간은 저능아” 막말 논란 - 한겨레",
+            "title": "[뚫는AI 막는AI] ⑤ AI 해커는 AI로 잡는다…사이버 방어 대전환",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWUN2UEdUX2tXSFJHZjlfZE94TnBKR3dLVktRTEJpZ2dxNHhMZDVtQnpzcVpzRW5UNGRlWWdpc21SMm9UY0s2cjRJWFlNMzhNamlDSXZNOU5VekVkYXdJNjliUGphaVNRWG91a21Pd1JWbF9TdmMwNHNkQTRDNXpqb09B?oc=5",
-            "published_at": "2026-12-31 16:38:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261231051200017",
+            "published_at": "2027-01-01 07:13:04 KST"
           },
           {
-            "title": "MS AI 수장 \"내년 생명과학 10년치 전진\"…AI 통제력 상실도 경고 - DongA Science",
+            "title": "[뚫는AI 막는AI] ④ \"창과 방패의 싸움\"…효율이냐 보안이냐 AX의 딜레마",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42RExhRkdaLVFKQWcxd19LM2VmZzY5SU9Od1JBNHY3cGtkTXl0dkVpNXNVSzNBa2hFczJCLWVKeUZYZWVTM1VDTUllQmlRcXJGNXgzdQ?oc=5",
-            "published_at": "2026-12-31 15:45:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261229178800003",
+            "published_at": "2027-01-01 07:13:03 KST"
           },
           {
-            "title": "직원 6명 회사가 1000억 투자 유치…“전화해~” AI 비서의 비결 [AI 어디까지 써봤니]",
+            "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/it/12247256",
-            "published_at": "2026-12-31 17:37:45 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261224155600017",
+            "published_at": "2027-01-01 07:13:02 KST"
           },
           {
-            "title": "서울 서부공소청, 연대 편입시험 'AI 부정행위자' 영장 불청구",
+            "title": "[뚫는AI 막는AI] ② 금융 '철통보안' 흔들…송금·결제도 안심 못해",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261231143800004",
-            "published_at": "2026-12-31 17:36:16 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261230171700002",
+            "published_at": "2027-01-01 07:13:02 KST"
           }
         ]
       },
       {
-        "name": "부동산",
-        "reason": "부동산 관련 섹터가 2건의 뉴스에서 언급되었습니다 (총 2건).",
+        "name": "반도체",
+        "reason": "반도체 산업은 AI 및 첨단 기술의 핵심으로, 관련 기업들의 기술 개발 및 시장 전망에 대한 논의가 이어지고 있습니다 (총 2건).",
         "kr_news_refs": [
-          2,
           11,
-          38
+          35,
+          40
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합) - 연합뉴스",
+            "title": "[뚫는AI 막는AI] ① 제조업 해킹 공포…반도체 공장 멈추면 시간당 1천억대 손실",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aelcydUVBcVlsVDdDUFVhaXJEeW82ZXk5Y1Uwem1QbTlpNVdic09Lc2x3MXN2WmMxeElBVU9OcEZmN25vclRYMnN6UUlUbThWRlhlclludWJKNjTSAWBBVV95cUxPY3RTX2hZcURFeVRkVG9INTY0WmxLT05RTGRzYS13akswSUVtc19CQUdMRWNsTUYyNVVJQWxqSkRLTUlyOGdKTHgtd0lTQnpvZ3E3ODJqOTBuVjNEWTlHUmY?oc=5",
-            "published_at": "2026-12-31 19:01:13 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261228126500003",
+            "published_at": "2027-01-01 07:13:00 KST"
           },
           {
-            "title": "11월 서울 임대차 거래 70%가 '월세'‥전세의 월세화 가속 - MBC 뉴스",
+            "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SQjJLaUtuT1hlNHJNM1dpbU5BQkw3V2h0WnYtTmM4aEI4OUFRN3FjXzVwVFZjSHRsOTFSUGVFcDJNZ1JERjZzVE9raGxDTldLS0diUGJiaGY3M3FnRlFid216azJvRXdwdm92NXNYT1ZQSWhHMUHSAXZBVV95cUxOenpNVnZUUEdSa1pmemJxejdHZ0swTUNUXzBGV3hvcTNmX2dfWGRNcG1CLU1LekF1TkUydlVTSzFKQlZJVTkwZVFkYzFRVmY4SlluSHpuUEdTQXRmQlQ3WE5qaXFrdDNiUm9VUWFrV0xQLXpPODF3?oc=5",
-            "published_at": "2026-12-31 15:48:46 KST"
+            "url": "https://www.mk.co.kr/news/stock/12247586",
+            "published_at": "2027-01-01 06:51:02 KST"
           },
           {
-            "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+            "title": "美 반도체지수 작년 32%↑ 마감…4분기엔 26% 급락",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261231082051003",
-            "published_at": "2026-12-31 19:01:13 KST"
+            "url": "https://www.yna.co.kr/view/AKR20270101012900009",
+            "published_at": "2027-01-01 06:35:15 KST"
           }
         ]
       }
     ],
-    "top3_stocks": [
-      {
-        "name": "KFC코리아",
-        "reason": "식품/음료 섹터의 KFC코리아가 2건의 뉴스에서 언급되었습니다 (총 2건).",
-        "kr_news_refs": [
-          54,
-          75
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해(종합)",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261231146551030",
-            "published_at": "2026-12-31 18:27:34 KST"
-          },
-          {
-            "title": "KFC코리아, 전현직 임직원 개인정보 유출…급여·계좌번호 포함",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261231146500030",
-            "published_at": "2026-12-31 17:51:20 KST"
-          }
-        ]
-      },
-      {
-        "name": "한국은행",
-        "reason": "한국은행 관련 소식이 2건의 뉴스에서 다루어졌습니다 (총 2건).",
-        "kr_news_refs": [
-          14,
-          77
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "한은·예보 등 6곳 노조 “강제이전 철회하라”…광화문서 공동 집회 - 한겨레",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15UnktNnNucVM3dWhwOGJvQzNzaU9Zb2ZKUlVrb3lSWFp5c2g2SzZlc1hDUUg0OE40LWlmVGk2cV9VSDRNczJ0eF9vdFZEeUkycDU2b3lEbC0ySUN2T0FEWEUybnBSRG8?oc=5",
-            "published_at": "2026-12-31 15:04:00 KST"
-          },
-          {
-            "title": "경찰, '한국은행 보복 이전설' 영상 유포한 유튜버 내사",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20261231145000004",
-            "published_at": "2026-12-31 17:45:58 KST"
-          }
-        ]
-      }
-    ],
+    "top3_stocks": [],
     "outlook": {
       "sectors": [],
       "stocks": []
@@ -192,75 +191,61 @@
   "youtube": {
     "top3_sectors": [
       {
-        "name": "반도체",
-        "freq": 3,
-        "summary": "영상에서는 반도체 섹터에 대한 언급이 있었습니다. 특히 삼성전자, SK하이닉스, 마이크론 등 주요 기업들이 비교 대상으로 언급되었으며, 2027년 시장을 주도할 10개 기업 중 하나로 주목받을 가능성이 제기되었습니다.",
-        "refs": [
-          5,
-          6,
-          8
-        ],
-        "reason": "영상에서는 반도체 섹터에 대한 언급이 있었습니다. 특히 삼성전자, SK하이닉스, 마이크론 등 주요 기업들이 비교 대상으로 언급되었으며, 2027년 시장을 주도할 10개 기업 중 하나로 주목받을 가능성이 제기되었습니다.",
-        "related_videos": [
-          {
-            "title": "삼성전자·SK하이닉스·마이크론, 딱 하나만 고른다면? | 빈센트 하나증권 애널리스트 2부 [빈센트의 체크포인트]",
-            "url": "https://www.youtube.com/watch?v=sSINLhp63ng",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-31 15:00:22 KST"
-          },
-          {
-            "title": "외국인이 한국 주식 사기를 망설이는 진짜 이유 | 빈센트 하나증권 애널리스트 1부 [빈센트의 체크포인트]",
-            "url": "https://www.youtube.com/watch?v=RiEaumFYm4k",
-            "channel_name": "삼프로TV",
-            "published_at": "2026-12-31 13:00:09 KST"
-          },
-          {
-            "title": "반도체 말고 '여기' 주목하세요. 2027년 시장을 주도할 10개 기업 공개합니다 (주식프리미어리그 | 강관우 대표)",
-            "url": "https://www.youtube.com/watch?v=mysan4Mz7Po",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-30 20:00:21 KST"
-          }
-        ]
-      },
-      {
         "name": "AI",
         "freq": 2,
-        "summary": "AI 섹터는 앤트로픽발 신약 개발 폭증과 관련하여 새롭게 주목받는 수혜주들이 언급되었습니다. 또한, CES 2027의 주인공이 바뀌면서 AI 관련 새로운 주도주 등장 신호가 있을 수 있다는 분석이 있었습니다.",
+        "summary": "앤트로픽의 발전이 AI 신약 개발 분야의 폭증을 이끌 것으로 예상되며, 이와 관련된 뜻밖의 수혜주들이 주목받고 있습니다. AI 기술 발전이 신약 개발 분야에 미치는 영향력이 커지고 있습니다.",
         "refs": [
-          7,
-          10
+          9
         ],
-        "reason": "AI 섹터는 앤트로픽발 신약 개발 폭증과 관련하여 새롭게 주목받는 수혜주들이 언급되었습니다. 또한, CES 2027의 주인공이 바뀌면서 AI 관련 새로운 주도주 등장 신호가 있을 수 있다는 분석이 있었습니다.",
+        "reason": "앤트로픽의 발전이 AI 신약 개발 분야의 폭증을 이끌 것으로 예상되며, 이와 관련된 뜻밖의 수혜주들이 주목받고 있습니다. AI 기술 발전이 신약 개발 분야에 미치는 영향력이 커지고 있습니다.",
         "related_videos": [
           {
             "title": "앤트로픽발 AI 신약개발 폭증, 새롭게 주목받는 뜻밖의 수혜주들",
             "url": "https://www.youtube.com/watch?v=idp89EgIpJA",
             "channel_name": "소수몽키",
             "published_at": "2026-12-30 21:35:49 KST"
-          },
-          {
-            "title": "CES 2027 주인공이 확 바뀌었다, 새 주도주 등장의 강력 신호일까",
-            "url": "https://www.youtube.com/watch?v=p_g2IAvye2A",
-            "channel_name": "소수몽키",
-            "published_at": "2026-12-29 22:23:15 KST"
           }
         ]
       },
       {
-        "name": "로봇",
-        "freq": 1,
-        "summary": "로봇 섹터에 대해 현재 매수를 보류하고, 향후 급락할 시점을 기다렸다가 매수해야 한다는 의견이 제시되었습니다.",
+        "name": "반도체",
+        "freq": 2,
+        "summary": "삼성전자, SK하이닉스, 마이크론 등 주요 반도체 기업들이 언급되었습니다. 특히 삼성전자와 SK하이닉스에 대한 긍정적인 전망과 매수 의견이 제시되었습니다.",
         "refs": [
-          3
+          3,
+          7
         ],
-        "reason": "로봇 섹터에 대해 현재 매수를 보류하고, 향후 급락할 시점을 기다렸다가 매수해야 한다는 의견이 제시되었습니다.",
+        "reason": "삼성전자, SK하이닉스, 마이크론 등 주요 반도체 기업들이 언급되었습니다. 특히 삼성전자와 SK하이닉스에 대한 긍정적인 전망과 매수 의견이 제시되었습니다.",
+        "related_videos": [
+          {
+            "title": "삼성전자 분위기 난리났다, 진짜 1등 주식 죽어라 사세요 (염승환 이사)",
+            "url": "https://www.youtube.com/watch?v=t5LcU8sr3ik",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-31 20:15:30 KST"
+          },
+          {
+            "title": "삼성전자·SK하이닉스·마이크론, 딱 하나만 고른다면? | 빈센트 하나증권 애널리스트 2부 [빈센트의 체크포인트]",
+            "url": "https://www.youtube.com/watch?v=sSINLhp63ng",
+            "channel_name": "삼프로TV",
+            "published_at": "2026-12-31 15:00:22 KST"
+          }
+        ]
+      },
+      {
+        "name": "고배당주",
+        "freq": 1,
+        "summary": "1년에 한 번 투자하여 시장을 이기는 역발상 고배당 투자법이 언급되었습니다. 2027년에도 이러한 투자 전략이 유효할지에 대한 질문이 제기되었습니다.",
+        "refs": [
+          1
+        ],
+        "reason": "1년에 한 번 투자하여 시장을 이기는 역발상 고배당 투자법이 언급되었습니다. 2027년에도 이러한 투자 전략이 유효할지에 대한 질문이 제기되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
-            "title": "로봇주 지금 절대 사지마세요, 앞으로 급락할 '이때' 꼭 사세요 (염승환 이사)",
-            "url": "https://www.youtube.com/watch?v=ak7zNv8LK5k",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-31 18:45:38 KST"
+            "title": "1년에 딱 한번 투자하고 놔두면 시장 이긴다? 역발상 고배당 투자법 또 먹힐까",
+            "url": "https://www.youtube.com/watch?v=g5cqGRALSe4",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-31 22:29:15 KST"
           }
         ]
       }
@@ -269,59 +254,59 @@
       {
         "name": "삼성전자",
         "freq": 2,
-        "summary": "삼성전자는 SK하이닉스, 마이크론과 함께 비교 대상으로 언급되었습니다. 2027년 시장을 주도할 10개 기업 중 하나로 포함될 가능성이 제기되었습니다.",
+        "summary": "삼성전자에 대한 긍정적인 분위기와 함께 '진짜 1등 주식'으로 매수를 권유하는 의견이 제시되었습니다. 1월부터 주가 상승에 대한 기대감이 언급되었습니다.",
         "refs": [
-          5,
-          8
+          3,
+          7
         ],
-        "reason": "삼성전자는 SK하이닉스, 마이크론과 함께 비교 대상으로 언급되었습니다. 2027년 시장을 주도할 10개 기업 중 하나로 포함될 가능성이 제기되었습니다.",
+        "reason": "삼성전자에 대한 긍정적인 분위기와 함께 '진짜 1등 주식'으로 매수를 권유하는 의견이 제시되었습니다. 1월부터 주가 상승에 대한 기대감이 언급되었습니다.",
         "related_videos": [
+          {
+            "title": "삼성전자 분위기 난리났다, 진짜 1등 주식 죽어라 사세요 (염승환 이사)",
+            "url": "https://www.youtube.com/watch?v=t5LcU8sr3ik",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-31 20:15:30 KST"
+          },
           {
             "title": "삼성전자·SK하이닉스·마이크론, 딱 하나만 고른다면? | 빈센트 하나증권 애널리스트 2부 [빈센트의 체크포인트]",
             "url": "https://www.youtube.com/watch?v=sSINLhp63ng",
             "channel_name": "삼프로TV",
             "published_at": "2026-12-31 15:00:22 KST"
-          },
-          {
-            "title": "반도체 말고 '여기' 주목하세요. 2027년 시장을 주도할 10개 기업 공개합니다 (주식프리미어리그 | 강관우 대표)",
-            "url": "https://www.youtube.com/watch?v=mysan4Mz7Po",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-30 20:00:21 KST"
           }
         ]
       },
       {
         "name": "SK하이닉스",
         "freq": 2,
-        "summary": "SK하이닉스는 삼성전자, 마이크론과 함께 언급되었습니다. 2027년 시장을 주도할 10개 기업 중 하나로 포함될 가능성이 제기되었습니다.",
+        "summary": "SK하이닉스 역시 매도를 하지 말아야 할 종목으로 언급되었습니다. 삼성전자와 함께 1월부터 주가 상승에 대한 기대감이 제시되었습니다.",
         "refs": [
-          5,
-          8
+          3,
+          7
         ],
-        "reason": "SK하이닉스는 삼성전자, 마이크론과 함께 언급되었습니다. 2027년 시장을 주도할 10개 기업 중 하나로 포함될 가능성이 제기되었습니다.",
+        "reason": "SK하이닉스 역시 매도를 하지 말아야 할 종목으로 언급되었습니다. 삼성전자와 함께 1월부터 주가 상승에 대한 기대감이 제시되었습니다.",
         "related_videos": [
+          {
+            "title": "삼성전자 분위기 난리났다, 진짜 1등 주식 죽어라 사세요 (염승환 이사)",
+            "url": "https://www.youtube.com/watch?v=t5LcU8sr3ik",
+            "channel_name": "김작가 TV",
+            "published_at": "2026-12-31 20:15:30 KST"
+          },
           {
             "title": "삼성전자·SK하이닉스·마이크론, 딱 하나만 고른다면? | 빈센트 하나증권 애널리스트 2부 [빈센트의 체크포인트]",
             "url": "https://www.youtube.com/watch?v=sSINLhp63ng",
             "channel_name": "삼프로TV",
             "published_at": "2026-12-31 15:00:22 KST"
-          },
-          {
-            "title": "반도체 말고 '여기' 주목하세요. 2027년 시장을 주도할 10개 기업 공개합니다 (주식프리미어리그 | 강관우 대표)",
-            "url": "https://www.youtube.com/watch?v=mysan4Mz7Po",
-            "channel_name": "김작가 TV",
-            "published_at": "2026-12-30 20:00:21 KST"
           }
         ]
       },
       {
-        "name": "스페이스X",
+        "name": "SpaceX",
         "freq": 1,
-        "summary": "일론 머스크가 미국 모든 어린이들에게 스페이스X 주식 2주를 기부한 사실이 언급되었습니다. 이는 머스크의 주식 기부 행위에 대한 배경 설명과 함께 다루어졌습니다.",
+        "summary": "미국 모든 어린이들에게 SpaceX 주식 2주를 기부한 일론 머스크의 행보가 소개되었습니다. 머스크가 주식을 뿌리는 이유에 대한 분석이 포함되었습니다.",
         "refs": [
-          1
+          4
         ],
-        "reason": "일론 머스크가 미국 모든 어린이들에게 스페이스X 주식 2주를 기부한 사실이 언급되었습니다. 이는 머스크의 주식 기부 행위에 대한 배경 설명과 함께 다루어졌습니다.",
+        "reason": "미국 모든 어린이들에게 SpaceX 주식 2주를 기부한 일론 머스크의 행보가 소개되었습니다. 머스크가 주식을 뿌리는 이유에 대한 분석이 포함되었습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -339,125 +324,125 @@
     "us": {
       "stocks": [
         {
-          "name": "Palo Alto",
+          "name": "Nvidia",
           "freq": 1
         },
         {
-          "name": "CrowdStrike",
+          "name": "Perrigo",
           "freq": 1
         },
         {
-          "name": "Okta",
+          "name": "Petrox Resources",
           "freq": 1
         },
         {
-          "name": "Robinhood",
+          "name": "Acura Pharmaceuticals",
           "freq": 1
         },
         {
-          "name": "Pinnacle West",
+          "name": "MindWalk",
           "freq": 1
         },
         {
-          "name": "Bright Minds Biosciences",
+          "name": "GFL Environmental",
           "freq": 1
         },
         {
-          "name": "Avita Medical",
+          "name": "A2Z",
           "freq": 1
         },
         {
-          "name": "FB Financial",
+          "name": "Bark, Inc.",
           "freq": 1
         },
         {
-          "name": "BMW",
+          "name": "Analog Devices",
           "freq": 1
         },
         {
-          "name": "Toyota",
+          "name": "Air Space Intelligence",
           "freq": 1
         },
         {
-          "name": "Mercedes-Benz",
+          "name": "Walmart",
           "freq": 1
         },
         {
-          "name": "Carlyle",
+          "name": "Tesla",
           "freq": 1
         },
         {
-          "name": "FM",
+          "name": "Apple",
           "freq": 1
         },
         {
-          "name": "Kering",
+          "name": "Microsoft",
           "freq": 1
         },
         {
-          "name": "Gucci",
+          "name": "Gold",
           "freq": 1
         }
       ],
       "sectors": [
         {
-          "name": "Copper Mining",
-          "freq": 2
-        },
-        {
-          "name": "Cybersecurity",
-          "freq": 1
-        },
-        {
           "name": "AI",
           "freq": 1
         },
         {
-          "name": "Crypto",
+          "name": "반도체",
           "freq": 1
         },
         {
-          "name": "Automotive",
+          "name": "인터넷 접근성",
           "freq": 1
         },
         {
-          "name": "Private Equity",
+          "name": "바이오",
           "freq": 1
         },
         {
-          "name": "Luxury Goods",
+          "name": "항공",
           "freq": 1
         },
         {
-          "name": "Biotechnology",
+          "name": "부동산",
           "freq": 1
         },
         {
-          "name": "Healthcare",
+          "name": "채권 시장",
           "freq": 1
         },
         {
-          "name": "Financials",
+          "name": "레스토랑",
           "freq": 1
         },
         {
-          "name": "Energy",
+          "name": "소매",
           "freq": 1
         },
         {
-          "name": "Homebuilders",
+          "name": "금융",
           "freq": 1
         },
         {
-          "name": "Restaurants",
+          "name": "자동차",
           "freq": 1
         },
         {
-          "name": "Real Estate",
+          "name": "귀금속",
           "freq": 1
         },
         {
-          "name": "Charities",
+          "name": "은퇴 계획",
+          "freq": 1
+        },
+        {
+          "name": "주식 시장",
+          "freq": 1
+        },
+        {
+          "name": "주택 시장",
           "freq": 1
         }
       ]
@@ -465,12 +450,28 @@
     "kr": {
       "stocks": [
         {
-          "name": "KFC코리아",
-          "freq": 2
+          "name": "Tesla",
+          "freq": 1
         },
         {
-          "name": "한국은행",
-          "freq": 2
+          "name": "LG에너지솔루션",
+          "freq": 1
+        },
+        {
+          "name": "미코",
+          "freq": 1
+        },
+        {
+          "name": "현대중공업파워시스템",
+          "freq": 1
+        },
+        {
+          "name": "이마트",
+          "freq": 1
+        },
+        {
+          "name": "하림펫푸드",
+          "freq": 1
         },
         {
           "name": "삼성전자",
@@ -481,85 +482,73 @@
           "freq": 1
         },
         {
-          "name": "NAVER",
+          "name": "한미반도체",
           "freq": 1
-        },
-        {
-          "name": "두나무",
-          "freq": 1
-        },
-        {
-          "name": "롯데손해보험",
-          "freq": 1
-        },
-        {
-          "name": "NH농협손해보험",
-          "freq": 1
-        },
-        {
-          "name": "hy",
-          "freq": 1
-        },
-        {
-          "name": "울산 HD",
-          "freq": 1
-        },
-        {
-          "name": "광주FC",
-          "freq": 1
-        },
-        {
-          "name": "예보",
-          "freq": 1
-        },
-        {
-          "name": "수협중앙회",
-          "freq": 1
-        },
-        {
-          "name": "서희건설",
-          "freq": 1
-        },
-        {
-          "name": "신세계그룹",
-          "freq": 1
-        }
-      ],
-      "sectors": [
-        {
-          "name": "석유/에너지",
-          "freq": 5
         },
         {
           "name": "AI",
-          "freq": 2
-        },
-        {
-          "name": "부동산",
-          "freq": 2
+          "freq": 1
         },
         {
           "name": "반도체",
           "freq": 1
         },
         {
-          "name": "외환",
+          "name": "로봇",
+          "freq": 1
+        },
+        {
+          "name": "보안",
+          "freq": 1
+        },
+        {
+          "name": "고배당",
+          "freq": 1
+        },
+        {
+          "name": "커버드콜",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
           "freq": 2
         },
         {
-          "name": "헬스케어/바이오",
+          "name": "금융",
+          "freq": 5
+        },
+        {
+          "name": "반도체",
           "freq": 2
         },
         {
-          "name": "금융/핀테크",
+          "name": "부동산",
+          "freq": 1
+        },
+        {
+          "name": "자동차",
           "freq": 2
         },
         {
-          "name": "식품/음료",
+          "name": "해운/항만",
           "freq": 2
         },
         {
-          "name": "IT/플랫폼",
+          "name": "전기차",
+          "freq": 2
+        },
+        {
+          "name": "건설",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "IT/기술",
           "freq": 1
         },
         {
@@ -567,23 +556,19 @@
           "freq": 1
         },
         {
-          "name": "자동차",
+          "name": "제조업",
           "freq": 1
         },
         {
-          "name": "건설/인프라",
+          "name": "유통",
           "freq": 1
         },
         {
-          "name": "게임/엔터테인먼트",
+          "name": "식품/사료",
           "freq": 1
         },
         {
-          "name": "스포츠",
-          "freq": 1
-        },
-        {
-          "name": "교육",
+          "name": "국방/방산",
           "freq": 1
         }
       ]
