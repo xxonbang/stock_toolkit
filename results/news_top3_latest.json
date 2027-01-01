@@ -1,222 +1,211 @@
 {
-  "generated_at": "2027-01-01 20:01 KST",
+  "generated_at": "2027-01-02 07:31 KST",
   "phase": 2,
   "us": {
     "top3_sectors": [
       {
         "name": "AI",
-        "reason": "AI 관련 기술 발전과 기업들의 투자 확대가 지속적으로 주목받고 있습니다 (총 7건).",
+        "reason": "AI 관련 기술 발전 및 기업들의 투자 확대가 지속적으로 주목받고 있습니다. (총 8건)",
         "us_news_refs": [
           1,
           2,
-          13,
-          17,
-          18,
-          19,
-          32,
-          37,
-          38,
-          42,
-          44,
-          46,
-          49,
-          91,
-          98
-        ],
-        "related_news": [
-          {
-            "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - AP News",
-            "title_ko": "중국, AI '극단적 위험' 막기 위해 엄격 통제 요구",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
-            "published_at": "2027-01-01 16:03:00 KST"
-          },
-          {
-            "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock - The Motley Fool",
-            "title_ko": "2027년 추천 주식 5개 중 기술주는 단 1개",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzVZTG5SVnBRbTI1TXRLQXQzX2pqRWVrY0JTR3hTS1E0WndtVWpzb1pyTUdpdDQ3Rm51MkQtZzZETEhBRmZmVXcxZUR0S18wY1VjMm84MDZKZ0dxcjhsaFVZZTA3MkFrcDZmMnM4RlpUR2FKR2VIcWxwRERhVE1memhmaDFtMEdMS0dnb1dobFh6UkNJM1IwS3REZXNGdjhjVmc?oc=5",
-            "published_at": "2027-01-01 15:22:02 KST"
-          },
-          {
-            "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers - The New York Times",
-            "title_ko": "Meta AI 책임자, AI와 인간 노동자 관련 발언 사과",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
-            "published_at": "2027-01-01 10:24:16 KST"
-          },
-          {
-            "title": "The government squeezes in one more startup stake before 2027 - TechCrunch",
-            "title_ko": "정부, 2027년 전 스타트업 지분 추가 확보",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHhrN2Nsd25FYUY5R0t5OTFYZ3hxU0I5WDlqMnNaRzMtdGs4dW9iSGtQS1ZjNXBKRTNGY29wU09WbnBXN0hKT2JLdF93QVdrN0MtZWVvYkR4a0ttTngwTGZRWmVBUWQzSXUyLUpDX0dqYzRqRWhhV2NoTzJwcU15N1dVdE52b1hUOFdjVHBLZzFyOXJhZE1HSE5RRlE?oc=5",
-            "published_at": "2027-01-01 09:27:13 KST"
-          },
-          {
-            "title": "NSA issues rare public warning on AI's threat to digital security - PBS",
-            "title_ko": "NSA, AI의 디지털 안보 위협에 대한 이례적 경고 발표",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5",
-            "published_at": "2027-01-01 08:55:39 KST"
-          }
-        ]
-      },
-      {
-        "name": "Automotive",
-        "reason": "전기차 및 자율주행 기술 발전과 관련된 뉴스들이 꾸준히 언급되고 있습니다 (총 4건).",
-        "us_news_refs": [
           4,
-          6,
-          10,
-          48,
+          17,
+          24,
+          26,
+          27,
+          32,
+          34,
+          35,
+          36,
+          43,
+          45,
+          47,
+          50,
           69,
-          92,
-          96
+          71,
+          83
         ],
-        "_weak_signal": true,
         "related_news": [
           {
-            "title": "US raises tariff on Canadian autos, intensifying trade war",
-            "title_ko": "미국, 캐나다 자동차 관세 인상… 무역 전쟁 심화",
-            "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
-            "published_at": "2027-01-01 18:48:36 KST"
+            "title": "Law Firms Feared an AI Bust. Instead They Got a Boom. - WSJ",
+            "title_ko": "법률 회사, AI 거품 두려웠으나 호황 맞이",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkpCby1RS29iXzR1NGluMDdidUl1MjRjNVVSeEt3TUQtZ3pLSjhKSWk3UUo4Rm1yd0pTLTJHLUNCY0Z6MHV0ZldWak84SEtlRXg3eFhzdXRRNDhmRUxnVnF3UVVZbGZUQmxhRXYtRFVPeFdydW5CYVBILUVoVkdNc2poMy1mVUhHVlBZTHZaQXR6dw?oc=5",
+            "published_at": "2027-01-02 05:08:00 KST"
           },
           {
-            "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
-            "title_ko": "비트코인, 2027년 금리 인상 우려 속 5만 달러 아래로 하락",
-            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-            "published_at": "2027-01-01 17:52:26 KST"
+            "title": "China proposes law to curb runaway AI models, raising hope of US safety pact - The Guardian",
+            "title_ko": "중국, AI 모델 규제 법안 제안…美 안전 협약 기대",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+            "published_at": "2027-01-02 03:33:00 KST"
           },
           {
-            "title": "China vows countermeasures over US law banning Chinese cars",
-            "title_ko": "중국, 미국 자동차 금지법에 맞대응 시사",
-            "url": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
-            "published_at": "2027-01-01 14:12:19 KST"
+            "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party - The Verge",
+            "title_ko": "Anthropic, 채팅 및 위치 데이터 제3자에게 '무심코' 전송",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5",
+            "published_at": "2027-01-02 01:56:47 KST"
           },
           {
-            "title": "The best cars Ars Technica drove in 2026 - Ars Technica",
-            "title_ko": "Ars Technica가 2026년에 운전해 본 최고의 자동차",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkYyelNkNlU5OUpfZWo4Z01SRkpqc3BKaHJjUVNBcWFQQ2g0LVN2Z21WaXdlQVVRaFQzQkxudzBSUFVHcU9BcFhQYXNZU1pnV2VIdy1pTm5Yd2tvOUpHcVpWWC1lekNFYXZKMVpQam1xZmpmSERRbkYtclhaY0tHaF82cTE?oc=5",
-            "published_at": "2026-12-31 21:00:03 KST"
+            "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+            "title_ko": "악성 AI, 은행 계좌와 전 재산 비울 수 있을까?",
+            "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+            "published_at": "2027-01-02 02:45:00 KST"
+          },
+          {
+            "title": "How to claim your child’s Trump Account and request $1,000 - Fox News",
+            "title_ko": "트럼프 계좌, 1,000달러 청구 방법",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTXl2bXpwN3FUZU5VRGVpUkVtblJIZjZzN2JiWmJ5eHZpbWdJTUVZWXRVbE0wQi16dklWVkNaVkZKcFFKTEpuUFdWeG1nQzRXUVk2WTdoejlpOVpaN0lIZ3ZxZE9MSlBxcFpzUERqck00Q3RNMENVcDlVWUlSaGktdW9yRDJESWdiS0lzeNIBkgFBVV95cUxNMm04MV9rcjVCVldTMk1ldUhibWh0Z0ZfeG5YUjVPQ1Mwa2dqRVpNYnRpZ1JXbFRJcFQtcUMwZFVLcDNpTkxhSThWcFlJUHhqQlNlNEJxWDRlWmZhMTdiNGxoa3NvWC02NVpkZzJrLXVBd3hjZXFyQzg5R2pnTW1rNHpsbEhfTlByTzhsdV9IcFhkdw?oc=5",
+            "published_at": "2027-01-01 22:56:06 KST"
           }
         ]
       },
       {
-        "name": "Robotics",
-        "reason": "로봇 기술의 발전과 산업 적용 확대에 대한 관심이 나타나고 있습니다 (총 3건).",
+        "name": "자동차",
+        "reason": "전기차 시장 경쟁 심화와 신기술 도입에 대한 관심이 높아지고 있습니다. (총 3건)",
         "us_news_refs": [
-          14,
+          5,
+          21,
+          31,
+          33,
           39,
-          96
+          40,
+          99
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Tesla's Optimus Gen 3 Robots Play Soccer, Demo Other Work Tasks - Gizmodo",
-            "title_ko": "Tesla 옵티머스 Gen 3 로봇, 축구 시연 및 작업 수행",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHowdV9ncXZwV09VSFNDWU9ZMjV2eHJxN3BvZjZVcXJ2QVlyLWZqU19VSll1QTdlWnJVR2dUODIycjJyeEpjcHJsbkY4NXJ0bW1OYThUUVpCUGlLeFZ1dXRIYUdoVHNmVm51dmFtdnlWRWxOYXJnSWZTbjN1clROY1FTakhIbDVOb1lIX2ZEMzJQWElZbnh2dWVneWxNNWM?oc=5",
-            "published_at": "2027-01-01 10:17:26 KST"
+            "title": "Two Tesla Optimus Gen 3 robots play a three-minute football match - The Next Web",
+            "title_ko": "테슬라 Optimus Gen 3 로봇 두 대, 3분간 축구 경기",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
+            "published_at": "2027-01-02 01:40:33 KST"
           },
           {
-            "title": "SpaceX Stock Slips Below Its First-Day Opening Price: What's Going On? - Benzinga",
-            "title_ko": "SpaceX 주식, 첫날 시가 아래로 하락: 무슨 일?",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORTgwRktsbGFpc0VTOEtiX1V6bmQ5Yk1EcEdKSjBPSlQxR1JXSzk1SmpvajFoVC0yYXFNdFk4VU1NcVBxYmh5Tl9HazBCaVIyYmwwT2FMNml4VzFWTTE2eDdWVTI1OFRMdUZNd2k5ck9hRi1vUjVmSVRrYmtGUHg4YVBsdDhsTGY4TWdjOGtFcG1YU1BOa1puMUs1TVhuR1ozbkRLTk1UR1dOMUM5bzIzM19VM2Z6Q3ZUbjhWMlZKMTBDWUJfVHJ3?oc=5",
-            "published_at": "2027-01-01 02:12:28 KST"
+            "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
+            "title_ko": "BYD, 브라질 4위 자동차 제조사 등극…시장 점유율 두 배",
+            "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+            "published_at": "2027-01-02 01:42:19 KST"
+          },
+          {
+            "title": "Millions of Americans could face $500 fine for this common trash item — here’s what to know - New York Post",
+            "title_ko": "수백만 미국인, 흔한 쓰레기 품목으로 500달러 벌금 부과 가능성",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnY2TWNXVXF4Tk1vWmYycFJfaHFWNVNUbzlaWlFUWGF6N3RjNmU0SzVVcENBTjZhSU4zNXlsVmVETWlfTDJwQ2I3RGpzWjFhc0pWUkE2czFuYlpzR3Ywc3R2czNMaHkxOWpLZXU1WGkxczgxNXdkNUd2X1o4a0NLaVpRQmctemdlQjlZWFNPWTJUN0hHai10aVpfeXZjcmVzRzhSTTdn?oc=5",
+            "published_at": "2027-01-01 21:30:00 KST"
+          },
+          {
+            "title": "I never thought a Toyota RAV4 could drive like this - USA Today",
+            "title_ko": "토요타 RAV4, 이렇게까지 달라질 수 있나",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUm5sMlZTT1NQNmM0WXhwOC11MzlxdGtfUEFKZ0p5WlVrZkt5RDZNZlZhNndwZUx0VlNfRnJuX0J3b1d5RzJ3STFrcW9PSzg4REVScHRMWFZXRmoyYzQ0NURZZm9fUFdOZ21yVDdvakZiRGE4NjNGYUppbW5iSnVXc2l4WFg5TVBIc2txWVNmLTZZVVBOMk43OVFkZEx1ZlBHcnJUX05ZMWkzaEl0amE0UXpmNUJwT0tXMW54NGJHOA?oc=5",
+            "published_at": "2027-01-01 21:03:00 KST"
+          },
+          {
+            "title": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time - Bloomberg",
+            "title_ko": "BYD 해외 판매 사상 처음 180만 대 돌파",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmtyeU01RlVhbENrVlJfc3lBVTB0Uk5LNVpaajZxRVBNWlR0ZzhORzZLX1QtZ1AwZUI4MEVNTE44aTFnakhFU3FYeWtIRUFib1ViRHVCczB2UGlFUW10WWlhZkFXaF8tZTV2SDBzSTVzdWQxbTVXdjFiZFFDUndibzlRSjNQSFNwbG9IZG5sbWsydUM3eXhkU18tUDhpMTNGWW5IY3lqNHpRT1NwckxGeGtvQnAydw?oc=5",
+            "published_at": "2027-01-01 19:05:40 KST"
+          }
+        ]
+      },
+      {
+        "name": "로봇",
+        "reason": "AI 기술과의 융합을 통한 로봇 산업의 성장 가능성이 부각되고 있습니다. (총 3건)",
+        "us_news_refs": [
+          5,
+          27,
+          99
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Two Tesla Optimus Gen 3 robots play a three-minute football match - The Next Web",
+            "title_ko": "테슬라 Optimus Gen 3 로봇 두 대, 3분간 축구 경기",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
+            "published_at": "2027-01-02 01:40:33 KST"
+          },
+          {
+            "title": "What to expect at CES 2027 - The Verge",
+            "title_ko": "CES 2027에서 기대할 것들",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NM3dKMnNyTGkwbjlZX0hCcG5CNGd0eFBSQkJVX2MtSDNNTFQxbkV0c3RCd0pQVDgteTY1WUFRREN3OVN3eUU0UVVBRGpiRFJHalJ3aERhSFhwYW5yR2VnOGdfeUhjWTJoTm1GaGdB?oc=5",
+            "published_at": "2027-01-01 22:00:00 KST"
           }
         ]
       }
     ],
     "top3_stocks": [
       {
-        "name": "SpaceX",
-        "reason": "우주 탐사 및 관련 기술 개발 소식이 주목받고 있습니다 (총 4건).",
+        "name": "Nvidia",
+        "reason": "AI 칩 수요 강세와 빅테크 기업들의 AI 투자 확대가 주가에 긍정적인 영향을 미치고 있습니다. (총 2건)",
         "us_news_refs": [
-          26,
-          39,
-          46,
-          96
+          28,
+          42,
+          55
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "Grok 5 beta launches with faster replies in Grok Bot - 9to5Mac",
-            "title_ko": "Grok 5 베타 출시, Grok Bot에서 더 빠른 응답 제공",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRzgxYmZsN25TTGQ2WWlaWGxqUkdQZUpuc3lHc3BUMEdqNlNEdjBNYW9rNnVSM1dQQkEtck5QaFlLYV9Nb2FFakNsck05bFJwWkNPX0lYZ0VoNThBSWdR?oc=5",
-            "published_at": "2027-01-01 05:58:00 KST"
+            "title": "Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went - Fortune",
+            "title_ko": "Jensen Huang, 하루에 1억 2600만 달러 Nvidia 주식 기부",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHFuYmRHeXNmekxwWE5ibEhvOFpZMWlhNDJBc1BBSG0wX1pabFlyUlVUbXIxdWp2SHg1a2JZYzYxWlM1RVlwN3BxQ2dfMjNMalU5ODJIQ2pOeTloZE1XSFhjbWc1Zko1Nm5SM2ZWNmlhTUdyYXVReXNGT01Nd0VHc2dtbXhMSUM2Q2hGRGFHcDA4YVlEZXA3TlpfSlRBdw?oc=5",
+            "published_at": "2027-01-01 21:58:00 KST"
           },
           {
-            "title": "SpaceX Stock Slips Below Its First-Day Opening Price: What's Going On? - Benzinga",
-            "title_ko": "SpaceX 주식, 첫날 시가 아래로 하락: 무슨 일?",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORTgwRktsbGFpc0VTOEtiX1V6bmQ5Yk1EcEdKSjBPSlQxR1JXSzk1SmpvajFoVC0yYXFNdFk4VU1NcVBxYmh5Tl9HazBCaVIyYmwwT2FMNml4VzFWTTE2eDdWVTI1OFRMdUZNd2k5ck9hRi1vUjVmSVRrYmtGUHg4YVBsdDhsTGY4TWdjOGtFcG1YU1BOa1puMUs1TVhuR1ozbkRLTk1UR1dOMUM5bzIzM19VM2Z6Q3ZUbjhWMlZKMTBDWUJfVHJ3?oc=5",
-            "published_at": "2027-01-01 02:12:28 KST"
-          },
-          {
-            "title": "House Democrat has 3 blunt words for SpaceX and Anthropic - TheStreet",
-            "title_ko": "하원 민주당 의원, SpaceX와 Anthropic에 3가지 직설적인 말",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQjN0S2pCa1ZUU090M3FhcEdvMlRBN21FTkwtaUJIMnR1OC0zMHhuWXRQaG0yYUNqRktVWGxfU2FPcVR3a0VDM1ZJRFdiRFBaQ2owWURIZjdBaVd3eDJFVU9hVWRvVTBJeXN3MHpjOUFoWlgwbVRNcFhDb0FUVWNmMU1Gazd5clBSNVE?oc=5",
-            "published_at": "2027-01-01 00:33:00 KST"
+            "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - Yahoo Finance",
+            "title_ko": "2027년 부문별 최고 주식 선정: 기술주 추천",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2FmVkVnaXQ3YldjeE9MNDVVektCNG8wQVpYX3VFazVCeUZXdFJKODJJWHlDdnZZalU2Vl9IR3NaenZZSkVpaWNqRUFLNWJYNmRMMkJMemtYSUxaVktZRnhEZV9kWEoxYkJrcFQ2Ml9Cank0Q1laN1lxU200eUM1cGxLMHp5VWZ0X3pBRWxvcFB2WHB5S0hr?oc=5",
+            "published_at": "2027-01-01 17:35:01 KST"
           }
         ]
       },
       {
-        "name": "Nvidia",
-        "reason": "AI 칩 수요 증가와 관련 기술 개발에 대한 뉴스가 꾸준히 언급되고 있습니다 (총 3건).",
+        "name": "Tesla",
+        "reason": "전기차 시장에서의 경쟁력과 신규 기술 도입에 대한 기대감이 반영되고 있습니다. (총 2건)",
         "us_news_refs": [
-          2,
-          19,
-          32,
-          42
+          5,
+          40,
+          99
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock - The Motley Fool",
-            "title_ko": "2027년 추천 주식 5개 중 기술주는 단 1개",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzVZTG5SVnBRbTI1TXRLQXQzX2pqRWVrY0JTR3hTS1E0WndtVWpzb1pyTUdpdDQ3Rm51MkQtZzZETEhBRmZmVXcxZUR0S18wY1VjMm84MDZKZ0dxcjhsaFVZZTA3MkFrcDZmMnM4RlpUR2FKR2VIcWxwRERhVE1memhmaDFtMEdMS0dnb1dobFh6UkNJM1IwS3REZXNGdjhjVmc?oc=5",
-            "published_at": "2027-01-01 15:22:02 KST"
+            "title": "Two Tesla Optimus Gen 3 robots play a three-minute football match - The Next Web",
+            "title_ko": "테슬라 Optimus Gen 3 로봇 두 대, 3분간 축구 경기",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
+            "published_at": "2027-01-02 01:40:33 KST"
           },
           {
-            "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027 - Yahoo Finance",
-            "title_ko": "예측: Nvidia 주식, 2027년 말까지 이 가격에 거래될 것",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0k2ZEphTXJRQ0lwd0FvY2tmajl3eVlwbFpBbXEwdy0wT09pRnhEWm54RHJyNTgxbVA0Q2k2NHozdW91U0swVW5LQ2FzeHpIb1c2bE4xeHQxTTBrX1hFMGVvMWxIcHQ5eklXOVR5U05tN1VoVmVHcEtmMy1fRnczX2twTFJXNnZRTDlic1NDQTNHOXNSX0dEWHFUR2JlNFZ1X3c?oc=5",
-            "published_at": "2027-01-01 07:53:01 KST"
-          },
-          {
-            "title": "FCC approves Starcloud’s 88,000 satellite constellation for orbital data centers - Fox Business",
-            "title_ko": "FCC, Starcloud의 88,000개 위성 군집 궤도 데이터 센터 승인",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUDNScjFPeGRKZDlBWGZ3MDQ1OEpobXBEZHNOaWRUWnF4MGJRUHgwSmkzZXJ6d3o0ZHpUVHBqWXBhU09GSXl0VEtOZzEzbElITF9VcUEzRWY5b2c4U2RsQTRRVGU2MllpUjNuSUVrMVVPSTlOa0ZNdE1ONzNMX3ZQbFh6Q0g2N1hMY2pLUUZTbWdsOGZaRVJ4R295bnU0bWtZTUJHMjQ2VkxRckZoc2syQnl6N0RFd1pNOVlUam9R0gHDAUFVX3lxTFBGTURMSlQxeVVaR1VQOC1fUW43Z3pzU2kyZmhfUmdvTnd2a2FDel9NVDVtRk1HZEtPRDllMkV0dU8wRGNHeXFlWEk4RmJwN0NqOVRJRkp2ODdpcU1ueFR2ODBBaVRVQUhyejN5LXdYX0REWFRFQTlETkd4Xy0wVzc3WWl3OHlhMnppZnRmdUtfYUU5eko0Y0ZPd2VwUUZuVUVsU1JHN2RoM0o3S0xDVzRsMm9OdGxsUmx0YjAyeldwenNkQQ?oc=5",
-            "published_at": "2027-01-01 04:11:00 KST"
-          },
-          {
-            "title": "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom - Yahoo Finance Singapore",
-            "title_ko": "월스트리트, AI 붐 균열에도 불구하고 강한 2027년 베팅",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdEVtVnlIbDRodHJUV2tyU2JzVU5EeU8ycW1zcTJ5MHVsRGE0V245V2xGMDhBTThDcXlnMVpPQWJKVzV1clZxT29HcG1zTmRyYllpTEpnSlJJd0NmejVMQ3ltbjlTUEd3YlMtejVEMXNiczZxNldYaWp6U0VKaEc4LTNVdw?oc=5",
-            "published_at": "2027-01-01 01:24:47 KST"
+            "title": "I tried Tesla's Cybercab. It was pretty impressive — with a few hiccups. - Business Insider",
+            "title_ko": "테슬라 사이버캡 시승기: 몇 가지 문제점에도 인상적",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jMTR6b1ZldXZoczdNWEc2QmVYcWdUZ1htd1Rua2JMemEyX3EtaVFxdUdNUEl0SVhOY1g2Y3ZRenJjYkNoOHlkU2ZtVGtFVGNzVmdZc0o5dmc4UVM3VlF0SUw3WGRRNGVhc1lHLXhZT1B1TEtsMS15MFUzMA?oc=5",
+            "published_at": "2027-01-01 19:00:00 KST"
           }
         ]
       },
       {
         "name": "Anthropic",
-        "reason": "AI 기술 개발 및 투자 관련 소식이 주목받고 있습니다 (총 2건).",
+        "reason": "AI 분야의 혁신적인 기술 개발 및 경쟁력 강화가 주목받고 있습니다. (총 2건)",
         "us_news_refs": [
-          2,
-          12,
-          46
+          4,
+          24,
+          50
         ],
         "_weak_signal": true,
         "related_news": [
           {
-            "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock - The Motley Fool",
-            "title_ko": "2027년 추천 주식 5개 중 기술주는 단 1개",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzVZTG5SVnBRbTI1TXRLQXQzX2pqRWVrY0JTR3hTS1E0WndtVWpzb1pyTUdpdDQ3Rm51MkQtZzZETEhBRmZmVXcxZUR0S18wY1VjMm84MDZKZ0dxcjhsaFVZZTA3MkFrcDZmMnM4RlpUR2FKR2VIcWxwRERhVE1memhmaDFtMEdMS0dnb1dobFh6UkNJM1IwS3REZXNGdjhjVmc?oc=5",
-            "published_at": "2027-01-01 15:22:02 KST"
+            "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party - The Verge",
+            "title_ko": "Anthropic, 채팅 및 위치 데이터 제3자에게 '무심코' 전송",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5",
+            "published_at": "2027-01-02 01:56:47 KST"
           },
           {
-            "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm - Business Insider",
-            "title_ko": "Anthropic, 사용자 데이터 2년치 외부 업체에 '실수로' 전송",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1QxMEJjVVpFOHRFQTRCbHNYUDlENzVzWC1fRlBNS1dEY1d2a2xUMEhzaWJvV3l6b0pmcGo4RVVQY2dLNllxbDB5ZDVKRklXemM3cURxR3haNUpBMU5ENmp1LURURE1HQlh0X3UwZkJjMmNOT0VaZDVNaldOQ0EyRU1WaEhtMzVkZUMtMkswZFhxWmZZNXJkdXlaNlg?oc=5",
-            "published_at": "2027-01-01 13:53:00 KST"
+            "title": "How to claim your child’s Trump Account and request $1,000 - Fox News",
+            "title_ko": "트럼프 계좌, 1,000달러 청구 방법",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTXl2bXpwN3FUZU5VRGVpUkVtblJIZjZzN2JiWmJ5eHZpbWdJTUVZWXRVbE0wQi16dklWVkNaVkZKcFFKTEpuUFdWeG1nQzRXUVk2WTdoejlpOVpaN0lIZ3ZxZE9MSlBxcFpzUERqck00Q3RNMENVcDlVWUlSaGktdW9yRDJESWdiS0lzeNIBkgFBVV95cUxNMm04MV9rcjVCVldTMk1ldUhibWh0Z0ZfeG5YUjVPQ1Mwa2dqRVpNYnRpZ1JXbFRJcFQtcUMwZFVLcDNpTkxhSThWcFlJUHhqQlNlNEJxWDRlWmZhMTdiNGxoa3NvWC02NVpkZzJrLXVBd3hjZXFyQzg5R2pnTW1rNHpsbEhfTlByTzhsdV9IcFhkdw?oc=5",
+            "published_at": "2027-01-01 22:56:06 KST"
           },
           {
-            "title": "House Democrat has 3 blunt words for SpaceX and Anthropic - TheStreet",
-            "title_ko": "하원 민주당 의원, SpaceX와 Anthropic에 3가지 직설적인 말",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQjN0S2pCa1ZUU090M3FhcEdvMlRBN21FTkwtaUJIMnR1OC0zMHhuWXRQaG0yYUNqRktVWGxfU2FPcVR3a0VDM1ZJRFdiRFBaQ2owWURIZjdBaVd3eDJFVU9hVWRvVTBJeXN3MHpjOUFoWlgwbVRNcFhDb0FUVWNmMU1Gazd5clBSNVE?oc=5",
-            "published_at": "2027-01-01 00:33:00 KST"
+            "title": "Anthropic Cuts Off SpaceX After Engineers Caught Using Its AI to Train Grok - SFist",
+            "title_ko": "Anthropic, SpaceX 엔지니어들의 Grok 훈련 AI 사용 적발 후 관계 중단",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU?oc=5",
+            "published_at": "2027-01-01 09:38:25 KST"
           }
         ]
       }
@@ -232,227 +221,113 @@
   "kr": {
     "top3_sectors": [
       {
-        "name": "Real Estate",
-        "reason": "부동산 시장 관련 규제 완화 및 투자 동향에 대한 뉴스가 다수 보도되었습니다 (총 7건).",
+        "name": "자동차",
+        "reason": "국내 완성차 업체의 친환경차 판매 확대 및 기술 경쟁력 강화가 시장의 관심을 받고 있습니다. (총 3건)",
         "kr_news_refs": [
-          4,
           5,
-          8,
-          58,
-          61,
-          67,
-          73,
-          74,
-          75
+          31,
+          99
         ],
+        "_weak_signal": true,
         "related_news": [
           {
-            "title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란 - 매일경제",
+            "title": "칩 통제·중국차 美판매 금지 시행…연초부터 미중관계 먹구름",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHOExVazM4VXRla2Itc0ctSDBUQ1pQdG0weHBqRjd6aEJ6eEFvdm5nNUVTYWlpWVJZRlNSZ1BEb05jRnNJcWdldDg4bWtQMDRabV9kck56Yms?oc=5",
-            "published_at": "2027-01-01 17:46:40 KST"
+            "url": "https://www.yna.co.kr/view/AKR20270102009700071",
+            "published_at": "2027-01-02 07:20:57 KST"
           },
           {
-            "title": "전문가 95% \"서울 집값 오른다\"더니…1년 만에 '급반전' - 한국경제",
+            "title": "“더 이상 밀리진 않아”…현대차·기아 ‘진격의 中 자동차’에 신차로 맞불",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MYnlPOHM1MldjQmh5TkEzQUhKNzhQMDdVdE9jWEgxZURoUzJvU3BmWDZ1NzJjYTgtRWotLUxwWXUxYnlJeUdFS3lwM3VLdXVFOHlacmt1WXM2Zw?oc=5",
-            "published_at": "2027-01-01 17:38:15 KST"
+            "url": "https://www.mk.co.kr/news/business/12247909",
+            "published_at": "2027-01-02 06:50:36 KST"
           },
           {
-            "title": "98주 연속 오르다 드디어 멈춘 서울 전셋값, 하락 신호?…“월세는 계속 오를 것” 전망도 - 경향신문",
+            "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개 - 전자신문",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90TUZVYmVvZWdEOW9TUzFoX096ckJoaldVdzc5dmdpbE91M2pzUmlpR01mcWdXdmFhQllkcDdiLWt1QjRyODgyeHRrdFFfQkl1X0REaHc4SkFsd9IBX0FVX3lxTFBGc3Jwc2doS1FXS1R4b3hZcFRoRHRZUkV2bE45UW1SRTNvVGIzS285RGd0azNxNHVJbk5vZWFMTUhFNDZtTGxDR1dkZ3pyYTljcmxiLVBLblR5WDBGUFJN?oc=5",
-            "published_at": "2027-01-01 16:21:00 KST"
-          },
-          {
-            "title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/realestate/12247860",
-            "published_at": "2027-01-01 17:46:40 KST"
-          },
-          {
-            "title": "[단독] 175억 고지서, 우편함에 덜렁 꽂고 끝…법적분쟁 빌미준 구청",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/realestate/12247857",
-            "published_at": "2027-01-01 17:43:30 KST"
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JWnB5NXYyY21YWXVDZzVCS05QeFFHZmh5cHNCX2NLXzk3WTBfSklZR1doODlXaXBURlFPV1BvcFhtNVhrc3RGTVRJWTk4UQ?oc=5",
+            "published_at": "2027-01-01 20:18:29 KST"
           }
         ]
       },
       {
-        "name": "Automotive",
-        "reason": "자동차 산업의 신기술 개발 및 시장 동향에 대한 뉴스가 꾸준히 언급되고 있습니다 (총 6건).",
+        "name": "바이오/제약",
+        "reason": "신약 개발 및 임상 결과 발표 등 바이오/제약 업계의 주요 이벤트들이 주목받고 있습니다. (총 3건)",
         "kr_news_refs": [
-          6,
-          9,
-          10,
-          12,
-          69,
-          92,
-          96
+          17,
+          56,
+          95
         ],
+        "_weak_signal": true,
         "related_news": [
           {
-            "title": "트럼프, ‘중국차 미 진출 15년 금지’법 서명…중 반격 예고 - 한겨레",
+            "title": "[바이오2027] ②먹는 임신중지약 시대 곧 개막…관련 제도는 아직",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jUTN2UDBBcDl3bDI1dXYtSTJWT3RGYlpQWFpVdG4xOW1DdlRIQTV5MHJ1LUhoZFp6dHU2bU5ZTm5BUkpFd3BYcXYydzV5cVN2WWQyeTRhRTg4Q2kzTDRUV09ZTjk5WHN4SlRXWA?oc=5",
-            "published_at": "2027-01-01 17:27:00 KST"
+            "url": "https://www.yna.co.kr/view/AKR20261223164200017",
+            "published_at": "2027-01-02 07:01:03 KST"
           },
           {
-            "title": "전기차 세제 혜택 올해 1/3 줄어든다…하이브리드차 감면 종료 - 매일일보",
+            "title": "“진짜 짜장자로 나온다”…‘덜 투약 더 효과’ 中비만약 한국 노크",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZbXVCUlVWYjNPcUxDLTBpdHZoR1k0eFdBdk1sdVB1bTQyTmttRUZIRjFldjZrQ3F4bkNCVEF6dXhIYVRtOEpJbldaVjRHUWxONmlzNEMzZUJXOXV5TkpjUURYZmg?oc=5",
-            "published_at": "2027-01-01 15:58:49 KST"
+            "url": "https://www.mk.co.kr/news/it/12247902",
+            "published_at": "2027-01-02 06:03:50 KST"
           },
           {
-            "title": "새해 테슬라 사려던 사람들 어쩌나…\"작년에 살 걸\" 울상 [프라이스&] - 한국경제",
+            "title": "[2027 의료제도] 기등재약 약가 인하 4월 시작…53.55%에서 매년 2%p씩 4년간 45%까지 - MEDI:GATE NEWS",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JSUJkU1YtNWlRYWhKT3h1MnpFT2hiNWw5WHl3c2p4Tkg0T1AxOG0tX183eFAydWFmMVl6ZC1Tc1NMY1lHWHViZWktYzM0ZTM2TVZVWkZ2UDNidw?oc=5",
-            "published_at": "2027-01-01 15:28:12 KST"
-          },
-          {
-            "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20270101065500003",
-            "published_at": "2027-01-01 19:48:43 KST"
-          },
-          {
-            "title": "트럼프 \"美에 공장지으면 車관세 10%로 낮출 것\"",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/world/12247848",
-            "published_at": "2027-01-01 17:36:17 KST"
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LUDMtODZPeFJsWjNDa05tUTREQTlQbUNUNWVsUnl6dmoyWUdLRnJ3Vm04azRFVFpnSDhnUjRFdk9kODhTS2tHYVhJWFRmQkE3THlEbkN3?oc=5",
+            "published_at": "2027-01-01 23:00:00 KST"
           }
         ]
       },
       {
-        "name": "Construction",
-        "reason": "건설 경기 및 관련 정책 변화에 대한 뉴스가 주목받고 있습니다 (총 3건).",
-        "kr_news_refs": [
-          4,
-          58,
-          61,
-          67,
-          73,
-          74,
-          75
-        ],
-        "related_news": [
-          {
-            "title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란 - 매일경제",
-            "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHOExVazM4VXRla2Itc0ctSDBUQ1pQdG0weHBqRjd6aEJ6eEFvdm5nNUVTYWlpWVJZRlNSZ1BEb05jRnNJcWdldDg4bWtQMDRabV9kck56Yms?oc=5",
-            "published_at": "2027-01-01 17:46:40 KST"
-          },
-          {
-            "title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/realestate/12247860",
-            "published_at": "2027-01-01 17:46:40 KST"
-          },
-          {
-            "title": "[단독] 175억 고지서, 우편함에 덜렁 꽂고 끝…법적분쟁 빌미준 구청",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/realestate/12247857",
-            "published_at": "2027-01-01 17:43:30 KST"
-          },
-          {
-            "title": "[단독] 두달새 8천만원→ 3억원 … 주먹구구 재초환에 혼란",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/politics/12247850",
-            "published_at": "2027-01-01 17:36:19 KST"
-          },
-          {
-            "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
-            "title_ko": "",
-            "url": "https://www.mk.co.kr/news/realestate/12247843",
-            "published_at": "2027-01-01 17:33:25 KST"
-          }
-        ]
-      }
-    ],
-    "top3_stocks": [
-      {
-        "name": "Tesla",
-        "reason": "전기차 시장의 경쟁 심화 및 신기술 개발과 관련된 소식이 꾸준히 보도되고 있습니다 (총 4건).",
+        "name": "AI",
+        "reason": "AI 기술의 발전과 다양한 산업 분야로의 적용 확대가 지속적으로 논의되고 있습니다. (총 2건)",
         "kr_news_refs": [
           1,
-          10,
-          12,
+          32,
+          36,
+          71,
+          80,
+          83,
+          94,
           96
         ],
         "related_news": [
           {
-            "title": "축구하는 로봇…테슬라, 옵티머스 3세대 공개 - KBS 뉴스",
+            "title": "미 버지니아주도 ’AI 해킹’ 비상사태…미국서 5번째 - 연합뉴스TV",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ONlhCTU1hOXlNUGttLUpMU0gyNlk1TklfVERvOHoyaE05ai1od0JnUFJtTUNLTHV6V01QTks1RXNUWVN3dVBFQWpyRmhPVTBES05TRkdaVFRmSE0?oc=5",
-            "published_at": "2027-01-01 19:06:00 KST"
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BY2hYV3djaHhuMEVqOEU3bS05OXlWVUVyUFczOVZoNWJ2QW5pUk43X3dXdWVkeHJVRHpzRnFuZmR2N01LNXNoNW1lTE9uQmxqTmJ1VTFBcUFES2g1eHZjZkdwdnlwejQ?oc=5",
+            "published_at": "2027-01-02 04:27:00 KST"
           },
           {
-            "title": "새해 테슬라 사려던 사람들 어쩌나…\"작년에 살 걸\" 울상 [프라이스&] - 한국경제",
+            "title": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포",
             "title_ko": "",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JSUJkU1YtNWlRYWhKT3h1MnpFT2hiNWw5WHl3c2p4Tkg0T1AxOG0tX183eFAydWFmMVl6ZC1Tc1NMY1lHWHViZWktYzM0ZTM2TVZVWkZ2UDNidw?oc=5",
-            "published_at": "2027-01-01 15:28:12 KST"
+            "url": "https://www.mk.co.kr/news/world/12247908",
+            "published_at": "2027-01-02 06:50:35 KST"
           },
           {
-            "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+            "title": "서울역 진입하던 KTX, 선로 무단 진입한 20대 남성과 충돌",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20270101065500003",
-            "published_at": "2027-01-01 19:48:43 KST"
+            "url": "https://www.mk.co.kr/news/society/12247905",
+            "published_at": "2027-01-02 06:36:03 KST"
           },
           {
-            "title": "원격조종 없이 축구하는 로봇 … 테슬라, 옵티머스 3세대 공개",
+            "title": "기대 낮춘 증권가...새해 증시 변수는 '금리·AI' - YTN",
             "title_ko": "",
-            "url": "https://www.mk.co.kr/news/business/12247816",
-            "published_at": "2027-01-01 17:21:25 KST"
-          }
-        ]
-      },
-      {
-        "name": "KB",
-        "reason": "금융권의 디지털 전환 및 신규 서비스 출시 관련 뉴스가 주목받고 있습니다 (총 2건).",
-        "kr_news_refs": [
-          54,
-          57
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "여자농구 우리은행, 박지수 빠진 KB 잡고 공동 2위",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20270101060300007",
-            "published_at": "2027-01-01 17:57:20 KST"
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9udXpqYWFReWhNTjFzMENLTnotZi1HQ2lvd1ZDVlN3RURUdzJQVnVnazlzV1NXTGN4cUdiX3NyOUozRkNBTmZwWUdDZzVjWkdxVUJIRWVkWjBCc1pNanc?oc=5",
+            "published_at": "2027-01-02 05:26:00 KST"
           },
           {
-            "title": "[여자농구 아산전적] 우리은행 72-60 KB",
+            "title": "캐나다 'AI 해킹 공포'에 현금 인출 쇄도…당국, 불안 진화 나서",
             "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20270101060100007",
-            "published_at": "2027-01-01 17:54:01 KST"
-          }
-        ]
-      },
-      {
-        "name": "우리은행",
-        "reason": "금융권의 디지털 전환 및 신규 서비스 출시 관련 뉴스가 주목받고 있습니다 (총 2건).",
-        "kr_news_refs": [
-          54,
-          57
-        ],
-        "_weak_signal": true,
-        "related_news": [
-          {
-            "title": "여자농구 우리은행, 박지수 빠진 KB 잡고 공동 2위",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20270101060300007",
-            "published_at": "2027-01-01 17:57:20 KST"
-          },
-          {
-            "title": "[여자농구 아산전적] 우리은행 72-60 KB",
-            "title_ko": "",
-            "url": "https://www.yna.co.kr/view/AKR20270101060100007",
-            "published_at": "2027-01-01 17:54:01 KST"
+            "url": "https://www.yna.co.kr/view/AKR20270102003400072",
+            "published_at": "2027-01-02 03:59:52 KST"
           }
         ]
       }
     ],
+    "top3_stocks": [],
     "outlook": {
       "sectors": [],
       "stocks": []
@@ -466,12 +341,12 @@
       {
         "name": "AI",
         "freq": 2,
-        "summary": "AI 기술 발전과 관련된 이슈가 언급되었습니다. 특히 AI 해킹, 양자컴퓨터 쇼크로 인한 폭락 가능성이 제기되었으며, 앤트로픽발 AI 신약개발 폭증과 관련 수혜주에 대한 내용이 다뤄졌습니다.",
+        "summary": "AI 기술 발전이 양자컴퓨터 쇼크와 연계되어 주가 폭락 가능성이 언급되었습니다. 또한, 앤트로픽의 AI 기술이 신약 개발 분야에서 폭증하며 관련 수혜주들이 주목받을 것이라는 내용이 제시되었습니다.",
         "refs": [
           4,
           10
         ],
-        "reason": "AI 기술 발전과 관련된 이슈가 언급되었습니다. 특히 AI 해킹, 양자컴퓨터 쇼크로 인한 폭락 가능성이 제기되었으며, 앤트로픽발 AI 신약개발 폭증과 관련 수혜주에 대한 내용이 다뤄졌습니다.",
+        "reason": "AI 기술 발전이 양자컴퓨터 쇼크와 연계되어 주가 폭락 가능성이 언급되었습니다. 또한, 앤트로픽의 AI 기술이 신약 개발 분야에서 폭증하며 관련 수혜주들이 주목받을 것이라는 내용이 제시되었습니다.",
         "related_videos": [
           {
             "title": "AI 해킹, 양자컴퓨터 쇼크로 폭락, 비트코인 지금이라도 살까? 팔까? (홍익희 교수)",
@@ -490,11 +365,11 @@
       {
         "name": "방산",
         "freq": 1,
-        "summary": "일본의 역대 최대 방위비 확정 소식과 함께 독일, 이탈리아 등도 방위비 증액에 나선다는 내용이 언급되었습니다. 이는 국제적인 안보 강화 추세를 반영하는 것으로 해석됩니다.",
+        "summary": "일본의 역대 최대 방위비 확정 소식과 함께 독일, 이탈리아 등도 방위비 증액에 나서고 있다는 내용이 언급되었습니다. 이는 국제적인 안보 환경 변화와 관련이 있습니다.",
         "refs": [
           3
         ],
-        "reason": "일본의 역대 최대 방위비 확정 소식과 함께 독일, 이탈리아 등도 방위비 증액에 나선다는 내용이 언급되었습니다. 이는 국제적인 안보 강화 추세를 반영하는 것으로 해석됩니다.",
+        "reason": "일본의 역대 최대 방위비 확정 소식과 함께 독일, 이탈리아 등도 방위비 증액에 나서고 있다는 내용이 언급되었습니다. 이는 국제적인 안보 환경 변화와 관련이 있습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -506,21 +381,15 @@
         ]
       },
       {
-        "name": "비트코인",
-        "freq": 2,
-        "summary": "비트코인 투자와 관련된 내용이 두 영상에서 다뤄졌습니다. 세금 폭탄을 피하는 방법과 함께 AI 해킹, 양자컴퓨터 쇼크로 인한 폭락 가능성 속에서 매수 여부에 대한 논의가 있었습니다.",
+        "name": "반도체",
+        "freq": 1,
+        "summary": "AI 해킹 및 양자컴퓨터 쇼크가 주식 시장에 미칠 영향에 대한 언급이 있었습니다. 이는 AI 기술 발전과 관련된 잠재적 리스크를 시사합니다.",
         "refs": [
-          1,
           4
         ],
-        "reason": "비트코인 투자와 관련된 내용이 두 영상에서 다뤄졌습니다. 세금 폭탄을 피하는 방법과 함께 AI 해킹, 양자컴퓨터 쇼크로 인한 폭락 가능성 속에서 매수 여부에 대한 논의가 있었습니다.",
+        "reason": "AI 해킹 및 양자컴퓨터 쇼크가 주식 시장에 미칠 영향에 대한 언급이 있었습니다. 이는 AI 기술 발전과 관련된 잠재적 리스크를 시사합니다.",
+        "_weak_signal": true,
         "related_videos": [
-          {
-            "title": "금, 비트코인 '이렇게' 모으세요, 무서운 세금 폭탄 피하는 방법 (홍익희 교수)",
-            "url": "https://www.youtube.com/watch?v=LKO180TmCXc",
-            "channel_name": "김작가 TV",
-            "published_at": "2027-01-01 20:00:16 KST"
-          },
           {
             "title": "AI 해킹, 양자컴퓨터 쇼크로 폭락, 비트코인 지금이라도 살까? 팔까? (홍익희 교수)",
             "url": "https://www.youtube.com/watch?v=PRCKi-LNTxw",
@@ -534,11 +403,11 @@
       {
         "name": "스페이스X",
         "freq": 1,
-        "summary": "일론 머스크가 미국 모든 어린이들에게 스페이스X 주식 2주를 기부했다는 내용이 언급되었습니다. 이는 기업의 사회적 기여 및 주식 배포와 관련된 이슈입니다.",
+        "summary": "일론 머스크가 미국 어린이들에게 스페이스X 주식 2주를 기부한 사실이 언급되었습니다. 이는 스페이스X의 주식 관련 이슈를 다루고 있습니다.",
         "refs": [
           9
         ],
-        "reason": "일론 머스크가 미국 모든 어린이들에게 스페이스X 주식 2주를 기부했다는 내용이 언급되었습니다. 이는 기업의 사회적 기여 및 주식 배포와 관련된 이슈입니다.",
+        "reason": "일론 머스크가 미국 어린이들에게 스페이스X 주식 2주를 기부한 사실이 언급되었습니다. 이는 스페이스X의 주식 관련 이슈를 다루고 있습니다.",
         "_weak_signal": true,
         "related_videos": [
           {
@@ -546,6 +415,48 @@
             "url": "https://www.youtube.com/watch?v=7zzrRlh5r8c",
             "channel_name": "슈카월드",
             "published_at": "2026-12-31 19:36:34 KST"
+          }
+        ]
+      },
+      {
+        "name": "앤트로픽",
+        "freq": 1,
+        "summary": "앤트로픽의 AI 기술이 신약 개발 분야에서 폭증하며 관련 수혜주들이 새롭게 주목받을 것이라는 내용이 제시되었습니다. 이는 앤트로픽의 기술력이 신약 개발 산업에 미치는 영향을 설명합니다.",
+        "refs": [
+          10
+        ],
+        "reason": "앤트로픽의 AI 기술이 신약 개발 분야에서 폭증하며 관련 수혜주들이 새롭게 주목받을 것이라는 내용이 제시되었습니다. 이는 앤트로픽의 기술력이 신약 개발 산업에 미치는 영향을 설명합니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "앤트로픽발 AI 신약개발 폭증, 새롭게 주목받는 뜻밖의 수혜주들",
+            "url": "https://www.youtube.com/watch?v=idp89EgIpJA",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-30 21:35:49 KST"
+          }
+        ]
+      },
+      {
+        "name": "비트코인",
+        "freq": 2,
+        "summary": "비트코인 투자 방법에 대한 내용이 언급되었습니다. 특히 세금 폭탄을 피하는 방법과 AI 해킹, 양자컴퓨터 쇼크로 인한 폭락 가능성에 대한 논의가 포함되었습니다.",
+        "refs": [
+          1,
+          4
+        ],
+        "reason": "비트코인 투자 방법에 대한 내용이 언급되었습니다. 특히 세금 폭탄을 피하는 방법과 AI 해킹, 양자컴퓨터 쇼크로 인한 폭락 가능성에 대한 논의가 포함되었습니다.",
+        "related_videos": [
+          {
+            "title": "5천만원으로 2027년까지, '딱 3개만' 죽어라 사세요 (홍익희 교수)",
+            "url": "https://www.youtube.com/watch?v=LKO180TmCXc",
+            "channel_name": "김작가 TV",
+            "published_at": "2027-01-01 20:00:16 KST"
+          },
+          {
+            "title": "AI 해킹, 양자컴퓨터 쇼크로 폭락, 비트코인 지금이라도 살까? 팔까? (홍익희 교수)",
+            "url": "https://www.youtube.com/watch?v=PRCKi-LNTxw",
+            "channel_name": "김작가 TV",
+            "published_at": "2027-01-01 18:00:28 KST"
           }
         ]
       }
@@ -557,14 +468,6 @@
       "stocks": [
         {
           "name": "Nvidia",
-          "freq": 3
-        },
-        {
-          "name": "SpaceX",
-          "freq": 4
-        },
-        {
-          "name": "Anthropic",
           "freq": 2
         },
         {
@@ -572,109 +475,117 @@
           "freq": 2
         },
         {
-          "name": "Amazon",
-          "freq": 2
-        },
-        {
-          "name": "Meta",
+          "name": "Anthropic",
           "freq": 2
         },
         {
           "name": "BYD",
+          "freq": 2
+        },
+        {
+          "name": "SpaceX",
+          "freq": 2
+        },
+        {
+          "name": "Moderna",
           "freq": 1
         },
         {
-          "name": "TotalEnergies",
+          "name": "Cisco",
           "freq": 1
         },
         {
-          "name": "Adani Green",
+          "name": "Goldman Sachs",
           "freq": 1
         },
         {
-          "name": "Gucci",
+          "name": "Citi",
           "freq": 1
         },
         {
-          "name": "State Farm",
+          "name": "Fair Isaac",
           "freq": 1
         },
         {
-          "name": "Starcloud",
+          "name": "Apple",
           "freq": 1
         },
         {
-          "name": "Kalshi",
+          "name": "Amazon",
           "freq": 1
         },
         {
-          "name": "Shopify",
+          "name": "Walmart",
           "freq": 1
         },
         {
           "name": "Microsoft",
+          "freq": 1
+        },
+        {
+          "name": "Kering",
           "freq": 1
         }
       ],
       "sectors": [
         {
           "name": "AI",
-          "freq": 7
+          "freq": 8
         },
         {
-          "name": "Automotive",
-          "freq": 4
-        },
-        {
-          "name": "Robotics",
+          "name": "반도체",
           "freq": 3
         },
         {
-          "name": "Retail",
+          "name": "로봇",
+          "freq": 3
+        },
+        {
+          "name": "교통",
+          "freq": 3
+        },
+        {
+          "name": "자동차",
+          "freq": 3
+        },
+        {
+          "name": "금융",
+          "freq": 3
+        },
+        {
+          "name": "소비재",
+          "freq": 2
+        },
+        {
+          "name": "사이버 보안",
           "freq": 2
         },
         {
           "name": "Energy",
-          "freq": 2
-        },
-        {
-          "name": "Financials",
-          "freq": 2
-        },
-        {
-          "name": "Cryptocurrency",
-          "freq": 2
-        },
-        {
-          "name": "Transportation",
-          "freq": 2
-        },
-        {
-          "name": "Data Centers",
           "freq": 1
         },
         {
-          "name": "Satellite",
+          "name": "Healthcare",
           "freq": 1
         },
         {
-          "name": "Cybersecurity",
+          "name": "법률",
           "freq": 1
         },
         {
-          "name": "Luxury Goods",
+          "name": "제조업",
           "freq": 1
         },
         {
-          "name": "Biotechnology",
+          "name": "광물",
           "freq": 1
         },
         {
-          "name": "Food & Beverage",
+          "name": "기술",
           "freq": 1
         },
         {
-          "name": "Real Estate",
+          "name": "부동산",
           "freq": 1
         }
       ]
@@ -682,125 +593,125 @@
     "kr": {
       "stocks": [
         {
+          "name": "SK하이닉스",
+          "freq": 1
+        },
+        {
+          "name": "현대자동차",
+          "freq": 1
+        },
+        {
+          "name": "기아",
+          "freq": 1
+        },
+        {
+          "name": "JW중외제약",
+          "freq": 1
+        },
+        {
+          "name": "HK이노엔",
+          "freq": 1
+        },
+        {
+          "name": "코웨이",
+          "freq": 1
+        },
+        {
+          "name": "CJ제일제당",
+          "freq": 1
+        },
+        {
+          "name": "A24",
+          "freq": 1
+        },
+        {
+          "name": "BYD",
+          "freq": 1
+        },
+        {
           "name": "Tesla",
-          "freq": 4
-        },
-        {
-          "name": "KB",
-          "freq": 2
-        },
-        {
-          "name": "우리은행",
-          "freq": 2
-        },
-        {
-          "name": "삼성전자",
           "freq": 1
         },
         {
-          "name": "KAI",
+          "name": "Nvidia",
           "freq": 1
         },
         {
-          "name": "볼보코리아",
+          "name": "Apple",
           "freq": 1
         },
         {
-          "name": "스타일난다",
-          "freq": 1
-        },
-        {
-          "name": "현대모비스",
-          "freq": 1
-        },
-        {
-          "name": "대한항공",
-          "freq": 1
-        },
-        {
-          "name": "삼성화재",
-          "freq": 1
-        },
-        {
-          "name": "DB",
-          "freq": 1
-        },
-        {
-          "name": "SK",
-          "freq": 1
-        },
-        {
-          "name": "GS",
-          "freq": 1
-        },
-        {
-          "name": "SOOP",
+          "name": "Amazon",
           "freq": 1
         },
         {
           "name": "블랙베리",
           "freq": 1
+        },
+        {
+          "name": "모토롤라",
+          "freq": 1
         }
       ],
       "sectors": [
-        {
-          "name": "Real Estate",
-          "freq": 7
-        },
         {
           "name": "AI",
           "freq": 2
         },
         {
-          "name": "Automotive",
-          "freq": 6
-        },
-        {
           "name": "반도체",
+          "freq": 2
+        },
+        {
+          "name": "자동차",
           "freq": 3
         },
         {
-          "name": "Construction",
+          "name": "바이오/제약",
           "freq": 3
+        },
+        {
+          "name": "금융",
+          "freq": 2
+        },
+        {
+          "name": "소비재",
+          "freq": 2
+        },
+        {
+          "name": "사이버 보안",
+          "freq": 2
+        },
+        {
+          "name": "로봇",
+          "freq": 2
+        },
+        {
+          "name": "게임",
+          "freq": 1
+        },
+        {
+          "name": "엔터테인먼트",
+          "freq": 1
+        },
+        {
+          "name": "영화",
+          "freq": 1
         },
         {
           "name": "Energy",
-          "freq": 3
-        },
-        {
-          "name": "Sports",
-          "freq": 3
-        },
-        {
-          "name": "Robotics",
-          "freq": 2
-        },
-        {
-          "name": "Financials",
-          "freq": 2
-        },
-        {
-          "name": "Transportation",
-          "freq": 2
-        },
-        {
-          "name": "방산",
           "freq": 1
         },
         {
-          "name": "Food & Beverage",
+          "name": "건설",
           "freq": 1
         },
         {
-          "name": "Telecommunications",
+          "name": "의료",
           "freq": 1
         },
         {
-          "name": "Biotechnology",
-          "freq": 1
-        },
-        {
-          "name": "Healthcare",
+          "name": "부동산",
           "freq": 1
         }
       ]
