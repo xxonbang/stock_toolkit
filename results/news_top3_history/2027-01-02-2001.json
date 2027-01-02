@@ -1,0 +1,824 @@
+{
+  "generated_at": "2027-01-02 20:01 KST",
+  "phase": 2,
+  "us": {
+    "top3_sectors": [
+      {
+        "name": "Crypto",
+        "reason": "비트코인 등 암호화폐 관련 뉴스가 다수 언급되며 시장의 관심을 받고 있습니다. (총 5건)",
+        "us_news_refs": [
+          2,
+          5,
+          6,
+          10
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran",
+            "title_ko": "이란 공습에 유가 연동 암호화폐 선물 급등",
+            "url": "https://www.investing.com/news/commodities-news/oillinked-crypto-futures-surge-on-hyperliquid-after-usisrael-strikes-on-iran-5109740",
+            "published_at": "2027-01-02 19:16:13 KST"
+          },
+          {
+            "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post",
+            "title_ko": "이란 공습에 유가 급등, 비트코인 폭락",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVdIB1wFBVV95cUxPUmMwT2NOQTRROE9qNDF2c3QzakkyZThlUDhFN0UyRUtLbGUwNlQ5ZnZ2Nl9sV0t5c3pVZHEweVhYZjVfNUpDMGlZdGl1YkRQbDJ2NTRtbkdRYV80a2N3QWhDbUR5Z3JuZzNtczcyMkROeW9NYVRBX2ZrZ0dRRmh6cmRyTy00YnZrVGl0LUhFck92dEdzVDVKN3ZqejJ2M21QUkowX3U1NlRxSkRiN05jMWpBRHZFUUFzWVV0ektwemR6SUkxNndmbk1sTGdUWlM5aU42TXNVMA?oc=5",
+            "published_at": "2027-01-02 15:17:02 KST"
+          },
+          {
+            "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
+            "title_ko": "이란 사태, 금리 인상 우려에 비트코인 47,000달러 하회",
+            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+            "published_at": "2027-01-02 14:52:37 KST"
+          },
+          {
+            "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
+            "title_ko": "미-이스라엘 이란 공습에 유가 급등, 비트코인 하락",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+            "published_at": "2027-01-02 11:26:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "AI",
+        "reason": "AI 기술 발전과 관련 기업들의 동향에 대한 뉴스가 꾸준히 보도되고 있습니다. (총 4건)",
+        "us_news_refs": [
+          7,
+          11,
+          14,
+          18,
+          19,
+          24,
+          27,
+          32,
+          33,
+          37,
+          38
+        ],
+        "related_news": [
+          {
+            "title": "US restricts China’s access to AI chips following Nvidia scandal",
+            "title_ko": "미국, Nvidia 스캔들 후 대중 AI 칩 접근 제한",
+            "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+            "published_at": "2027-01-02 14:36:23 KST"
+          },
+          {
+            "title": "Roxane Gay’s Literary Magazine Removed Works Flagged as Using A.I., Critics Say - The New York Times",
+            "title_ko": "Roxane Gay 문학 잡지, AI 사용 의심 작품 삭제",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjRBak1DWEc0UVVKdkFzSXVNdlZpM3VTSWdEZHF3ZFN3TWxOdWhYZjVpeEVZaFdUbHA4V0xsd3hSMDdRUXV1Yld1NlV4dEt0Rno4Q2pLcndyODUxb1NOaEpiV3ZKQm1HaTZ1LWFBdzVVRU14MXlNRXhTZVZ3MHREOWY2MHV0Tzl4bmc?oc=5",
+            "published_at": "2027-01-02 08:53:12 KST"
+          },
+          {
+            "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor - Engadget",
+            "title_ko": "Anthropic, 일부 Claude 사용자 데이터 사기 탐지 업체에 전송",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE?oc=5",
+            "published_at": "2027-01-02 07:36:00 KST"
+          },
+          {
+            "title": "The NSA says it's time to replace the encryption behind much of the web - TechSpot",
+            "title_ko": "NSA, 웹 암호화 기술 교체 시기 도래 발표",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMmQxV1BhUFk1Nm93R28yVENnelY5TEs2SVlIbG83Q3hfTmQ3a1c5ZWlVNXdNazVmNmhGODJJY1lUUnA1SVpHY2lqcWpjTEg5anBtU1ZKOTBydmZKZW9uS3d6RHJUVHI5ZnMybF9CZ0NuZklLSEZsOVFfMHdkR1hOTlpibXZaeTBwYXJZUnRn?oc=5",
+            "published_at": "2027-01-02 02:01:00 KST"
+          },
+          {
+            "title": "Two Tesla Optimus Gen 3 robots play a three-minute football match - The Next Web",
+            "title_ko": "테슬라 옵티머스 Gen 3 로봇 두 대 축구 경기",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZmhFVGYtY3FZLXFRcjRVbzJIVm5fYzZuYmptMWl4QW1GVXctZnpzTmlCTGJyS3gza2RvVWVwOWxVYXA2eE5zT3BEbHQ5NFYwWWdrenBVMmRxLWZsekRuUDZhQVJzQnRnc2tzeUZSY21tX2NoRUptQw?oc=5",
+            "published_at": "2027-01-02 01:40:33 KST"
+          }
+        ]
+      },
+      {
+        "name": "Oil",
+        "reason": "국제 유가 변동 및 관련 산업에 대한 뉴스가 주목받고 있습니다. (총 4건)",
+        "us_news_refs": [
+          2,
+          4,
+          5,
+          10
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran",
+            "title_ko": "이란 공습에 유가 연동 암호화폐 선물 급등",
+            "url": "https://www.investing.com/news/commodities-news/oillinked-crypto-futures-surge-on-hyperliquid-after-usisrael-strikes-on-iran-5109740",
+            "published_at": "2027-01-02 19:16:13 KST"
+          },
+          {
+            "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+            "title_ko": "이란 재공습에 유가 상승 압력 가중",
+            "url": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+            "published_at": "2027-01-02 17:36:22 KST"
+          },
+          {
+            "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post",
+            "title_ko": "이란 공습에 유가 급등, 비트코인 폭락",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVdIB1wFBVV95cUxPUmMwT2NOQTRROE9qNDF2c3QzakkyZThlUDhFN0UyRUtLbGUwNlQ5ZnZ2Nl9sV0t5c3pVZHEweVhYZjVfNUpDMGlZdGl1YkRQbDJ2NTRtbkdRYV80a2N3QWhDbUR5Z3JuZzNtczcyMkROeW9NYVRBX2ZrZ0dRRmh6cmRyTy00YnZrVGl0LUhFck92dEdzVDVKN3ZqejJ2M21QUkowX3U1NlRxSkRiN05jMWpBRHZFUUFzWVV0ektwemR6SUkxNndmbk1sTGdUWlM5aU42TXNVMA?oc=5",
+            "published_at": "2027-01-02 15:17:02 KST"
+          },
+          {
+            "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
+            "title_ko": "미-이스라엘 이란 공습에 유가 급등, 비트코인 하락",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+            "published_at": "2027-01-02 11:26:00 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "Bitcoin",
+        "reason": "암호화폐 시장의 주요 지표인 비트코인에 대한 뉴스가 빈번하게 언급되고 있습니다. (총 5건)",
+        "us_news_refs": [
+          5,
+          6,
+          10
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post",
+            "title_ko": "이란 공습에 유가 급등, 비트코인 폭락",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVdIB1wFBVV95cUxPUmMwT2NOQTRROE9qNDF2c3QzakkyZThlUDhFN0UyRUtLbGUwNlQ5ZnZ2Nl9sV0t5c3pVZHEweVhYZjVfNUpDMGlZdGl1YkRQbDJ2NTRtbkdRYV80a2N3QWhDbUR5Z3JuZzNtczcyMkROeW9NYVRBX2ZrZ0dRRmh6cmRyTy00YnZrVGl0LUhFck92dEdzVDVKN3ZqejJ2M21QUkowX3U1NlRxSkRiN05jMWpBRHZFUUFzWVV0ektwemR6SUkxNndmbk1sTGdUWlM5aU42TXNVMA?oc=5",
+            "published_at": "2027-01-02 15:17:02 KST"
+          },
+          {
+            "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
+            "title_ko": "이란 사태, 금리 인상 우려에 비트코인 47,000달러 하회",
+            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+            "published_at": "2027-01-02 14:52:37 KST"
+          },
+          {
+            "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
+            "title_ko": "미-이스라엘 이란 공습에 유가 급등, 비트코인 하락",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+            "published_at": "2027-01-02 11:26:00 KST"
+          }
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "reason": "우주 탐사 및 관련 기술 개발에 대한 뉴스가 지속적으로 보도되고 있습니다. (총 3건)",
+        "us_news_refs": [
+          24,
+          37,
+          38,
+          50
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Motley Fool",
+            "title_ko": "일론 머스크, Nvidia 주식 투자자에게 희소식 전달",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmEwUVVNQ0YtUVFNSFBKdzdWRUxuM19lSkZ6aXk4cFB3Q1lmR193WkhlaGtidG44a2RfTmMwMTd1bGZrV1lJdFQ4czRDNGdSRHpILWViMk94VGwwa2d1MDhCTnBOXy0xdUVmakdBdFUyZTVIcDBhTTJzNVVmdzFmS3REcHF6TzFNNjdLaTM5cERwN3M2T1lySl9URmw2TGx1UnhmY1lhM0RLX245RWc?oc=5",
+            "published_at": "2027-01-02 01:00:03 KST"
+          },
+          {
+            "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters",
+            "title_ko": "뉴욕 AI 안전법 발효, 72시간 내 사고 보고 의무화",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+            "published_at": "2027-01-01 20:43:52 KST"
+          },
+          {
+            "title": "2027's AI outlook is the outlook for the whole economy - Axios",
+            "title_ko": "2027년 AI 전망, 경제 전체 전망",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ob1licUVqM3haN0dqX2d4Q0s1N2NiQ1k0WlhsRXUtMXRwS3hhUmtuMnhvZEI0SzZNQkNENXZnZE5KMXZPcHpGZGZOZGUxcDdQaXh2S3FZbV9yektveDBSV0ljU1Z0VWM?oc=5",
+            "published_at": "2027-01-01 20:42:20 KST"
+          },
+          {
+            "title": "Anthropic Cuts Off SpaceX After Engineers Caught Using Its AI to Train Grok - SFist",
+            "title_ko": "Anthropic, SpaceX 엔지니어 Grok 훈련에 AI 사용 적발 후 거래 중단",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU?oc=5",
+            "published_at": "2027-01-01 09:38:25 KST"
+          }
+        ]
+      },
+      {
+        "name": "JetBlue",
+        "reason": "항공 산업 내 기업들의 동향 및 관련 이슈가 언급되고 있습니다. (총 3건)",
+        "us_news_refs": [
+          0,
+          8,
+          14
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "JetBlue flight lands in Florida with nose gear up",
+            "title_ko": "JetBlue 항공편, 노즈 기어 올린 채 플로리다 착륙",
+            "url": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+            "published_at": "2027-01-02 14:24:17 KST"
+          },
+          {
+            "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor - Engadget",
+            "title_ko": "Anthropic, 일부 Claude 사용자 데이터 사기 탐지 업체에 전송",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXZ0Q2hRanAwOEVUY0ZPTFVMUUNDbUZtVTlYcXMxVUpjTVhxT2hxM21WSmdWbkR5SUxHVTB2RmV2aTQtV2g1cW8zM2FHY0NFVmlOUTlIVHlGUXRXc2Yxb0k2YnZnVS1ua3YzTGFBdnA1MTFjY3hhd29PVUtMTGdLVFhQTG1XamNrR1VycG90SGdCaGNicG9tWmJGUkhVRGpQeXk1U1RjMUlmOTNHOEE?oc=5",
+            "published_at": "2027-01-02 07:36:00 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 50
+    }
+  },
+  "kr": {
+    "top3_sectors": [
+      {
+        "name": "국제유가",
+        "reason": "중동 지역 지정학적 리스크와 국제 유가 변동에 대한 뉴스가 다수 보도되고 있습니다. (총 6건)",
+        "kr_news_refs": [
+          5,
+          12,
+          13,
+          61,
+          67,
+          70
+        ],
+        "related_news": [
+          {
+            "title": "[美 이란공격 재개] 이란 \"美·동맹국 경제 마비시킬 것\"…공격 확대 경고",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102067900109",
+            "published_at": "2027-01-02 19:51:22 KST"
+          },
+          {
+            "title": "[속보] 정부, 24시간 점검체계 가동…“시장 급변 시 신속 조치”",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/politics/12248049",
+            "published_at": "2027-01-02 19:07:08 KST"
+          },
+          {
+            "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102067100002",
+            "published_at": "2027-01-02 19:03:22 KST"
+          },
+          {
+            "title": "[美 이란공격 재개] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입\"(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102058252003",
+            "published_at": "2027-01-02 16:45:47 KST"
+          },
+          {
+            "title": "[美 이란공격 재개] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102058251003",
+            "published_at": "2027-01-02 16:24:17 KST"
+          }
+        ]
+      },
+      {
+        "name": "프로농구",
+        "reason": "프로농구 리그 및 관련 이슈에 대한 뉴스가 꾸준히 언급되고 있습니다. (총 4건)",
+        "kr_news_refs": [
+          62,
+          63,
+          68,
+          84
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[프로농구 중간순위] 2일",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102059100007",
+            "published_at": "2027-01-02 16:35:42 KST"
+          },
+          {
+            "title": "'슈퍼 루키' 이주영 결승 득점…프로농구 가스공사, 4연승 질주",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102059000007",
+            "published_at": "2027-01-02 16:35:31 KST"
+          },
+          {
+            "title": "[프로농구 대구전적] 한국가스공사 84-82 kt",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102058500007",
+            "published_at": "2027-01-02 16:23:26 KST"
+          },
+          {
+            "title": "[프로농구 고양전적] 소노 95-75 KCC",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102055300007",
+            "published_at": "2027-01-02 15:49:35 KST"
+          }
+        ]
+      },
+      {
+        "name": "프로배구",
+        "reason": "프로배구 시즌 및 관련 소식들이 뉴스로 다뤄지고 있습니다. (총 3건)",
+        "kr_news_refs": [
+          19,
+          22,
+          74
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "[프로배구 중간순위] 2일",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20261203196276007",
+            "published_at": "2027-01-02 18:34:18 KST"
+          },
+          {
+            "title": "'쇼·방강호 42점 합작' 선두 한국전력, 시즌 두 번째 5연승(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102049251007",
+            "published_at": "2027-01-02 18:23:47 KST"
+          },
+          {
+            "title": "'쇼·방강호 42점 합작' 선두 한국전력, 시즌 두 번째 5연승",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102049200007",
+            "published_at": "2027-01-02 16:12:32 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "이란",
+        "reason": "중동 지역의 지정학적 긴장 고조와 관련된 뉴스가 빈번하게 언급되고 있습니다. (총 10건)",
+        "kr_news_refs": [
+          5,
+          8,
+          10,
+          13,
+          15,
+          16,
+          18,
+          37,
+          38,
+          40
+        ],
+        "related_news": [
+          {
+            "title": "[美 이란공격 재개] 이란 \"美·동맹국 경제 마비시킬 것\"…공격 확대 경고",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102067900109",
+            "published_at": "2027-01-02 19:51:22 KST"
+          },
+          {
+            "title": "[美 이란공격 재개] 유럽 \"군사 긴장 고조 우려\"…자제·협상 촉구",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102067600082",
+            "published_at": "2027-01-02 19:28:55 KST"
+          },
+          {
+            "title": "“트럼프, 참모·빈 살만 만류에도 공습 강행했다”…도대체 왜?",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/world/12248051",
+            "published_at": "2027-01-02 19:15:16 KST"
+          },
+          {
+            "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102067100002",
+            "published_at": "2027-01-02 19:03:22 KST"
+          },
+          {
+            "title": "[美 이란공격 재개] \"트럼프, 참모·빈살만 만류에도 공습 강행\"",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102066800009",
+            "published_at": "2027-01-02 18:54:11 KST"
+          }
+        ]
+      },
+      {
+        "name": "제트블루",
+        "reason": "항공 산업 내 기업들의 동향 및 관련 이슈가 언급되고 있습니다. (총 3건)",
+        "kr_news_refs": [
+          1,
+          14,
+          49
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "미 플로리다서 비행기 앞바퀴 안 나와 비상착륙…승객 5명 부상 - KBS 뉴스",
+            "title_ko": "",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xM0t6a2NyeGZCUHdEUldIRE5UQXh2NkJleTV3UzhpbUVWcnMwR1JWV0FtTTN5WVpHOUxwVUJWa2MyUjgtRmg0bWNaUjZyR0lkM3hNWkt3bHVmaUU?oc=5",
+            "published_at": "2027-01-02 19:15:00 KST"
+          },
+          {
+            "title": "승객 135명 태운 여객기 앞바퀴 못 내리고 착륙…美 연방항공청, 5명 이송",
+            "title_ko": "",
+            "url": "https://www.mk.co.kr/news/world/12248048",
+            "published_at": "2027-01-02 18:56:47 KST"
+          },
+          {
+            "title": "미 플로리다서 비행기 앞바퀴 못내리고 비상착륙…승객 5명 부상",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102061500009",
+            "published_at": "2027-01-02 17:32:11 KST"
+          }
+        ]
+      },
+      {
+        "name": "한국전력",
+        "reason": "에너지 관련 기업의 실적 및 사업 운영에 대한 뉴스가 보도되고 있습니다. (총 3건)",
+        "kr_news_refs": [
+          22,
+          74
+        ],
+        "_weak_signal": true,
+        "related_news": [
+          {
+            "title": "'쇼·방강호 42점 합작' 선두 한국전력, 시즌 두 번째 5연승(종합)",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102049251007",
+            "published_at": "2027-01-02 18:23:47 KST"
+          },
+          {
+            "title": "'쇼·방강호 42점 합작' 선두 한국전력, 시즌 두 번째 5연승",
+            "title_ko": "",
+            "url": "https://www.yna.co.kr/view/AKR20270102049200007",
+            "published_at": "2027-01-02 16:12:32 KST"
+          }
+        ]
+      }
+    ],
+    "outlook": {
+      "sectors": [],
+      "stocks": []
+    },
+    "collected": {
+      "news": 100
+    }
+  },
+  "youtube": {
+    "top3_sectors": [
+      {
+        "name": "AI",
+        "freq": 2,
+        "summary": "앤트로픽발 AI 신약개발 폭증과 함께 새롭게 주목받는 수혜주들에 대한 내용이 언급되었습니다. AI 기술이 신약 개발 분야에 미치는 영향과 관련 기업들의 전망이 다뤄졌습니다.",
+        "refs": [
+          10
+        ],
+        "reason": "앤트로픽발 AI 신약개발 폭증과 함께 새롭게 주목받는 수혜주들에 대한 내용이 언급되었습니다. AI 기술이 신약 개발 분야에 미치는 영향과 관련 기업들의 전망이 다뤄졌습니다.",
+        "related_videos": [
+          {
+            "title": "앤트로픽발 AI 신약개발 폭증, 새롭게 주목받는 뜻밖의 수혜주들",
+            "url": "https://www.youtube.com/watch?v=idp89EgIpJA",
+            "channel_name": "소수몽키",
+            "published_at": "2026-12-30 21:35:49 KST"
+          }
+        ]
+      },
+      {
+        "name": "제약/바이오",
+        "freq": 1,
+        "summary": "글로벌 제약사들이 항체 치료제에 뛰어드는 이유에 대한 분석이 제시되었습니다. 암, 치매 등 질병 치료를 위한 항체 치료제 개발의 중요성과 시장 동향이 설명되었습니다.",
+        "refs": [
+          6
+        ],
+        "reason": "글로벌 제약사들이 항체 치료제에 뛰어드는 이유에 대한 분석이 제시되었습니다. 암, 치매 등 질병 치료를 위한 항체 치료제 개발의 중요성과 시장 동향이 설명되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "암부터 치매까지, 글로벌 제약사들이 항체 치료제에 뛰어드는 이유 | 인제니아 테라퓨틱스 한상열 대표, 지놈앤컴퍼니 홍유석 대표 [더바이오]",
+            "url": "https://www.youtube.com/watch?v=CLh6F3XZGeE",
+            "channel_name": "삼프로TV",
+            "published_at": "2027-01-02 11:00:17 KST"
+          }
+        ]
+      },
+      {
+        "name": "방산",
+        "freq": 1,
+        "summary": "일본의 역대 최대 방위비 확정 소식과 함께 독일, 이탈리아 등 다른 국가들의 방위비 증액 움직임이 언급되었습니다. 국제 정세 변화에 따른 방위 산업의 중요성이 부각되었습니다.",
+        "refs": [
+          7
+        ],
+        "reason": "일본의 역대 최대 방위비 확정 소식과 함께 독일, 이탈리아 등 다른 국가들의 방위비 증액 움직임이 언급되었습니다. 국제 정세 변화에 따른 방위 산업의 중요성이 부각되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "우리가 재무장해서 평화를 지키겠습니다.",
+            "url": "https://www.youtube.com/watch?v=IGm_PVGpneA",
+            "channel_name": "슈카월드",
+            "published_at": "2027-01-01 18:37:15 KST"
+          }
+        ]
+      }
+    ],
+    "top3_stocks": [
+      {
+        "name": "삼성전자",
+        "freq": 1,
+        "summary": "삼성전자에 대한 매수 의견과 함께 특정 시점(12일 이내)에 대한 강조가 있었습니다. 김장열 센터장의 분석을 통해 현재 시점에서 삼성전자를 주목해야 할 이유가 제시되었습니다.",
+        "refs": [
+          2
+        ],
+        "reason": "삼성전자에 대한 매수 의견과 함께 특정 시점(12일 이내)에 대한 강조가 있었습니다. 김장열 센터장의 분석을 통해 현재 시점에서 삼성전자를 주목해야 할 이유가 제시되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "삼성전자 지금 꽉 잡으세요, 12일도 채 안 남았습니다 (김장열 센터장)",
+            "url": "https://www.youtube.com/watch?v=-pXvXVvnv2E",
+            "channel_name": "김작가 TV",
+            "published_at": "2027-01-02 18:30:24 KST"
+          }
+        ]
+      },
+      {
+        "name": "현대차",
+        "freq": 1,
+        "summary": "현대차가 새만금을 선택한 배경과 9조 원 투자의 의미에 대한 분석이 있었습니다. 안호영 의원의 인터뷰를 통해 현대차의 투자 결정이 갖는 중요성이 설명되었습니다.",
+        "refs": [
+          5
+        ],
+        "reason": "현대차가 새만금을 선택한 배경과 9조 원 투자의 의미에 대한 분석이 있었습니다. 안호영 의원의 인터뷰를 통해 현대차의 투자 결정이 갖는 중요성이 설명되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "현대차는 왜 새만금을 선택했을까? 9조 원 투자의 의미 | 안호영 의원 [더 피플]",
+            "url": "https://www.youtube.com/watch?v=MChrabUNV-A",
+            "channel_name": "삼프로TV",
+            "published_at": "2027-01-02 13:00:18 KST"
+          }
+        ]
+      },
+      {
+        "name": "스페이스X",
+        "freq": 1,
+        "summary": "일론 머스크가 미국 어린이들에게 스페이스X 주식 2주를 기부한 사실과 그 배경에 대한 내용이 다뤄졌습니다. 머스크의 주식 기부 행위와 그 의도에 대한 분석이 포함되었습니다.",
+        "refs": [
+          9
+        ],
+        "reason": "일론 머스크가 미국 어린이들에게 스페이스X 주식 2주를 기부한 사실과 그 배경에 대한 내용이 다뤄졌습니다. 머스크의 주식 기부 행위와 그 의도에 대한 분석이 포함되었습니다.",
+        "_weak_signal": true,
+        "related_videos": [
+          {
+            "title": "미국 모든 어린이들에게 스페이스X 주식 2주를 기부한 머스크",
+            "url": "https://www.youtube.com/watch?v=7zzrRlh5r8c",
+            "channel_name": "슈카월드",
+            "published_at": "2026-12-31 19:36:34 KST"
+          }
+        ]
+      }
+    ],
+    "videos_collected": 10
+  },
+  "_extraction": {
+    "us": {
+      "stocks": [
+        {
+          "name": "Bitcoin",
+          "freq": 5
+        },
+        {
+          "name": "SpaceX",
+          "freq": 3
+        },
+        {
+          "name": "JetBlue",
+          "freq": 3
+        },
+        {
+          "name": "Nvidia",
+          "freq": 1
+        },
+        {
+          "name": "Anthropic",
+          "freq": 1
+        },
+        {
+          "name": "Grok",
+          "freq": 3
+        },
+        {
+          "name": "Tesla",
+          "freq": 1
+        },
+        {
+          "name": "Evergrande",
+          "freq": 2
+        },
+        {
+          "name": "BYD",
+          "freq": 2
+        },
+        {
+          "name": "Starbucks",
+          "freq": 1
+        },
+        {
+          "name": "Uber",
+          "freq": 1
+        },
+        {
+          "name": "Gucci",
+          "freq": 1
+        },
+        {
+          "name": "YSL",
+          "freq": 1
+        },
+        {
+          "name": "Kering",
+          "freq": 1
+        },
+        {
+          "name": "Oracle",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "AI",
+          "freq": 4
+        },
+        {
+          "name": "Crypto",
+          "freq": 5
+        },
+        {
+          "name": "Oil",
+          "freq": 4
+        },
+        {
+          "name": "Robotics",
+          "freq": 2
+        },
+        {
+          "name": "AI Regulation",
+          "freq": 2
+        },
+        {
+          "name": "Weather",
+          "freq": 1
+        },
+        {
+          "name": "Solar Energy",
+          "freq": 1
+        },
+        {
+          "name": "Loyalty Programs",
+          "freq": 1
+        },
+        {
+          "name": "Encryption",
+          "freq": 1
+        },
+        {
+          "name": "ETFs",
+          "freq": 1
+        },
+        {
+          "name": "Tolls and Fares",
+          "freq": 1
+        },
+        {
+          "name": "Federal Reserve Policy",
+          "freq": 1
+        },
+        {
+          "name": "Battery Recycling",
+          "freq": 1
+        },
+        {
+          "name": "Supersonic Flight",
+          "freq": 1
+        },
+        {
+          "name": "Luxury Goods",
+          "freq": 1
+        }
+      ]
+    },
+    "kr": {
+      "stocks": [
+        {
+          "name": "이란",
+          "freq": 10
+        },
+        {
+          "name": "제트블루",
+          "freq": 3
+        },
+        {
+          "name": "한국전력",
+          "freq": 3
+        },
+        {
+          "name": "정용진",
+          "freq": 2
+        },
+        {
+          "name": "트럼프 주니어",
+          "freq": 2
+        },
+        {
+          "name": "헝다",
+          "freq": 2
+        },
+        {
+          "name": "삼성생명",
+          "freq": 2
+        },
+        {
+          "name": "BNK",
+          "freq": 2
+        },
+        {
+          "name": "KB",
+          "freq": 2
+        },
+        {
+          "name": "한국가스공사",
+          "freq": 2
+        },
+        {
+          "name": "kt",
+          "freq": 1
+        },
+        {
+          "name": "소노",
+          "freq": 1
+        },
+        {
+          "name": "KCC",
+          "freq": 1
+        },
+        {
+          "name": "BTS",
+          "freq": 1
+        },
+        {
+          "name": "RM",
+          "freq": 1
+        }
+      ],
+      "sectors": [
+        {
+          "name": "국제유가",
+          "freq": 6
+        },
+        {
+          "name": "프로농구",
+          "freq": 4
+        },
+        {
+          "name": "프로배구",
+          "freq": 3
+        },
+        {
+          "name": "여자농구",
+          "freq": 3
+        },
+        {
+          "name": "부동산",
+          "freq": 1
+        },
+        {
+          "name": "금융시장",
+          "freq": 2
+        },
+        {
+          "name": "중소기업",
+          "freq": 2
+        },
+        {
+          "name": "AI",
+          "freq": 1
+        },
+        {
+          "name": "해운",
+          "freq": 2
+        },
+        {
+          "name": "소비 트렌드",
+          "freq": 1
+        },
+        {
+          "name": "유통",
+          "freq": 1
+        },
+        {
+          "name": "전기차",
+          "freq": 1
+        },
+        {
+          "name": "Energy",
+          "freq": 1
+        },
+        {
+          "name": "기후변화",
+          "freq": 1
+        },
+        {
+          "name": "럭셔리 소비",
+          "freq": 1
+        }
+      ]
+    }
+  }
+}
